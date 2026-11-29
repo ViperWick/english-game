@@ -182,3 +182,12 @@ main{max-width:1180px;margin:0 auto;padding:22px}
  .flash{height:520px}.article p{font-size:17px}.artBig{font-size:64px}
  .gLabel{font-size:19px}
 }
+
+.explain{margin-top:12px;padding:12px 14px;border-radius:12px;background:#101433;border:1px solid #3b4270}
+.explain .exTitle{font-weight:800;color:var(--gold);margin-bottom:8px}
+.explain .row{margin:8px 0;line-height:1.55}
+.explain .lab{display:block;color:var(--pri2);font-weight:700;margin-bottom:2px;font-size:14px}
+.explain .orig{margin-top:6px;color:var(--txt)}
+.explain .rightwhy{color:#bbf7d0}
+.explain .wrongwhy{color:#fecaca}
+.opt:disabled{cursor:default;opacity:1}

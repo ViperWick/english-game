@@ -198,10 +198,42 @@ function sayText(t) {
   const b = $("#bPlay"); b.classList.add("talking"); u.onend = u.onerror = () => b.classList.remove("talking");
   speechSynthesis.speak(u);
 }
+function tStart(s) { const a = +s.start || 0, b = +s.end || 0; return Math.min(a, b); }
+function tEnd(s) { const a = +s.start || 0, b = +s.end || 0; return Math.max(a, b); }
+function playWindow(sents, i, target) {
+  target = target || 30;
+  const tol = 5, maxGap = 4, n = sents.length;
+  let lo = i, hi = i;
+  const dur = (a, b) => tEnd(sents[b]) - tStart(sents[a]);
+  const canL = a => a > 0 && (tStart(sents[a]) - tEnd(sents[a - 1]) <= maxGap);
+  const canR = b => b < n - 1 && (tStart(sents[b + 1]) - tEnd(sents[b]) <= maxGap);
+  for (;;) {
+    const cur = dur(lo, hi);
+    const cands = [];
+    if (canL(lo)) cands.push(["L", dur(lo - 1, hi)]);
+    if (canR(hi)) cands.push(["R", dur(lo, hi + 1)]);
+    if (!cands.length) break;
+    const score = d => Math.abs(d - target);
+    const within = cands.filter(c => c[1] <= target + tol);
+    const pool = (within.length ? within : cands).slice().sort((a, b) => score(a[1]) - score(b[1]) || a[1] - b[1]);
+    const pick = pool[0];
+    if (cur >= target - 1 && score(pick[1]) >= score(cur)) break;
+    if (pick[1] > target + tol && score(pick[1]) >= score(cur)) break;
+    if (pick[0] === "L") lo--; else hi++;
+  }
+  return [Math.round(tStart(sents[lo]) * 100) / 100, Math.round(tEnd(sents[hi]) * 100) / 100];
+}
+function clipRange(s) {
+  if (s.play_start != null && s.play_end != null) return [s.play_start, s.play_end];
+  const sents = (G && G.lv && G.lv.sentences) || [];
+  const i = sents.findIndex(x => x === s || x.id === s.id);
+  if (i < 0) return [s.start, s.end];
+  return playWindow(sents, i);
+}
 function playSent(s) {
   if (!s) return;
   if (G && G.lv.type === "article") { curClip = null; curSay = s.en; sayText(s.en); }
-  else playClip(s.start, s.end);
+  else { const r = clipRange(s); playClip(r[0], r[1]); }
 }
 function replay() { if (G && G.lv.type === "article") { if (curSay) sayText(curSay); } else if (curClip) playClip(curClip[0], curClip[1]); }
 function stopClip() { clearInterval(clipTimer); try { YTP && YTP.pauseVideo(); } catch (e) {} try { speechSynthesis.cancel(); } catch (e) {} }
@@ -282,23 +314,63 @@ function distractors(lv, correct, n) {
 function qListen() {
   const s = G.items[G.i];
   const opts = shuffle([s, ...distractors(G.lv, s, 3)]);
-  $("#qCol").innerHTML = `<div class="qLabel">第 ${G.i + 1} / ${G.items.length} 題　👂 你聽到的是哪一句？</div>
+  const prompt = (G.lv.type === "article") ? "👂 你聽到的是哪一句？" : "👂 聽聽這段（約 30 秒），哪一句有出現？";
+  $("#qCol").innerHTML = `<div class="qLabel">第 ${G.i + 1} / ${G.items.length} 題　${prompt}</div>
     <div class="opts">${opts.map((o, k) => `<button class="btn opt" data-id="${o.id}"><span class="k">${"ABCD"[k]}</span>${esc(o.en)}</button>`).join("")}</div><div id="fb"></div>`;
   let done = false;
   $("#qCol").querySelectorAll(".opt").forEach(b => b.onclick = ev => {
     if (done) return; done = true;
     const ok = +b.dataset.id === s.id;
-    $("#qCol").querySelectorAll(".opt").forEach(x => { if (+x.dataset.id === s.id) x.classList.add("ok"); });
+    const chosen = opts.find(o => +o.id === +b.dataset.id);
+    $("#qCol").querySelectorAll(".opt").forEach(x => { if (+x.dataset.id === s.id) x.classList.add("ok"); x.disabled = true; });
     if (!ok) b.classList.add("bad");
     answer(ok, ev);
     if (ok) S.totals.listen++; save();
-    showFeedback(ok, s);
+    showFeedback(ok, s, "", { kind: "listen", chosen: ok ? null : chosen, correct: s.en, item: s });
   });
   playSent(s);
 }
-function showFeedback(ok, s, extra) {
-  $("#fb").innerHTML = `<div class="feedback"><div class="head">${ok ? "✅ 答對！" : "❌ 再聽一次"}</div>
-    ${extra || ""}<div>${esc(s.en)}</div>${s.zh ? `<div class="zh">🇹🇼 ${esc(s.zh)}</div>` : ""}</div>
+function itemExplain(x) {
+  if (!x) return "";
+  return x.explain || x.explanation || x.why || x["詳解"] || x.rationale || x.analysis || "";
+}
+function zhLine(s) {
+  const zh = s && (s.zh || s.meaning || s.translation);
+  return zh ? `<div class="zh">🇹🇼 ${esc(zh)}</div>` : "";
+}
+function showFeedback(ok, s, extra, info) {
+  info = info || {};
+  let detail = "";
+  if (!ok) {
+    const canned = itemExplain(s) || itemExplain(info.item) || itemExplain(G && G.items[G.i]);
+    const correctTxt = info.correct || (s && s.en) || "";
+    let whyRight = "";
+    if (info.kind === "fill") {
+      whyRight = `空格要填的字是「${esc(info.correct || "")}」，會出現在這句裡。` + (s && s.zh ? `整句中文意思是「${esc(s.zh)}」。` : "下面是完整的原句，請再對一次。");
+    } else {
+      whyRight = "這是剛才聽到的片段裡，題目要你辨認的那一句。" + (s && s.zh ? `中文意思是「${esc(s.zh)}」。` : "請再聽一次，對照這句英文。");
+    }
+    let whyWrong = "";
+    if (info.kind === "fill") {
+      const typed = info.chosen || "";
+      if (!typed) whyWrong = "你沒有填對這個空格。";
+      else {
+        const d = lev(norm(typed), norm(info.correct || ""));
+        whyWrong = `你填的是「${esc(typed)}」，不是正確答案「${esc(info.correct || "")}」。` + (d <= 2 ? "拼法很接近，再記一次正確的寫法。" : "請再聽一次空格附近的發音。");
+      }
+    } else if (info.chosen) {
+      const c = info.chosen;
+      whyWrong = `你選的是「${esc(c.en)}」。這句不是剛才那段裡要選的那一句。` + (c.zh ? `它的意思是「${esc(c.zh)}」。` : "它可能來自同一部影片的其他地方，或只是意思相近的干擾項。");
+    }
+    detail = `<div class="explain"><div class="exTitle">📘 詳解</div>
+      ${canned ? `<div class="row">${esc(canned)}</div>` : ""}
+      <div class="row"><span class="lab">正確答案</span><div>${esc(correctTxt)}</div>${info.kind === "fill" && s ? `<div class="orig">${esc(s.en)}</div>` : ""}${zhLine(s)}</div>
+      <div class="row rightwhy"><span class="lab">為什麼對</span><div>${whyRight}</div></div>
+      ${whyWrong ? `<div class="row wrongwhy"><span class="lab">為什麼這題選錯</span><div>${whyWrong}</div></div>` : ""}
+    </div>`;
+  }
+  $("#fb").innerHTML = `<div class="feedback"><div class="head">${ok ? "✅ 答對！" : "❌ 答錯了"}</div>
+    ${extra || ""}${ok ? `<div>${esc(s.en)}</div>${zhLine(s)}` : detail}</div>
     <button class="btn primary next" id="bNext">下一題 →</button>`;
   $("#bNext").onclick = () => { G.i++; nextQ(); };
   $("#bNext").focus();
@@ -330,7 +402,7 @@ function qFill() {
     $("#blank").textContent = ans; $("#blank").style.color = ok ? "var(--ok)" : "var(--bad)";
     answer(ok, ev, helped ? 5 : 15);
     if (ok) S.totals.fill++; save();
-    showFeedback(ok, s, ok && dist === 1 ? `<div>✍️ 小拼錯：正確是 <b>${esc(ans)}</b>（你打 ${esc(val)}）</div>` : !ok ? `<div>正確答案：<b style="color:var(--gold);font-size:22px">${esc(ans)}</b></div>` : "");
+    showFeedback(ok, s, ok && dist === 1 ? `<div>✍️ 小拼錯：正確是 <b>${esc(ans)}</b>（你打 ${esc(val)}）</div>` : "", { kind: "fill", chosen: val, correct: ans, item: it });
   };
   $("#fIn").onkeydown = e => { if (e.key === "Enter") submit(e.target.value, e); };
   $("#fGo").onclick = e => submit($("#fIn").value, e);

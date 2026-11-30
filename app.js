@@ -254,6 +254,7 @@ async function startGame(lid, mode) {
   const art = lv.type === "article";
   $("#v-game").classList.toggle("article", art);
   $("#v-game").classList.toggle("reading", mode === "read");
+  $("#v-game").classList.toggle("vocab", mode === "vocab");
   $("#bSlow").classList.toggle("on", S.slow); $("#cover").classList.toggle("off", !S.cover); $("#bCover").classList.toggle("on", S.cover);
   if (!art) loadVideo(lv.video_id); else stopClip();
   if (mode === "read") { go("game"); $("#qBar").style.width = "0"; renderRead(); return; }
@@ -437,9 +438,9 @@ function qVocab() {
   const boxes = [1, 2, 3, 4, 5, 6].map(i => `<i class="${c.box >= i ? "on" : ""}"></i>`).join("");
   $("#qCol").innerHTML = `<div class="qLabel">第 ${G.i + 1} / ${G.items.length} 張　${c.seen ? "🔁 複習" : "🆕 新單字"}　點卡片翻面</div>
     <div class="flash" id="card"><div class="flashIn">
-      <div class="face front"><div class="word">${esc(v.word)}</div><div class="pos">${esc(v.pos || "")}</div><div class="boxes">${boxes}</div>
-        <div style="margin-top:20px;opacity:.8">🤔 想一下中文意思…</div></div>
-      <div class="face back">
+      <div class="face front">${typeof wordVisualHTML==="function"?wordVisualHTML(v.word,v.pos,v.visual):""}<div class="word">${esc(v.word)}</div><div class="pos">${esc(v.pos || "")}</div><div class="boxes">${boxes}</div>
+        <div style="margin-top:12px;opacity:.8">🤔 想一下中文意思…</div></div>
+      <div class="face back">${typeof wordVisualHTML==="function"?wordVisualHTML(v.word,v.pos,v.visual):""}
         ${v.zh ? `<div class="meaning">${esc(v.zh)}</div>` :
         `<div class="meaning">❓ 還沒有中文</div><div class="edit" onclick="event.stopPropagation()"><input id="zhIn" placeholder="輸入中文意思"><button class="btn sm" id="zhSave">💾</button>
           <a class="btn sm" target="_blank" href="https://dictionary.cambridge.org/zht/詞典/英語-漢語-繁體/${encodeURIComponent(v.word)}">🔎 查</a></div>`}
@@ -512,7 +513,7 @@ function markVocabIdx(text, words) {
 }
 function showWord(v) {
   if (!v) return;
-  $("#popIn").innerHTML = `<div class="word" style="font-size:36px">${esc(v.word)}</div><div class="pos">${esc(v.pos || "")}</div>
+  $("#popIn").innerHTML = `${typeof wordVisualHTML==="function"?wordVisualHTML(v.word,v.pos,v.visual):""}<div class="word" style="font-size:36px">${esc(v.word)}</div><div class="pos">${esc(v.pos || "")}</div>
     <div class="meaning" style="font-size:26px;margin:10px 0">${esc(v.zh || "❓")}</div>
     ${v.usage ? `<div class="usage"><span class="tag">💡 用法</span>${esc(v.usage)}</div>` : ""}
     ${v.example ? `<div class="exBox mine"><span class="tag">✍️ 自編例句</span><div class="ex">${esc(v.example)}</div><div class="exzh">${esc(v.example_zh || "")}</div></div>` : ""}

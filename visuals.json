@@ -1,0 +1,2674 @@
+{
+  "drawdown": {
+    "kind": "chart",
+    "id": "drawdown"
+  },
+  "selloff": {
+    "kind": "chart",
+    "id": "drawdown"
+  },
+  "sell-off": {
+    "kind": "chart",
+    "id": "drawdown"
+  },
+  "tumble": {
+    "kind": "chart",
+    "id": "drawdown"
+  },
+  "correction": {
+    "kind": "chart",
+    "id": "drawdown"
+  },
+  "decline": {
+    "kind": "chart",
+    "id": "drawdown"
+  },
+  "slump": {
+    "kind": "chart",
+    "id": "drawdown"
+  },
+  "collapse": {
+    "kind": "chart",
+    "id": "drawdown"
+  },
+  "bloodbath": {
+    "kind": "chart",
+    "id": "drawdown"
+  },
+  "downturn": {
+    "kind": "chart",
+    "id": "drawdown"
+  },
+  "pullback": {
+    "kind": "chart",
+    "id": "drawdown"
+  },
+  "dip": {
+    "kind": "chart",
+    "id": "drawdown"
+  },
+  "retreat": {
+    "kind": "chart",
+    "id": "drawdown"
+  },
+  "underperformance": {
+    "kind": "chart",
+    "id": "drawdown"
+  },
+  "wipe": {
+    "kind": "chart",
+    "id": "drawdown"
+  },
+  "erase": {
+    "kind": "chart",
+    "id": "drawdown"
+  },
+  "dent": {
+    "kind": "chart",
+    "id": "drawdown"
+  },
+  "shed": {
+    "kind": "chart",
+    "id": "drawdown"
+  },
+  "climbing": {
+    "kind": "chart",
+    "id": "rally"
+  },
+  "skyrocket": {
+    "kind": "chart",
+    "id": "rally"
+  },
+  "appreciated": {
+    "kind": "chart",
+    "id": "rally"
+  },
+  "buoy": {
+    "kind": "chart",
+    "id": "rally"
+  },
+  "boom": {
+    "kind": "chart",
+    "id": "rally"
+  },
+  "rebound": {
+    "kind": "chart",
+    "id": "rally"
+  },
+  "recovered": {
+    "kind": "chart",
+    "id": "rally"
+  },
+  "recovery": {
+    "kind": "chart",
+    "id": "rally"
+  },
+  "revive": {
+    "kind": "chart",
+    "id": "rally"
+  },
+  "upward pressure": {
+    "kind": "chart",
+    "id": "rally"
+  },
+  "lift off": {
+    "kind": "chart",
+    "id": "rally"
+  },
+  "accelerate": {
+    "kind": "chart",
+    "id": "rally"
+  },
+  "bullish": {
+    "kind": "chart",
+    "id": "rally"
+  },
+  "outperform": {
+    "kind": "chart",
+    "id": "rally"
+  },
+  "surpass": {
+    "kind": "chart",
+    "id": "rally"
+  },
+  "volatility": {
+    "kind": "chart",
+    "id": "volatility"
+  },
+  "turbulence": {
+    "kind": "chart",
+    "id": "volatility"
+  },
+  "choppiness": {
+    "kind": "chart",
+    "id": "volatility"
+  },
+  "fluctuation": {
+    "kind": "chart",
+    "id": "volatility"
+  },
+  "swirl": {
+    "kind": "chart",
+    "id": "volatility"
+  },
+  "rocky": {
+    "kind": "chart",
+    "id": "volatility"
+  },
+  "shaky": {
+    "kind": "chart",
+    "id": "volatility"
+  },
+  "bottleneck": {
+    "kind": "chart",
+    "id": "bottleneck"
+  },
+  "constraint": {
+    "kind": "chart",
+    "id": "bottleneck"
+  },
+  "scarce": {
+    "kind": "chart",
+    "id": "bottleneck"
+  },
+  "restriction": {
+    "kind": "chart",
+    "id": "bottleneck"
+  },
+  "outage": {
+    "kind": "chart",
+    "id": "bottleneck"
+  },
+  "hiatus": {
+    "kind": "chart",
+    "id": "bottleneck"
+  },
+  "inflows": {
+    "kind": "chart",
+    "id": "inflows"
+  },
+  "flowed": {
+    "kind": "chart",
+    "id": "inflows"
+  },
+  "funnel": {
+    "kind": "chart",
+    "id": "inflows"
+  },
+  "investing": {
+    "kind": "chart",
+    "id": "inflows"
+  },
+  "investment": {
+    "kind": "chart",
+    "id": "inflows"
+  },
+  "investors": {
+    "kind": "chart",
+    "id": "inflows"
+  },
+  "funds": {
+    "kind": "chart",
+    "id": "inflows"
+  },
+  "financing": {
+    "kind": "chart",
+    "id": "inflows"
+  },
+  "finance": {
+    "kind": "chart",
+    "id": "inflows"
+  },
+  "proceeds": {
+    "kind": "chart",
+    "id": "inflows"
+  },
+  "backer": {
+    "kind": "chart",
+    "id": "inflows"
+  },
+  "mobilize": {
+    "kind": "chart",
+    "id": "inflows"
+  },
+  "bleed": {
+    "kind": "chart",
+    "id": "outflows"
+  },
+  "scale back": {
+    "kind": "chart",
+    "id": "outflows"
+  },
+  "allocation": {
+    "kind": "chart",
+    "id": "allocation"
+  },
+  "diversification": {
+    "kind": "chart",
+    "id": "allocation"
+  },
+  "underweight": {
+    "kind": "chart",
+    "id": "allocation"
+  },
+  "portion": {
+    "kind": "chart",
+    "id": "allocation"
+  },
+  "quintile": {
+    "kind": "chart",
+    "id": "allocation"
+  },
+  "chunk": {
+    "kind": "chart",
+    "id": "allocation"
+  },
+  "exposure": {
+    "kind": "chart",
+    "id": "allocation"
+  },
+  "market share": {
+    "kind": "chart",
+    "id": "allocation"
+  },
+  "bubble": {
+    "kind": "chart",
+    "id": "bubble"
+  },
+  "bust": {
+    "kind": "chart",
+    "id": "bubble"
+  },
+  "overblown": {
+    "kind": "chart",
+    "id": "bubble"
+  },
+  "yield": {
+    "kind": "chart",
+    "id": "yield"
+  },
+  "treasurys": {
+    "kind": "chart",
+    "id": "yield"
+  },
+  "treasuries": {
+    "kind": "chart",
+    "id": "yield"
+  },
+  "mortgage rate": {
+    "kind": "chart",
+    "id": "yield"
+  },
+  "break-even rate": {
+    "kind": "chart",
+    "id": "yield"
+  },
+  "hiking": {
+    "kind": "chart",
+    "id": "yield"
+  },
+  "tightening": {
+    "kind": "chart",
+    "id": "yield"
+  },
+  "dovish": {
+    "kind": "chart",
+    "id": "yield"
+  },
+  "hawkishly": {
+    "kind": "chart",
+    "id": "yield"
+  },
+  "monetary": {
+    "kind": "chart",
+    "id": "yield"
+  },
+  "inflation": {
+    "kind": "chart",
+    "id": "inflation"
+  },
+  "core inflation": {
+    "kind": "chart",
+    "id": "inflation"
+  },
+  "running hot": {
+    "kind": "chart",
+    "id": "inflation"
+  },
+  "valuation": {
+    "kind": "chart",
+    "id": "valuation"
+  },
+  "evaluation": {
+    "kind": "chart",
+    "id": "valuation"
+  },
+  "market capitalization": {
+    "kind": "chart",
+    "id": "valuation"
+  },
+  "offering price": {
+    "kind": "chart",
+    "id": "valuation"
+  },
+  "opening price": {
+    "kind": "chart",
+    "id": "valuation"
+  },
+  "listing": {
+    "kind": "chart",
+    "id": "valuation"
+  },
+  "initial public offering": {
+    "kind": "chart",
+    "id": "valuation"
+  },
+  "debut": {
+    "kind": "chart",
+    "id": "valuation"
+  },
+  "fully diluted": {
+    "kind": "chart",
+    "id": "valuation"
+  },
+  "unrealized": {
+    "kind": "chart",
+    "id": "valuation"
+  },
+  "demand": {
+    "kind": "chart",
+    "id": "demand"
+  },
+  "appetite": {
+    "kind": "chart",
+    "id": "demand"
+  },
+  "buyers": {
+    "kind": "chart",
+    "id": "demand"
+  },
+  "insatiable": {
+    "kind": "chart",
+    "id": "demand"
+  },
+  "consumption": {
+    "kind": "chart",
+    "id": "demand"
+  },
+  "personal-consumption expenditures": {
+    "kind": "chart",
+    "id": "demand"
+  },
+  "inventory": {
+    "kind": "chart",
+    "id": "inventory"
+  },
+  "stockpile": {
+    "kind": "chart",
+    "id": "inventory"
+  },
+  "availability": {
+    "kind": "chart",
+    "id": "inventory"
+  },
+  "unsold": {
+    "kind": "chart",
+    "id": "inventory"
+  },
+  "bill of materials": {
+    "kind": "chart",
+    "id": "inventory"
+  },
+  "supply chain": {
+    "kind": "chart",
+    "id": "supplychain"
+  },
+  "logistics": {
+    "kind": "chart",
+    "id": "supplychain"
+  },
+  "offshoring": {
+    "kind": "chart",
+    "id": "supplychain"
+  },
+  "gridlock": {
+    "kind": "chart",
+    "id": "gridlock"
+  },
+  "conflict": {
+    "kind": "chart",
+    "id": "gridlock"
+  },
+  "opposed": {
+    "kind": "chart",
+    "id": "gridlock"
+  },
+  "compromise": {
+    "kind": "chart",
+    "id": "gridlock"
+  },
+  "bipartisan": {
+    "kind": "chart",
+    "id": "gridlock"
+  },
+  "negotiations": {
+    "kind": "chart",
+    "id": "gridlock"
+  },
+  "bear market": {
+    "kind": "chart",
+    "id": "bear"
+  },
+  "risk-off": {
+    "kind": "chart",
+    "id": "bear"
+  },
+  "defensive": {
+    "kind": "chart",
+    "id": "bear"
+  },
+  "recession": {
+    "kind": "chart",
+    "id": "recession"
+  },
+  "languish": {
+    "kind": "chart",
+    "id": "recession"
+  },
+  "limp": {
+    "kind": "chart",
+    "id": "recession"
+  },
+  "anemic": {
+    "kind": "chart",
+    "id": "recession"
+  },
+  "contract": {
+    "kind": "chart",
+    "id": "recession"
+  },
+  "dip-buying": {
+    "kind": "chart",
+    "id": "dipbuy"
+  },
+  "dip buying": {
+    "kind": "chart",
+    "id": "dipbuy"
+  },
+  "pounce": {
+    "kind": "chart",
+    "id": "dipbuy"
+  },
+  "oversold": {
+    "kind": "chart",
+    "id": "dipbuy"
+  },
+  "basis points": {
+    "kind": "chart",
+    "id": "basispoints"
+  },
+  "fractionally": {
+    "kind": "chart",
+    "id": "basispoints"
+  },
+  "year-over-year": {
+    "kind": "chart",
+    "id": "yoy"
+  },
+  "sequentially": {
+    "kind": "chart",
+    "id": "yoy"
+  },
+  "annualized": {
+    "kind": "chart",
+    "id": "yoy"
+  },
+  "run rate": {
+    "kind": "chart",
+    "id": "yoy"
+  },
+  "quarter": {
+    "kind": "chart",
+    "id": "yoy"
+  },
+  "quarters": {
+    "kind": "chart",
+    "id": "yoy"
+  },
+  "fiscal year": {
+    "kind": "chart",
+    "id": "yoy"
+  },
+  "deficit": {
+    "kind": "chart",
+    "id": "deficit"
+  },
+  "in the red": {
+    "kind": "chart",
+    "id": "deficit"
+  },
+  "operating loss": {
+    "kind": "chart",
+    "id": "deficit"
+  },
+  "earnings": {
+    "kind": "chart",
+    "id": "earnings"
+  },
+  "earning": {
+    "kind": "chart",
+    "id": "earnings"
+  },
+  "revenue": {
+    "kind": "chart",
+    "id": "earnings"
+  },
+  "returns": {
+    "kind": "chart",
+    "id": "earnings"
+  },
+  "payoff": {
+    "kind": "chart",
+    "id": "earnings"
+  },
+  "lucrative": {
+    "kind": "chart",
+    "id": "earnings"
+  },
+  "juicy": {
+    "kind": "chart",
+    "id": "earnings"
+  },
+  "performance": {
+    "kind": "chart",
+    "id": "earnings"
+  },
+  "fare": {
+    "kind": "chart",
+    "id": "earnings"
+  },
+  "guidance": {
+    "kind": "chart",
+    "id": "outlook"
+  },
+  "outlook": {
+    "kind": "chart",
+    "id": "outlook"
+  },
+  "prospects": {
+    "kind": "chart",
+    "id": "outlook"
+  },
+  "expectation": {
+    "kind": "chart",
+    "id": "outlook"
+  },
+  "foreseeable": {
+    "kind": "chart",
+    "id": "outlook"
+  },
+  "on course": {
+    "kind": "chart",
+    "id": "outlook"
+  },
+  "on track": {
+    "kind": "chart",
+    "id": "outlook"
+  },
+  "leading indicator": {
+    "kind": "chart",
+    "id": "outlook"
+  },
+  "indicator": {
+    "kind": "chart",
+    "id": "outlook"
+  },
+  "barometer": {
+    "kind": "chart",
+    "id": "outlook"
+  },
+  "gauge": {
+    "kind": "chart",
+    "id": "outlook"
+  },
+  "benchmark": {
+    "kind": "chart",
+    "id": "outlook"
+  },
+  "statistics": {
+    "kind": "chart",
+    "id": "outlook"
+  },
+  "headwind": {
+    "kind": "chart",
+    "id": "headwind"
+  },
+  "adverse": {
+    "kind": "chart",
+    "id": "headwind"
+  },
+  "setback": {
+    "kind": "chart",
+    "id": "headwind"
+  },
+  "disruption": {
+    "kind": "chart",
+    "id": "headwind"
+  },
+  "derail": {
+    "kind": "chart",
+    "id": "headwind"
+  },
+  "aftermath": {
+    "kind": "chart",
+    "id": "headwind"
+  },
+  "momentum": {
+    "kind": "chart",
+    "id": "momentum"
+  },
+  "keep pace with": {
+    "kind": "chart",
+    "id": "momentum"
+  },
+  "clip": {
+    "kind": "chart",
+    "id": "momentum"
+  },
+  "steepen": {
+    "kind": "chart",
+    "id": "momentum"
+  },
+  "peak": {
+    "kind": "chart",
+    "id": "peak"
+  },
+  "milestone": {
+    "kind": "chart",
+    "id": "peak"
+  },
+  "cyclical": {
+    "kind": "chart",
+    "id": "cycle"
+  },
+  "seasonality": {
+    "kind": "chart",
+    "id": "cycle"
+  },
+  "rotation": {
+    "kind": "chart",
+    "id": "cycle"
+  },
+  "continuity": {
+    "kind": "chart",
+    "id": "cycle"
+  },
+  "vertical integration": {
+    "kind": "chart",
+    "id": "vertical"
+  },
+  "vertically integrated": {
+    "kind": "chart",
+    "id": "vertical"
+  },
+  "integrated": {
+    "kind": "chart",
+    "id": "vertical"
+  },
+  "layers": {
+    "kind": "chart",
+    "id": "vertical"
+  },
+  "hierarchy": {
+    "kind": "chart",
+    "id": "vertical"
+  },
+  "chipset": {
+    "kind": "chart",
+    "id": "chip"
+  },
+  "semiconductor": {
+    "kind": "chart",
+    "id": "chip"
+  },
+  "hardware": {
+    "kind": "chart",
+    "id": "chip"
+  },
+  "compute": {
+    "kind": "chart",
+    "id": "chip"
+  },
+  "accelerated computing": {
+    "kind": "chart",
+    "id": "chip"
+  },
+  "compute-intensive": {
+    "kind": "chart",
+    "id": "chip"
+  },
+  "workloads": {
+    "kind": "chart",
+    "id": "chip"
+  },
+  "inference": {
+    "kind": "chart",
+    "id": "chip"
+  },
+  "infrastructure": {
+    "kind": "chart",
+    "id": "factory"
+  },
+  "build-out": {
+    "kind": "chart",
+    "id": "factory"
+  },
+  "manufacturing": {
+    "kind": "chart",
+    "id": "factory"
+  },
+  "volume production": {
+    "kind": "chart",
+    "id": "factory"
+  },
+  "refinery": {
+    "kind": "chart",
+    "id": "factory"
+  },
+  "contractor": {
+    "kind": "chart",
+    "id": "factory"
+  },
+  "makers": {
+    "kind": "chart",
+    "id": "factory"
+  },
+  "manufacturer": {
+    "kind": "chart",
+    "id": "factory"
+  },
+  "produces": {
+    "kind": "chart",
+    "id": "factory"
+  },
+  "cycle time": {
+    "kind": "chart",
+    "id": "factory"
+  },
+  "spacefaring": {
+    "kind": "chart",
+    "id": "rocket"
+  },
+  "reusable": {
+    "kind": "chart",
+    "id": "rocket"
+  },
+  "reusability": {
+    "kind": "chart",
+    "id": "rocket"
+  },
+  "reuse": {
+    "kind": "chart",
+    "id": "rocket"
+  },
+  "heat shield": {
+    "kind": "chart",
+    "id": "rocket"
+  },
+  "multiplanetary": {
+    "kind": "chart",
+    "id": "planets"
+  },
+  "terrestrial": {
+    "kind": "chart",
+    "id": "planets"
+  },
+  "biosphere": {
+    "kind": "chart",
+    "id": "planets"
+  },
+  "civilization": {
+    "kind": "chart",
+    "id": "planets"
+  },
+  "preservation": {
+    "kind": "chart",
+    "id": "planets"
+  },
+  "power efficient": {
+    "kind": "chart",
+    "id": "energy"
+  },
+  "hydrocarbon": {
+    "kind": "chart",
+    "id": "energy"
+  },
+  "buffer": {
+    "kind": "chart",
+    "id": "energy"
+  },
+  "depleted": {
+    "kind": "chart",
+    "id": "energy"
+  },
+  "unlock": {
+    "kind": "chart",
+    "id": "unlock"
+  },
+  "unencumbered": {
+    "kind": "chart",
+    "id": "unlock"
+  },
+  "hedge": {
+    "kind": "chart",
+    "id": "hedge"
+  },
+  "resilient": {
+    "kind": "chart",
+    "id": "hedge"
+  },
+  "vulnerability": {
+    "kind": "chart",
+    "id": "hedge"
+  },
+  "warned": {
+    "kind": "chart",
+    "id": "warning"
+  },
+  "caution": {
+    "kind": "chart",
+    "id": "warning"
+  },
+  "cautiously": {
+    "kind": "chart",
+    "id": "warning"
+  },
+  "cautious": {
+    "kind": "chart",
+    "id": "warning"
+  },
+  "backlash": {
+    "kind": "chart",
+    "id": "warning"
+  },
+  "consternation": {
+    "kind": "chart",
+    "id": "warning"
+  },
+  "unnerved": {
+    "kind": "chart",
+    "id": "warning"
+  },
+  "incidents": {
+    "kind": "chart",
+    "id": "warning"
+  },
+  "analysis": {
+    "kind": "chart",
+    "id": "search"
+  },
+  "uncover": {
+    "kind": "chart",
+    "id": "search"
+  },
+  "inspection": {
+    "kind": "chart",
+    "id": "search"
+  },
+  "survey": {
+    "kind": "chart",
+    "id": "search"
+  },
+  "researchers": {
+    "kind": "chart",
+    "id": "search"
+  },
+  "evidence": {
+    "kind": "chart",
+    "id": "search"
+  },
+  "disclose": {
+    "kind": "chart",
+    "id": "search"
+  },
+  "cite": {
+    "kind": "chart",
+    "id": "search"
+  },
+  "evaluate": {
+    "kind": "chart",
+    "id": "search"
+  },
+  "distinguish": {
+    "kind": "chart",
+    "id": "search"
+  },
+  "signal": {
+    "kind": "chart",
+    "id": "signal"
+  },
+  "pointing": {
+    "kind": "chart",
+    "id": "signal"
+  },
+  "voice": {
+    "kind": "chart",
+    "id": "signal"
+  },
+  "commentaries": {
+    "kind": "chart",
+    "id": "signal"
+  },
+  "commentary": {
+    "kind": "chart",
+    "id": "signal"
+  },
+  "inform": {
+    "kind": "chart",
+    "id": "signal"
+  },
+  "sentiment": {
+    "kind": "chart",
+    "id": "signal"
+  },
+  "handshake": {
+    "kind": "chart",
+    "id": "handshake"
+  },
+  "mutual": {
+    "kind": "chart",
+    "id": "handshake"
+  },
+  "forge": {
+    "kind": "chart",
+    "id": "handshake"
+  },
+  "acquire": {
+    "kind": "chart",
+    "id": "handshake"
+  },
+  "timing": {
+    "kind": "chart",
+    "id": "clock"
+  },
+  "instantly": {
+    "kind": "chart",
+    "id": "clock"
+  },
+  "sooner": {
+    "kind": "chart",
+    "id": "clock"
+  },
+  "interim": {
+    "kind": "chart",
+    "id": "clock"
+  },
+  "prolonged": {
+    "kind": "chart",
+    "id": "clock"
+  },
+  "lasting": {
+    "kind": "chart",
+    "id": "clock"
+  },
+  "persistent": {
+    "kind": "chart",
+    "id": "clock"
+  },
+  "tenure": {
+    "kind": "chart",
+    "id": "clock"
+  },
+  "highly anticipated": {
+    "kind": "chart",
+    "id": "clock"
+  },
+  "prioritize": {
+    "kind": "chart",
+    "id": "target"
+  },
+  "opportunity": {
+    "kind": "chart",
+    "id": "target"
+  },
+  "first mover": {
+    "kind": "chart",
+    "id": "target"
+  },
+  "poised to": {
+    "kind": "chart",
+    "id": "target"
+  },
+  "ambition": {
+    "kind": "chart",
+    "id": "target"
+  },
+  "outweighs": {
+    "kind": "chart",
+    "id": "compare"
+  },
+  "comparable": {
+    "kind": "chart",
+    "id": "compare"
+  },
+  "significant": {
+    "kind": "chart",
+    "id": "compare"
+  },
+  "substantial": {
+    "kind": "chart",
+    "id": "compare"
+  },
+  "tremendous": {
+    "kind": "chart",
+    "id": "compare"
+  },
+  "magnitude": {
+    "kind": "chart",
+    "id": "compare"
+  },
+  "hundredfold": {
+    "kind": "chart",
+    "id": "compare"
+  },
+  "maximize": {
+    "kind": "chart",
+    "id": "compare"
+  },
+  "cheaper": {
+    "kind": "chart",
+    "id": "compare"
+  },
+  "advantage": {
+    "kind": "chart",
+    "id": "compare"
+  },
+  "competitive advantage": {
+    "kind": "chart",
+    "id": "compare"
+  },
+  "consequential": {
+    "kind": "chart",
+    "id": "compare"
+  },
+  "slash": {
+    "kind": "chart",
+    "id": "slash"
+  },
+  "phase out": {
+    "kind": "chart",
+    "id": "slash"
+  },
+  "diminish": {
+    "kind": "chart",
+    "id": "slash"
+  },
+  "diminishing returns": {
+    "kind": "chart",
+    "id": "slash"
+  },
+  "halving": {
+    "kind": "chart",
+    "id": "slash"
+  },
+  "amass": {
+    "kind": "chart",
+    "id": "wealth"
+  },
+  "abundance": {
+    "kind": "chart",
+    "id": "wealth"
+  },
+  "assets": {
+    "kind": "chart",
+    "id": "wealth"
+  },
+  "wealthy": {
+    "kind": "chart",
+    "id": "wealth"
+  },
+  "mass-affluent": {
+    "kind": "chart",
+    "id": "wealth"
+  },
+  "about-face": {
+    "kind": "chart",
+    "id": "aboutface"
+  },
+  "shift": {
+    "kind": "chart",
+    "id": "aboutface"
+  },
+  "reshape": {
+    "kind": "chart",
+    "id": "aboutface"
+  },
+  "reinvent": {
+    "kind": "chart",
+    "id": "aboutface"
+  },
+  "transition": {
+    "kind": "chart",
+    "id": "aboutface"
+  },
+  "normalisation": {
+    "kind": "chart",
+    "id": "aboutface"
+  },
+  "normalization": {
+    "kind": "chart",
+    "id": "aboutface"
+  },
+  "devolve": {
+    "kind": "chart",
+    "id": "aboutface"
+  },
+  "trajectory": {
+    "kind": "chart",
+    "id": "trajectory"
+  },
+  "extrapolate": {
+    "kind": "chart",
+    "id": "trajectory"
+  },
+  "estimates": {
+    "kind": "chart",
+    "id": "trajectory"
+  },
+  "estimate": {
+    "kind": "chart",
+    "id": "trajectory"
+  },
+  "assuming": {
+    "kind": "chart",
+    "id": "trajectory"
+  },
+  "assume": {
+    "kind": "chart",
+    "id": "trajectory"
+  },
+  "priced in": {
+    "kind": "chart",
+    "id": "pricedin"
+  },
+  "creditworthiness": {
+    "kind": "chart",
+    "id": "credit"
+  },
+  "junk": {
+    "kind": "chart",
+    "id": "credit"
+  },
+  "securities": {
+    "kind": "chart",
+    "id": "credit"
+  },
+  "securitize": {
+    "kind": "chart",
+    "id": "credit"
+  },
+  "private equity": {
+    "kind": "chart",
+    "id": "credit"
+  },
+  "equities": {
+    "kind": "chart",
+    "id": "credit"
+  },
+  "antitrust": {
+    "kind": "chart",
+    "id": "legal"
+  },
+  "regulator": {
+    "kind": "chart",
+    "id": "legal"
+  },
+  "regulators": {
+    "kind": "chart",
+    "id": "legal"
+  },
+  "regulatory": {
+    "kind": "chart",
+    "id": "legal"
+  },
+  "subpoena": {
+    "kind": "chart",
+    "id": "legal"
+  },
+  "damages": {
+    "kind": "chart",
+    "id": "legal"
+  },
+  "provision": {
+    "kind": "chart",
+    "id": "legal"
+  },
+  "impose": {
+    "kind": "chart",
+    "id": "legal"
+  },
+  "supervision": {
+    "kind": "chart",
+    "id": "legal"
+  },
+  "unsupervised": {
+    "kind": "chart",
+    "id": "legal"
+  },
+  "subsidy": {
+    "kind": "chart",
+    "id": "subsidy"
+  },
+  "foot the bill": {
+    "kind": "chart",
+    "id": "subsidy"
+  },
+  "compensate": {
+    "kind": "chart",
+    "id": "subsidy"
+  },
+  "household": {
+    "kind": "chart",
+    "id": "house"
+  },
+  "dormitory": {
+    "kind": "chart",
+    "id": "house"
+  },
+  "trifecta": {
+    "kind": "chart",
+    "id": "trifecta"
+  },
+  "minutes": {
+    "kind": "chart",
+    "id": "document"
+  },
+  "specification": {
+    "kind": "chart",
+    "id": "document"
+  },
+  "contents": {
+    "kind": "chart",
+    "id": "document"
+  },
+  "requirement": {
+    "kind": "chart",
+    "id": "document"
+  },
+  "pledge": {
+    "kind": "chart",
+    "id": "document"
+  },
+  "commitment": {
+    "kind": "chart",
+    "id": "document"
+  },
+  "committed": {
+    "kind": "chart",
+    "id": "document"
+  },
+  "conclusion": {
+    "kind": "chart",
+    "id": "document"
+  },
+  "reinforcement learning": {
+    "kind": "chart",
+    "id": "brain"
+  },
+  "scaling laws": {
+    "kind": "chart",
+    "id": "brain"
+  },
+  "qubits": {
+    "kind": "chart",
+    "id": "brain"
+  },
+  "superposition": {
+    "kind": "chart",
+    "id": "brain"
+  },
+  "decoherence": {
+    "kind": "chart",
+    "id": "brain"
+  },
+  "dephasing": {
+    "kind": "chart",
+    "id": "brain"
+  },
+  "entangled": {
+    "kind": "chart",
+    "id": "brain"
+  },
+  "consciousness": {
+    "kind": "chart",
+    "id": "brain"
+  },
+  "psychology": {
+    "kind": "chart",
+    "id": "brain"
+  },
+  "truth-seeking": {
+    "kind": "chart",
+    "id": "brain"
+  },
+  "initialized": {
+    "kind": "chart",
+    "id": "brain"
+  },
+  "error correction": {
+    "kind": "chart",
+    "id": "brain"
+  },
+  "fidelity": {
+    "kind": "chart",
+    "id": "brain"
+  },
+  "accuracy": {
+    "kind": "chart",
+    "id": "brain"
+  },
+  "bandwidth": {
+    "kind": "chart",
+    "id": "network"
+  },
+  "frequencies": {
+    "kind": "chart",
+    "id": "network"
+  },
+  "spectrum": {
+    "kind": "chart",
+    "id": "network"
+  },
+  "hyperconnected": {
+    "kind": "chart",
+    "id": "network"
+  },
+  "clouds": {
+    "kind": "chart",
+    "id": "network"
+  },
+  "interface": {
+    "kind": "chart",
+    "id": "network"
+  },
+  "platforms": {
+    "kind": "chart",
+    "id": "network"
+  },
+  "hub": {
+    "kind": "chart",
+    "id": "network"
+  },
+  "autonomous": {
+    "kind": "chart",
+    "id": "car"
+  },
+  "fleet": {
+    "kind": "chart",
+    "id": "car"
+  },
+  "shuttle": {
+    "kind": "chart",
+    "id": "car"
+  },
+  "fundamentals": {
+    "kind": "chart",
+    "id": "stack"
+  },
+  "fallback": {
+    "kind": "chart",
+    "id": "lock"
+  },
+  "retain": {
+    "kind": "chart",
+    "id": "lock"
+  },
+  "count on": {
+    "kind": "chart",
+    "id": "lock"
+  },
+  "grip": {
+    "kind": "chart",
+    "id": "lock"
+  },
+  "growth engine": {
+    "kind": "chart",
+    "id": "growth"
+  },
+  "productivity": {
+    "kind": "chart",
+    "id": "growth"
+  },
+  "penetration": {
+    "kind": "chart",
+    "id": "growth"
+  },
+  "adoption": {
+    "kind": "chart",
+    "id": "growth"
+  },
+  "rollout": {
+    "kind": "chart",
+    "id": "growth"
+  },
+  "deploy": {
+    "kind": "chart",
+    "id": "growth"
+  },
+  "upgrade": {
+    "kind": "chart",
+    "id": "growth"
+  },
+  "dicey": {
+    "kind": "chart",
+    "id": "risk"
+  },
+  "gut-wrenching": {
+    "kind": "chart",
+    "id": "risk"
+  },
+  "violent": {
+    "kind": "chart",
+    "id": "risk"
+  },
+  "support": {
+    "kind": "chart",
+    "id": "support"
+  },
+  "underpinning": {
+    "kind": "chart",
+    "id": "support"
+  },
+  "cement": {
+    "kind": "chart",
+    "id": "support"
+  },
+  "humanoid": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🤖",
+    "caption": "人形機器人"
+  },
+  "actuators": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "⚙️",
+    "caption": "驅動關節"
+  },
+  "dexterity": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🖐️",
+    "caption": "靈巧的手"
+  },
+  "prototype": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🛠️",
+    "caption": "原型機"
+  },
+  "handset": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "📱",
+    "caption": "手機"
+  },
+  "sandwich": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🥪",
+    "caption": "三明治"
+  },
+  "dishes": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🍽️",
+    "caption": "碗盤"
+  },
+  "washing": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🧼",
+    "caption": "清洗"
+  },
+  "beverage": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🥤",
+    "caption": "飲料"
+  },
+  "traveling": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "✈️",
+    "caption": "出行旅行"
+  },
+  "immigrant": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🧳",
+    "caption": "移民"
+  },
+  "viewers": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "👀",
+    "caption": "觀眾"
+  },
+  "eye-popping": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "😮",
+    "caption": "令人瞠目"
+  },
+  "podcast": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🎤",
+    "caption": "節目"
+  },
+  "spotlight": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🔦",
+    "caption": "焦點"
+  },
+  "saga": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🎬",
+    "caption": "一連串風波"
+  },
+  "upbringing": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "👶",
+    "caption": "成長教養"
+  },
+  "inherit": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "👶",
+    "caption": "繼承接手"
+  },
+  "successor": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "👑",
+    "caption": "接班人"
+  },
+  "succession": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "👑",
+    "caption": "接班"
+  },
+  "heavyweight": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🏋️",
+    "caption": "重量級"
+  },
+  "privileged": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "👑",
+    "caption": "有特權"
+  },
+  "triumphant": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🏆",
+    "caption": "勝利得意"
+  },
+  "blockbuster": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🏆",
+    "caption": "大熱門"
+  },
+  "feat": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🏆",
+    "caption": "壯舉"
+  },
+  "holy grail": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🏆",
+    "caption": "終極目標"
+  },
+  "stellar": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🌟",
+    "caption": "出色"
+  },
+  "miracle": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "✨",
+    "caption": "奇蹟"
+  },
+  "tongue-in-cheek": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "😏",
+    "caption": "半開玩笑"
+  },
+  "ironically": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "😏",
+    "caption": "諷刺的是"
+  },
+  "rubble": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🧱",
+    "caption": "廢墟"
+  },
+  "scratch": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🧱",
+    "caption": "從零開始"
+  },
+  "from scratch": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🧱",
+    "caption": "從零開始"
+  },
+  "fire": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🔥",
+    "caption": "開除解僱"
+  },
+  "oust": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🚪",
+    "caption": "罷黜"
+  },
+  "ousted": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🚪",
+    "caption": "被趕下台"
+  },
+  "whirlwind": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🌪️",
+    "caption": "旋風式"
+  },
+  "resignation": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "📄",
+    "caption": "辭職"
+  },
+  "reinstatement": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "📄",
+    "caption": "復職"
+  },
+  "conversations": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "💬",
+    "caption": "討論對話"
+  },
+  "overture": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🎺",
+    "caption": "示好"
+  },
+  "reminds": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "💬",
+    "caption": "使想起"
+  },
+  "touched": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "💬",
+    "caption": "提到觸及"
+  },
+  "abandon": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🚪",
+    "caption": "放棄"
+  },
+  "advent": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🌱",
+    "caption": "來臨"
+  },
+  "alleviate": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🩹",
+    "caption": "減輕緩解"
+  },
+  "approach": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🧭",
+    "caption": "方法作法"
+  },
+  "arsenal": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🧰",
+    "caption": "武器庫"
+  },
+  "astounding": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "😮",
+    "caption": "驚人的"
+  },
+  "authentic": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "✅",
+    "caption": "真實的"
+  },
+  "behind the scenes": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🎬",
+    "caption": "在幕後"
+  },
+  "benefited": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "👍",
+    "caption": "受惠"
+  },
+  "biology": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🧬",
+    "caption": "生物學"
+  },
+  "blame game": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🎭",
+    "caption": "究責遊戲"
+  },
+  "brave": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "💪",
+    "caption": "勇敢面對"
+  },
+  "calamity": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🌧️",
+    "caption": "災難"
+  },
+  "capabilities": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🧰",
+    "caption": "能力實力"
+  },
+  "cast doubt": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🤔",
+    "caption": "使人懷疑"
+  },
+  "cede": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🏳️",
+    "caption": "割讓交出"
+  },
+  "challenge": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "⛰️",
+    "caption": "挑戰"
+  },
+  "chore": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🧹",
+    "caption": "雜務"
+  },
+  "cohorts": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "👥",
+    "caption": "同一類群體"
+  },
+  "collective": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "👥",
+    "caption": "集體的"
+  },
+  "compelling": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "✨",
+    "caption": "令人信服"
+  },
+  "competitors": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "⚔️",
+    "caption": "競爭對手"
+  },
+  "rival": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "⚔️",
+    "caption": "對手"
+  },
+  "confirm": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "✅",
+    "caption": "確認證實"
+  },
+  "conservative": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🐢",
+    "caption": "保守的"
+  },
+  "consistent": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "📏",
+    "caption": "持續穩定"
+  },
+  "contribute": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "➕",
+    "caption": "貢獻"
+  },
+  "conventional wisdom": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "📚",
+    "caption": "一般觀念"
+  },
+  "conventionally": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "📚",
+    "caption": "按照慣例"
+  },
+  "correlated": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🔗",
+    "caption": "相關聯"
+  },
+  "court": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🤝",
+    "caption": "爭取招攬"
+  },
+  "coveted": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "💎",
+    "caption": "搶手的"
+  },
+  "dedicated": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🎯",
+    "caption": "專用專門"
+  },
+  "definitive": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "✅",
+    "caption": "正式確定"
+  },
+  "demonstrate": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "👆",
+    "caption": "證明示範"
+  },
+  "demonstrates": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "👆",
+    "caption": "顯示證明"
+  },
+  "deprive": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🚫",
+    "caption": "剝奪"
+  },
+  "determinant": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🔑",
+    "caption": "決定因素"
+  },
+  "developments": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🛠️",
+    "caption": "進展開發"
+  },
+  "differently": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "↔️",
+    "caption": "不同方式"
+  },
+  "dimension": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "📐",
+    "caption": "面向層面"
+  },
+  "discourage": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "👎",
+    "caption": "勸阻"
+  },
+  "dog": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🐶",
+    "caption": "一直困擾"
+  },
+  "dramatically": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "✨",
+    "caption": "大幅急劇"
+  },
+  "elaborate": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "✏️",
+    "caption": "詳細說明"
+  },
+  "elegance": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "✨",
+    "caption": "優雅"
+  },
+  "embarrassment": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "😅",
+    "caption": "尷尬難堪"
+  },
+  "embodiment": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🪞",
+    "caption": "化身"
+  },
+  "emboldened": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "😎",
+    "caption": "受到鼓舞"
+  },
+  "empower": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🦸",
+    "caption": "賦予權力"
+  },
+  "endeavor": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🚩",
+    "caption": "努力嘗試"
+  },
+  "engaged": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🙋",
+    "caption": "積極參與"
+  },
+  "enrichment": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🧪",
+    "caption": "濃縮充實"
+  },
+  "ensue": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "➡️",
+    "caption": "接著發生"
+  },
+  "entity": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🏢",
+    "caption": "實體公司"
+  },
+  "extraordinary": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "✨",
+    "caption": "非凡特別"
+  },
+  "factor": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🔢",
+    "caption": "倍數因子"
+  },
+  "far-reaching": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🌊",
+    "caption": "影響深遠"
+  },
+  "favor": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "👍",
+    "caption": "有利於"
+  },
+  "favorite": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🥇",
+    "caption": "熱門馬"
+  },
+  "feedback": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🪞",
+    "caption": "回饋"
+  },
+  "fiercest": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🔥",
+    "caption": "最激烈"
+  },
+  "first principles": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "📐",
+    "caption": "第一原理"
+  },
+  "flexible": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🤸",
+    "caption": "有彈性"
+  },
+  "float": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "💭",
+    "caption": "提出討論"
+  },
+  "follow suit": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "👥",
+    "caption": "跟進效法"
+  },
+  "fool's errand": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🙃",
+    "caption": "徒勞無功"
+  },
+  "gathering": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🧺",
+    "caption": "蒐集"
+  },
+  "gnawing": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "😬",
+    "caption": "揮之不去"
+  },
+  "humble": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🌱",
+    "caption": "謙卑微小"
+  },
+  "ignominious": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "😅",
+    "caption": "不光彩"
+  },
+  "implication": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "💭",
+    "caption": "意涵影響"
+  },
+  "in-kind": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🎁",
+    "caption": "實物交割"
+  },
+  "incremental": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "➕",
+    "caption": "增量的"
+  },
+  "independently": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🧍",
+    "caption": "獨立地"
+  },
+  "infinite": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "♾️",
+    "caption": "無限的"
+  },
+  "ingrained": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🌳",
+    "caption": "根深蒂固"
+  },
+  "innate": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🌱",
+    "caption": "與生俱來"
+  },
+  "interactions": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🤝",
+    "caption": "往來互動"
+  },
+  "intervene": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🛑",
+    "caption": "介入干預"
+  },
+  "justify": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "⚖️",
+    "caption": "證明合理"
+  },
+  "legacy": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🏺",
+    "caption": "留下的影響"
+  },
+  "lofty": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🏔️",
+    "caption": "遠大的"
+  },
+  "meaningful": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "✨",
+    "caption": "重大有意義"
+  },
+  "moderation": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🎚️",
+    "caption": "趨緩適度"
+  },
+  "murky": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🌫️",
+    "caption": "模糊不清"
+  },
+  "no-brainer": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "💡",
+    "caption": "再明顯不過"
+  },
+  "notwithstanding": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "↔️",
+    "caption": "儘管"
+  },
+  "obsess": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🧠",
+    "caption": "過分擔心"
+  },
+  "optimized": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "⚙️",
+    "caption": "最佳化"
+  },
+  "out of sync": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🎵",
+    "caption": "不同步"
+  },
+  "poisoning the well": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "☠️",
+    "caption": "破壞後來機會"
+  },
+  "policymaker": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🏛️",
+    "caption": "決策者"
+  },
+  "potential": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🌱",
+    "caption": "潛在的"
+  },
+  "preliminary": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🚧",
+    "caption": "初步的"
+  },
+  "premarket": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🌅",
+    "caption": "盤前"
+  },
+  "preposterous": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🤪",
+    "caption": "荒謬可笑"
+  },
+  "pressure": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🧱",
+    "caption": "壓力"
+  },
+  "pride oneself on": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🏅",
+    "caption": "以…為傲"
+  },
+  "punch above one's weight": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🥊",
+    "caption": "超出自身實力"
+  },
+  "purpose-built": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🛠️",
+    "caption": "專門打造"
+  },
+  "quadrillion": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🔢",
+    "caption": "千兆"
+  },
+  "qualified": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🎓",
+    "caption": "合格的"
+  },
+  "ranking": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🏅",
+    "caption": "排名"
+  },
+  "ravage": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "💥",
+    "caption": "肆虐"
+  },
+  "reassure": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🤲",
+    "caption": "使安心"
+  },
+  "reliance": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🔗",
+    "caption": "依賴"
+  },
+  "renewed": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🌅",
+    "caption": "再度燃起"
+  },
+  "reportedly": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🗞️",
+    "caption": "據報導"
+  },
+  "represent": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🎗️",
+    "caption": "代表"
+  },
+  "responsibilities": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🧳",
+    "caption": "責任"
+  },
+  "restoring": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🔧",
+    "caption": "恢復重建"
+  },
+  "revolution": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "⚡",
+    "caption": "革命"
+  },
+  "sanguine": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "😊",
+    "caption": "樂觀的"
+  },
+  "scandal": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🗞️",
+    "caption": "醜聞"
+  },
+  "seldom": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🌙",
+    "caption": "很少不常"
+  },
+  "self-respecting": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🪞",
+    "caption": "有自尊的"
+  },
+  "self-sustaining": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🔄",
+    "caption": "自給自足"
+  },
+  "sidelines": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🪑",
+    "caption": "場邊旁觀"
+  },
+  "skeptical": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🤔",
+    "caption": "懷疑的"
+  },
+  "skimping": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🪙",
+    "caption": "吝嗇"
+  },
+  "static": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🧊",
+    "caption": "停滯的"
+  },
+  "steer clear of": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🚫",
+    "caption": "避開"
+  },
+  "stubborn": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🐂",
+    "caption": "居高不下"
+  },
+  "subscriber": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🔔",
+    "caption": "訂閱者"
+  },
+  "subsequently": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "➡️",
+    "caption": "隨後"
+  },
+  "substitute": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🔄",
+    "caption": "替代者"
+  },
+  "suffering": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "💔",
+    "caption": "痛苦磨難"
+  },
+  "suspected": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🕵️",
+    "caption": "疑似"
+  },
+  "sustained": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "⏳",
+    "caption": "持續的"
+  },
+  "sweep": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🧹",
+    "caption": "橫掃大勝"
+  },
+  "tackle": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🛠️",
+    "caption": "因應處理"
+  },
+  "take comfort in": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🫶",
+    "caption": "得到安慰"
+  },
+  "take heart": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "💛",
+    "caption": "振作"
+  },
+  "theoretically": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "📐",
+    "caption": "理論上"
+  },
+  "transferable": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🔄",
+    "caption": "可移轉"
+  },
+  "unexpected": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "😲",
+    "caption": "出乎意料"
+  },
+  "unreliable": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "⚠️",
+    "caption": "不可靠"
+  },
+  "upshot": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🏁",
+    "caption": "結果"
+  },
+  "urgency": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "⏰",
+    "caption": "急迫性"
+  },
+  "vanishingly slim": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🕯️",
+    "caption": "微乎其微"
+  },
+  "wean": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🍼",
+    "caption": "逐漸戒除"
+  },
+  "widespread": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🌍",
+    "caption": "普遍廣泛"
+  },
+  "conductors": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "⚡",
+    "caption": "導體"
+  },
+  "confidence": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "😎",
+    "caption": "信心"
+  },
+  "consequences": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "➡️",
+    "caption": "後果影響"
+  },
+  "operational excellence": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "⚙️",
+    "caption": "卓越營運"
+  },
+  "regain": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "↩️",
+    "caption": "重新獲得"
+  },
+  "seek out": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "🔍",
+    "caption": "主動尋找"
+  },
+  "substantially": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "📏",
+    "caption": "大幅地"
+  },
+  "underscore": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "📌",
+    "caption": "凸顯強調"
+  },
+  "whisker": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "📏",
+    "caption": "極小差距"
+  },
+  "marginal cost": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "➕",
+    "caption": "邊際成本"
+  },
+  "maturity": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "📅",
+    "caption": "到期／成熟"
+  },
+  "advocate": {
+    "kind": "emoji",
+    "id": "em",
+    "emoji": "📣",
+    "caption": "主張提倡"
+  }
+}

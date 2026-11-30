@@ -47,6 +47,7 @@
 | Stock Commentary: CBRS, NVDA, CRWV | ARK Invest Stock Commentary | 2026-11-27 |
 | [The AI Grinch Won’t Steal Christmas, but Watch Next Year](https://www.wsj.com/finance/stocks/the-ai-grinch-wont-steal-christmas-but-watch-next-year-b5b2dd7a) | WSJ Markets A.M. | 2026-11-25 |
 | [Why Shared Wires Can Spread Dephasing in Quantum Computers](https://arxiv.org/abs/2611.13156) | arXiv | 2026-11-09 |
+| [The $450 Billion Rush Into Stocks](https://www.wsj.com/world/americans-have-more-riding-on-the-stock-market-than-ever-69846861) | WSJ The 10-Point | 2026-11-28 |
 
 文章版權屬於原出版者。網路版只引用出題用的少量短句（每篇最多 15 句），不放全文；**全文請看原文**（多數需訂閱）。
 

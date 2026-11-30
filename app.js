@@ -262,7 +262,10 @@ async function startGame(lid, mode) {
   if (mode === "listen") G.items = shuffle(lv.listening).slice(0, ROUND).map(x => sent(x.sid)).filter(Boolean);
   if (mode === "fill") G.items = shuffle(lv.fill).slice(0, ROUND).map(x => ({ s: sent(x.sid), answer: x.answer })).filter(x => x.s);
   if (mode === "vocab") G.items = buildDeck(lv);
-  if (!G.items.length) { toast(mode === "vocab" ? "🎉 今天的單字都複習完了！" : "這關沒有題目"); G = null; return; }
+  if (!G.items.length) {
+    if (mode === "vocab" && toeicFilter() !== "all") { go("game"); setProgress(); qVocabEmpty(); return; }
+    toast(mode === "vocab" ? "🎉 今天的單字都複習完了！" : "這關沒有題目"); G = null; return;
+  }
   go("game"); setProgress(); nextQ();
 }
 function nextQ() {
@@ -422,9 +425,51 @@ function qFill() {
 }
 
 /* ---------- 🃏 單字卡（間隔重複） ---------- */
+function toeicFilter() {
+  const v = S.toeicFilter;
+  return (v === "750" || v === "850" || v === "990" || v === "專業") ? v : "all";
+}
+function toeicOf(v) {
+  return (typeof lookupToeic === "function" && lookupToeic(v.word, v)) || v.toeic || "";
+}
+function lvFilterHTML() {
+  const cur = toeicFilter();
+  const opts = [["all", "全部", ""], ["750", "750", "t750"], ["850", "850", "t850"], ["990", "990", "t990"], ["專業", "專業", "tpro"]];
+  return `<div class="lvfilter" id="lvFilter">` + opts.map(([k, lab, cls]) =>
+    `<button type="button" class="lvfchip ${cls}${cur === k ? " on" : ""}" data-lv="${k}">${lab}</button>`
+  ).join("") + `</div>`;
+}
+function bindLvFilter() {
+  const box = $("#lvFilter");
+  if (!box) return;
+  box.onclick = ev => ev.stopPropagation();
+  box.querySelectorAll("[data-lv]").forEach(b => b.onclick = ev => {
+    ev.stopPropagation();
+    const next = b.dataset.lv;
+    if (next === toeicFilter()) return;
+    S.toeicFilter = next; save();
+    if (G && G.mode === "vocab") {
+      G.items = buildDeck(G.lv);
+      G.i = 0; G.right = 0; G.combo = 0;
+      setProgress();
+      if (!G.items.length) qVocabEmpty();
+      else qVocab();
+    }
+  });
+}
+function qVocabEmpty() {
+  const allDone = toeicFilter() === "all";
+  $("#qCol").innerHTML = lvFilterHTML() + `<div class="qLabel">${allDone ? "今天的單字都複習完了" : "這個程度目前沒有可練習的單字"}</div>
+    <div class="lvempty">${allDone ? "🎉 明天再來，或回首頁選別關。" : "換一個程度，或選「全部」看看。"}</div>`;
+  bindLvFilter();
+}
 function buildDeck(lv) {
-  const now = Date.now(), due = [], fresh = [];
-  lv.vocab.forEach(v => { const c = S.srs[srsKey(lv.id, v.word)]; if (!c) fresh.push(v); else if (c.due <= now) due.push(v); });
+  const now = Date.now(), due = [], fresh = [], want = toeicFilter();
+  (lv.vocab || []).forEach(v => {
+    if (want !== "all" && toeicOf(v) !== want) return;
+    const c = S.srs[srsKey(lv.id, v.word)];
+    if (!c) fresh.push(v); else if (c.due <= now) due.push(v);
+  });
   due.sort((a, b) => S.srs[srsKey(lv.id, a.word)].box - S.srs[srsKey(lv.id, b.word)].box);
   return [...due, ...fresh.slice(0, Math.max(0, 15 - due.length))].slice(0, 20);
 }
@@ -436,11 +481,12 @@ function qVocab() {
   const v = G.items[G.i], lv = G.lv, s = lv.sentences[v.sid] || { en: "", start: 0, end: 0 };
   const key = srsKey(lv.id, v.word), c = S.srs[key] || { box: 0, due: 0, seen: 0 };
   const boxes = [1, 2, 3, 4, 5, 6].map(i => `<i class="${c.box >= i ? "on" : ""}"></i>`).join("");
-  $("#qCol").innerHTML = `<div class="qLabel">第 ${G.i + 1} / ${G.items.length} 張　${c.seen ? "🔁 複習" : "🆕 新單字"}　點卡片翻面</div>
+  $("#qCol").innerHTML = lvFilterHTML() + `<div class="qLabel">第 ${G.i + 1} / ${G.items.length} 張　${c.seen ? "🔁 複習" : "🆕 新單字"}　點卡片翻面</div>
     <div class="flash" id="card"><div class="flashIn">
-      <div class="face front">${typeof wordVisualHTML==="function"?wordVisualHTML(v.word,v.pos,v.visual):""}<div class="word">${esc(v.word)}</div><div class="pos">${esc(v.pos || "")}</div><div class="boxes">${boxes}</div>
+      <div class="face front">${typeof wordVisualHTML==="function"?wordVisualHTML(v.word,v.pos,v.visual):""}<div class="word">${esc(v.word)}</div><div class="posrow">${typeof toeicBadgeHTML==="function"?toeicBadgeHTML(v.word,v):""}${v.pos ? `<div class="pos">${esc(v.pos)}</div>` : ""}</div><div class="boxes">${boxes}</div>
         <div style="margin-top:12px;opacity:.8">🤔 想一下中文意思…</div></div>
       <div class="face back">${typeof wordVisualHTML==="function"?wordVisualHTML(v.word,v.pos,v.visual):""}
+        <div class="posrow">${typeof toeicBadgeHTML==="function"?toeicBadgeHTML(v.word,v):""}</div>
         ${v.zh ? `<div class="meaning">${esc(v.zh)}</div>` :
         `<div class="meaning">❓ 還沒有中文</div><div class="edit" onclick="event.stopPropagation()"><input id="zhIn" placeholder="輸入中文意思"><button class="btn sm" id="zhSave">💾</button>
           <a class="btn sm" target="_blank" href="https://dictionary.cambridge.org/zht/詞典/英語-漢語-繁體/${encodeURIComponent(v.word)}">🔎 查</a></div>`}
@@ -454,6 +500,7 @@ function qVocab() {
     <div class="rate" id="rate" style="visibility:hidden">
       <button class="btn b1" data-r="0">❌ 不記得</button><button class="btn b2" data-r="1">🤔 有點印象</button><button class="btn b3" data-r="2">✅ 記得</button></div>`;
   const card = $("#card");
+  bindLvFilter();
   if (typeof bindSynChips==="function") bindSynChips(card);
   card.onclick = () => { card.classList.toggle("flip"); $("#rate").style.visibility = "visible"; };
   $("#vSay").onclick = () => speak(v.word);
@@ -515,7 +562,7 @@ function markVocabIdx(text, words) {
 }
 function showWord(v) {
   if (!v) return;
-  $("#popIn").innerHTML = `${typeof wordVisualHTML==="function"?wordVisualHTML(v.word,v.pos,v.visual):""}<div class="word" style="font-size:36px">${esc(v.word)}</div><div class="pos">${esc(v.pos || "")}</div>
+  $("#popIn").innerHTML = `${typeof wordVisualHTML==="function"?wordVisualHTML(v.word,v.pos,v.visual):""}<div class="word" style="font-size:36px">${esc(v.word)}</div><div class="posrow">${typeof toeicBadgeHTML==="function"?toeicBadgeHTML(v.word,v):""}${v.pos ? `<div class="pos">${esc(v.pos)}</div>` : ""}</div>
     <div class="meaning" style="font-size:26px;margin:10px 0">${esc(v.zh || "❓")}</div>
     ${typeof wordSynHTML==="function"?wordSynHTML(v.word,v):""}
         ${v.usage ? `<div class="usage"><span class="tag">💡 用法</span>${esc(v.usage)}</div>` : ""}

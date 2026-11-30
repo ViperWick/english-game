@@ -223,3 +223,26 @@ main{max-width:1180px;margin:0 auto;padding:22px}
   .synchip small{font-size:10px}
   .synlab{font-size:11px}
 }
+
+
+/* TOEIC level badge + vocab-mode filter */
+.toelv{display:inline-block;border-radius:999px;padding:2px 8px;font-size:11px;font-weight:800;letter-spacing:.03em;line-height:1.4;vertical-align:middle}
+.toelv.t750{background:#14532d;color:#bbf7d0;border:1px solid #22c55e}
+.toelv.t850{background:#1e3a8a;color:#bfdbfe;border:1px solid #60a5fa}
+.toelv.t990{background:#4c1d95;color:#ddd6fe;border:1px solid #a78bfa}
+.toelv.tpro{background:#334155;color:#e2e8f0;border:1px solid #94a3b8}
+.posrow{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:6px}
+.posrow .pos{margin-top:0}
+.lvfilter{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;margin:0 0 10px}
+.lvfchip{border:1px solid #3b4270;background:#1a1f45;color:#e2e8f0;border-radius:999px;padding:6px 11px;font-size:13px;font-weight:800;font-family:inherit;cursor:pointer;min-height:34px;line-height:1}
+.lvfchip.on{outline:2px solid #fbbf24;background:#2a3168}
+.lvfchip.t750.on{background:#14532d;outline-color:#22c55e}
+.lvfchip.t850.on{background:#1e3a8a;outline-color:#60a5fa}
+.lvfchip.t990.on{background:#4c1d95;outline-color:#a78bfa}
+.lvfchip.tpro.on{background:#334155;outline-color:#94a3b8}
+.lvempty{text-align:center;opacity:.85;padding:18px 10px;font-size:16px}
+@media(max-width:600px){
+  .lvfilter{gap:5px;margin:0 0 8px}
+  .lvfchip{padding:6px 9px;font-size:12px;min-height:32px}
+  .toelv{font-size:10px;padding:2px 7px}
+}

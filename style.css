@@ -97,6 +97,8 @@ main{max-width:1180px;margin:0 auto;padding:22px}
 .meaning{font-size:34px;font-weight:900;margin-bottom:14px}
 .ex{font-size:17px;line-height:1.5;opacity:.95}.ex mark{background:var(--gold);color:#111;border-radius:4px;padding:0 3px}
 .exzh{font-size:14px;opacity:.75;margin-top:6px}
+.exgram{font-size:13px;line-height:1.45;margin-top:6px;color:#fde68a;opacity:.95}
+.explain .exgram{color:#fde68a;opacity:.95;margin-top:6px}
 .boxes{display:flex;gap:4px;justify-content:center;margin-top:10px}
 .boxes i{width:22px;height:8px;border-radius:4px;background:#ffffff30}.boxes i.on{background:var(--gold)}
 .rate{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}

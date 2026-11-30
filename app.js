@@ -334,9 +334,13 @@ function itemExplain(x) {
   if (!x) return "";
   return x.explain || x.explanation || x.why || x["詳解"] || x.rationale || x.analysis || "";
 }
+function sentGrammar(s) {
+  return s && (s.grammar || s.grammar_zh) || "";
+}
 function zhLine(s) {
   const zh = s && (s.zh || s.meaning || s.translation);
-  return zh ? `<div class="zh">🇹🇼 ${esc(zh)}</div>` : "";
+  const g = sentGrammar(s);
+  return (zh ? `<div class="zh">🇹🇼 ${esc(zh)}</div>` : "") + (g ? `<div class="exgram">📝 ${esc(g)}</div>` : "");
 }
 function showFeedback(ok, s, extra, info) {
   info = info || {};
@@ -440,7 +444,7 @@ function qVocab() {
         `<div class="meaning">❓ 還沒有中文</div><div class="edit" onclick="event.stopPropagation()"><input id="zhIn" placeholder="輸入中文意思"><button class="btn sm" id="zhSave">💾</button>
           <a class="btn sm" target="_blank" href="https://dictionary.cambridge.org/zht/詞典/英語-漢語-繁體/${encodeURIComponent(v.word)}">🔎 查</a></div>`}
         ${v.usage ? `<div class="usage"><span class="tag">💡 用法</span>${esc(v.usage)}</div>` : ""}
-        ${s.en ? `<div class="exBox"><span class="tag">${lv.type === "article" ? "📰 原文" : "🎬 影片原句"}</span><div class="ex">“${highlight(s.en, v.word)}”</div>${s.zh ? `<div class="exzh">${esc(s.zh)}</div>` : ""}</div>` : ""}
+        ${s.en ? `<div class="exBox"><span class="tag">${lv.type === "article" ? "📰 原文" : "🎬 影片原句"}</span><div class="ex">“${highlight(s.en, v.word)}”</div>${s.zh ? `<div class="exzh">${esc(s.zh)}</div>` : ""}${sentGrammar(s) ? `<div class="exgram">📝 ${esc(sentGrammar(s))}</div>` : ""}</div>` : ""}
         ${v.example ? `<div class="exBox mine"><span class="tag">✍️ 自編例句</span><div class="ex">${highlight(v.example, v.word)}</div>${v.example_zh ? `<div class="exzh">${esc(v.example_zh)}</div>` : ""}</div>` : ""}
       </div></div></div>
     <div class="ctrl" style="grid-template-columns:1fr 1fr;margin-top:12px">

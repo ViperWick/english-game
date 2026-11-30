@@ -444,6 +444,7 @@ function qVocab() {
         ${v.zh ? `<div class="meaning">${esc(v.zh)}</div>` :
         `<div class="meaning">❓ 還沒有中文</div><div class="edit" onclick="event.stopPropagation()"><input id="zhIn" placeholder="輸入中文意思"><button class="btn sm" id="zhSave">💾</button>
           <a class="btn sm" target="_blank" href="https://dictionary.cambridge.org/zht/詞典/英語-漢語-繁體/${encodeURIComponent(v.word)}">🔎 查</a></div>`}
+        ${typeof wordSynHTML==="function"?wordSynHTML(v.word,v):""}
         ${v.usage ? `<div class="usage"><span class="tag">💡 用法</span>${esc(v.usage)}</div>` : ""}
         ${s.en ? `<div class="exBox"><span class="tag">${lv.type === "article" ? "📰 原文" : "🎬 影片原句"}</span><div class="ex">“${highlight(s.en, v.word)}”</div>${s.zh ? `<div class="exzh">${esc(s.zh)}</div>` : ""}${sentGrammar(s) ? `<div class="exgram">📝 ${esc(sentGrammar(s))}</div>` : ""}</div>` : ""}
         ${v.example ? `<div class="exBox mine"><span class="tag">✍️ 自編例句</span><div class="ex">${highlight(v.example, v.word)}</div>${v.example_zh ? `<div class="exzh">${esc(v.example_zh)}</div>` : ""}</div>` : ""}
@@ -453,6 +454,7 @@ function qVocab() {
     <div class="rate" id="rate" style="visibility:hidden">
       <button class="btn b1" data-r="0">❌ 不記得</button><button class="btn b2" data-r="1">🤔 有點印象</button><button class="btn b3" data-r="2">✅ 記得</button></div>`;
   const card = $("#card");
+  if (typeof bindSynChips==="function") bindSynChips(card);
   card.onclick = () => { card.classList.toggle("flip"); $("#rate").style.visibility = "visible"; };
   $("#vSay").onclick = () => speak(v.word);
   $("#vClip").onclick = () => s.en ? playSent(s) : speak(v.example || v.word);
@@ -515,9 +517,11 @@ function showWord(v) {
   if (!v) return;
   $("#popIn").innerHTML = `${typeof wordVisualHTML==="function"?wordVisualHTML(v.word,v.pos,v.visual):""}<div class="word" style="font-size:36px">${esc(v.word)}</div><div class="pos">${esc(v.pos || "")}</div>
     <div class="meaning" style="font-size:26px;margin:10px 0">${esc(v.zh || "❓")}</div>
-    ${v.usage ? `<div class="usage"><span class="tag">💡 用法</span>${esc(v.usage)}</div>` : ""}
+    ${typeof wordSynHTML==="function"?wordSynHTML(v.word,v):""}
+        ${v.usage ? `<div class="usage"><span class="tag">💡 用法</span>${esc(v.usage)}</div>` : ""}
     ${v.example ? `<div class="exBox mine"><span class="tag">✍️ 自編例句</span><div class="ex">${esc(v.example)}</div><div class="exzh">${esc(v.example_zh || "")}</div></div>` : ""}
     <div class="rBtns" style="margin-top:12px"><button class="btn" onclick="speak('${esc(v.word).replace(/'/g, "")}')">🗣️ 念</button><button class="btn primary" onclick="$('#pop').classList.remove('on')">好 👌</button></div>`;
+  if (typeof bindSynChips==="function") bindSynChips($("#popIn"));
   $("#pop").classList.add("on"); speak(v.word);
 }
 

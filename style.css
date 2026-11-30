@@ -209,3 +209,17 @@ main{max-width:1180px;margin:0 auto;padding:22px}
   #v-game.vocab .playerBox{max-height:132px}
   #v-game.vocab .flash{height:500px}
 }
+
+
+/* synonym / antonym chips on word-card backs */
+.synbox{width:100%;margin:6px 0 2px;text-align:left;flex:0 0 auto}
+.synrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:4px 0}
+.synlab{font-size:12px;font-weight:800;opacity:.92;white-space:nowrap}
+.synchip{border:0;border-radius:999px;padding:5px 10px;font-size:13px;line-height:1.25;background:rgba(255,255,255,.16);color:#fff;cursor:pointer;font-weight:700;font-family:inherit}
+.synchip small{font-weight:600;opacity:.85;margin-left:4px;font-size:11px}
+.synchip:active,.synchip:focus{background:rgba(251,191,36,.4);outline:none}
+@media(max-width:600px){
+  .synchip{padding:4px 8px;font-size:12px}
+  .synchip small{font-size:10px}
+  .synlab{font-size:11px}
+}

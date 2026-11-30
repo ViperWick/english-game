@@ -13717,5 +13717,359 @@
         "沒有孳息"
       ]
     ]
+  },
+  "credit spread": {
+    "syn": [
+      [
+        "yield gap",
+        "利差"
+      ],
+      [
+        "credit premium",
+        "信用溢價"
+      ],
+      [
+        "borrowing gap",
+        "借款利差"
+      ]
+    ],
+    "ant": [
+      [
+        "tight spread",
+        "利差收窄"
+      ],
+      [
+        "credit easing",
+        "信用寬鬆"
+      ]
+    ]
+  },
+  "resolution": {
+    "syn": [
+      [
+        "settlement",
+        "解決"
+      ],
+      [
+        "conclusion",
+        "了結"
+      ],
+      [
+        "clearing",
+        "塵埃落定"
+      ]
+    ],
+    "ant": [
+      [
+        "uncertainty",
+        "不確定"
+      ],
+      [
+        "deadlock",
+        "僵局"
+      ],
+      [
+        "stalemate",
+        "僵持"
+      ]
+    ]
+  },
+  "rate hike": {
+    "syn": [
+      [
+        "interest-rate increase",
+        "升息"
+      ],
+      [
+        "tightening",
+        "緊縮"
+      ],
+      [
+        "policy tightening",
+        "政策收緊"
+      ]
+    ],
+    "ant": [
+      [
+        "rate cut",
+        "降息"
+      ],
+      [
+        "easing",
+        "寬鬆"
+      ],
+      [
+        "rate cut cycle",
+        "降息循環"
+      ]
+    ]
+  },
+  "capex": {
+    "syn": [
+      [
+        "capital expenditure",
+        "資本支出"
+      ],
+      [
+        "investment spending",
+        "投資支出"
+      ],
+      [
+        "capital outlay",
+        "資本投入"
+      ]
+    ],
+    "ant": [
+      [
+        "spending cut",
+        "縮減支出"
+      ],
+      [
+        "capex freeze",
+        "凍結資本支出"
+      ]
+    ]
+  },
+  "dry powder": {
+    "syn": [
+      [
+        "spare cash",
+        "備用現金"
+      ],
+      [
+        "reserves",
+        "準備金"
+      ],
+      [
+        "liquid funds",
+        "流動資金"
+      ]
+    ],
+    "ant": [
+      [
+        "fully invested",
+        "已滿倉"
+      ],
+      [
+        "cash-poor",
+        "現金不足"
+      ]
+    ]
+  },
+  "discount": {
+    "syn": [
+      [
+        "markdown",
+        "折價"
+      ],
+      [
+        "reduced price",
+        "減價"
+      ],
+      [
+        "valuation gap",
+        "估值折扣"
+      ]
+    ],
+    "ant": [
+      [
+        "premium",
+        "溢價"
+      ],
+      [
+        "markup",
+        "加價"
+      ]
+    ]
+  },
+  "compound": {
+    "syn": [
+      [
+        "accumulate",
+        "累積"
+      ],
+      [
+        "build up",
+        "滾存"
+      ],
+      [
+        "grow over time",
+        "隨時間成長"
+      ]
+    ],
+    "ant": [
+      [
+        "erode",
+        "侵蝕"
+      ],
+      [
+        "deplete",
+        "耗盡"
+      ],
+      [
+        "shrink",
+        "縮減"
+      ]
+    ]
+  },
+  "leverage": {
+    "syn": [
+      [
+        "gearing",
+        "槓桿"
+      ],
+      [
+        "borrowed funds",
+        "借來的資金"
+      ],
+      [
+        "debt load",
+        "負債程度"
+      ]
+    ],
+    "ant": [
+      [
+        "deleveraging",
+        "去槓桿"
+      ],
+      [
+        "unlevered",
+        "無槓桿"
+      ]
+    ]
+  },
+  "off-balance-sheet": {
+    "syn": [
+      [
+        "off-book",
+        "帳外的"
+      ],
+      [
+        "unrecorded",
+        "未入帳的"
+      ],
+      [
+        "not on the books",
+        "未列帳的"
+      ]
+    ],
+    "ant": [
+      [
+        "on-balance-sheet",
+        "表內的"
+      ],
+      [
+        "reported",
+        "已入帳的"
+      ]
+    ]
+  },
+  "obligations": {
+    "syn": [
+      [
+        "commitments",
+        "承諾"
+      ],
+      [
+        "liabilities",
+        "負債"
+      ],
+      [
+        "duties",
+        "義務"
+      ]
+    ],
+    "ant": [
+      [
+        "rights",
+        "權利"
+      ],
+      [
+        "assets",
+        "資產"
+      ]
+    ]
+  },
+  "backlog": {
+    "syn": [
+      [
+        "unfilled orders",
+        "未交訂單"
+      ],
+      [
+        "order book",
+        "訂單簿"
+      ],
+      [
+        "pipeline",
+        "待交付量"
+      ]
+    ],
+    "ant": [
+      [
+        "fulfilled orders",
+        "已交訂單"
+      ],
+      [
+        "empty book",
+        "訂單空空"
+      ]
+    ]
+  },
+  "elevated": {
+    "syn": [
+      [
+        "high",
+        "偏高的"
+      ],
+      [
+        "raised",
+        "升高的"
+      ],
+      [
+        "increased",
+        "增加的"
+      ]
+    ],
+    "ant": [
+      [
+        "subdued",
+        "偏低的"
+      ],
+      [
+        "low",
+        "低的"
+      ],
+      [
+        "depressed",
+        "受壓的"
+      ]
+    ]
+  },
+  "pause": {
+    "syn": [
+      [
+        "halt",
+        "暫停"
+      ],
+      [
+        "break",
+        "中斷"
+      ],
+      [
+        "interruption",
+        "停頓"
+      ]
+    ],
+    "ant": [
+      [
+        "continuation",
+        "延續"
+      ],
+      [
+        "acceleration",
+        "加速"
+      ]
+    ]
   }
 }

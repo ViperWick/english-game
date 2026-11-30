@@ -2670,5 +2670,57 @@
     "id": "em",
     "emoji": "📣",
     "caption": "主張提倡"
+  },
+  "credit spread": {
+    "kind": "chart",
+    "id": "credit"
+  },
+  "resolution": {
+    "kind": "chart",
+    "id": "outlook"
+  },
+  "rate hike": {
+    "kind": "chart",
+    "id": "yield"
+  },
+  "capex": {
+    "kind": "chart",
+    "id": "factory"
+  },
+  "dry powder": {
+    "kind": "chart",
+    "id": "inflows"
+  },
+  "discount": {
+    "kind": "chart",
+    "id": "valuation"
+  },
+  "compound": {
+    "kind": "chart",
+    "id": "growth"
+  },
+  "leverage": {
+    "kind": "chart",
+    "id": "credit"
+  },
+  "off-balance-sheet": {
+    "kind": "chart",
+    "id": "document"
+  },
+  "obligations": {
+    "kind": "chart",
+    "id": "document"
+  },
+  "backlog": {
+    "kind": "chart",
+    "id": "inventory"
+  },
+  "elevated": {
+    "kind": "chart",
+    "id": "volatility"
+  },
+  "pause": {
+    "kind": "chart",
+    "id": "clock"
   }
 }

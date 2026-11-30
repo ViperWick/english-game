@@ -46,12 +46,12 @@
       }
     },
     "counts": {
-      "850": 204,
-      "750": 174,
-      "990": 181,
+      "750": 177,
+      "850": 208,
+      "990": 187,
       "專業": 6
     },
-    "n_words": 565
+    "n_words": 578
   },
   "levels": {
     "abandon": "850",
@@ -618,6 +618,19 @@
     "wipe": "990",
     "workloads": "990",
     "year-over-year": "750",
-    "yield": "850"
+    "yield": "850",
+    "credit spread": "750",
+    "resolution": "750",
+    "rate hike": "990",
+    "capex": "990",
+    "dry powder": "850",
+    "discount": "850",
+    "compound": "750",
+    "leverage": "850",
+    "off-balance-sheet": "850",
+    "obligations": "990",
+    "backlog": "990",
+    "elevated": "990",
+    "pause": "990"
   }
 }

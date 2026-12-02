@@ -66,7 +66,7 @@ function renderTop() {
 /* ---------- 資料 ---------- */
 let LEVELS = [], CACHE = {};
 const STATIC = !!window.EG_STATIC;
-const SHARE_ALIAS = { "wsj-whatsnews-20261201": "share/buffett.html" };
+const SHARE_ALIAS = { "wsj-whatsnews-20261201": "share/buffett.html", "berkshire-tribute-20261201": "share/buffett-tribute.html" };
 function siteBase() {
   const path = location.pathname.replace(/index\.html$/, "");
   const dir = path.endsWith("/") ? path : path.replace(/\/[^/]*$/, "/");

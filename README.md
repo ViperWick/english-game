@@ -49,6 +49,8 @@
 | [Why Shared Wires Can Spread Dephasing in Quantum Computers](https://arxiv.org/abs/2611.13156) | arXiv | 2026-11-09 |
 | [The $450 Billion Rush Into Stocks](https://www.wsj.com/world/americans-have-more-riding-on-the-stock-market-than-ever-69846861) | WSJ The 10-Point | 2026-11-28 |
 | Stocks Bounce, Credit Lags: Investors Talk AI and Quantum | eToro community posts (paraphrased) | 2026-11-30 |
+| [Warren Buffett Dies at 96, Leaving Berkshire at a Turning Point](https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d) | WSJ What's News | 2026-12-01 |
+| [AI Research Raises Doubts About Quantum-Proof Encryption](https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e) | WSJ Pro Cybersecurity | 2026-12-01 |
 
 文章版權屬於原出版者。網路版只引用出題用的少量短句（每篇最多 15 句），不放全文；**全文請看原文**（多數需訂閱）。
 

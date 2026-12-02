@@ -14071,5 +14071,892 @@
         "加速"
       ]
     ]
+  },
+  "market value": {
+    "syn": [
+      [
+        "market cap",
+        "市值"
+      ],
+      [
+        "valuation",
+        "估值"
+      ],
+      [
+        "equity value",
+        "股權價值"
+      ]
+    ],
+    "ant": [
+      [
+        "book value",
+        "帳面價值"
+      ]
+    ]
+  },
+  "restraint": {
+    "syn": [
+      [
+        "self-control",
+        "自制"
+      ],
+      [
+        "moderation",
+        "節制"
+      ],
+      [
+        "discipline",
+        "紀律"
+      ]
+    ],
+    "ant": [
+      [
+        "excess",
+        "過度"
+      ],
+      [
+        "recklessness",
+        "魯莽"
+      ]
+    ]
+  },
+  "amassed": {
+    "syn": [
+      [
+        "accumulated",
+        "累積了"
+      ],
+      [
+        "gathered",
+        "聚集了"
+      ],
+      [
+        "built up",
+        "堆積了"
+      ]
+    ],
+    "ant": [
+      [
+        "depleted",
+        "耗盡了"
+      ],
+      [
+        "dispersed",
+        "分散了"
+      ]
+    ]
+  },
+  "reinstated": {
+    "syn": [
+      [
+        "restored",
+        "恢復職位"
+      ],
+      [
+        "brought back",
+        "請回來"
+      ],
+      [
+        "reappointed",
+        "重新任命"
+      ]
+    ],
+    "ant": [
+      [
+        "dismissed",
+        "解職"
+      ],
+      [
+        "removed",
+        "撤換"
+      ]
+    ]
+  },
+  "confidential": {
+    "syn": [
+      [
+        "secret",
+        "機密的"
+      ],
+      [
+        "private",
+        "不公開的"
+      ],
+      [
+        "classified",
+        "保密的"
+      ]
+    ],
+    "ant": [
+      [
+        "public",
+        "公開的"
+      ],
+      [
+        "disclosed",
+        "已揭露的"
+      ]
+    ]
+  },
+  "smuggled": {
+    "syn": [
+      [
+        "trafficked",
+        "偷運"
+      ],
+      [
+        "sneaked in",
+        "私運進去"
+      ],
+      [
+        "brought in illegally",
+        "非法帶入"
+      ]
+    ],
+    "ant": [
+      [
+        "declared",
+        "申報過關"
+      ],
+      [
+        "imported legally",
+        "合法進口"
+      ]
+    ]
+  },
+  "hearing": {
+    "syn": [
+      [
+        "inquiry",
+        "調查會議"
+      ],
+      [
+        "session",
+        "會議"
+      ],
+      [
+        "testimony session",
+        "作證會議"
+      ]
+    ],
+    "ant": []
+  },
+  "class-action": {
+    "syn": [
+      [
+        "collective",
+        "集體的"
+      ],
+      [
+        "group lawsuit",
+        "團體訴訟的"
+      ],
+      [
+        "mass claim",
+        "群體求償的"
+      ]
+    ],
+    "ant": [
+      [
+        "individual",
+        "個人的"
+      ]
+    ]
+  },
+  "bundling": {
+    "syn": [
+      [
+        "packaging",
+        "打包搭售"
+      ],
+      [
+        "tying",
+        "搭售"
+      ],
+      [
+        "combining",
+        "合併銷售"
+      ]
+    ],
+    "ant": [
+      [
+        "unbundling",
+        "拆開販售"
+      ],
+      [
+        "selling separately",
+        "分開賣"
+      ]
+    ]
+  },
+  "petition": {
+    "syn": [
+      [
+        "appeal",
+        "陳情"
+      ],
+      [
+        "request",
+        "請求書"
+      ],
+      [
+        "plea",
+        "請願"
+      ]
+    ],
+    "ant": []
+  },
+  "filing": {
+    "syn": [
+      [
+        "submission",
+        "呈遞文件"
+      ],
+      [
+        "court paper",
+        "法院文件"
+      ],
+      [
+        "legal document",
+        "法律文件"
+      ]
+    ],
+    "ant": []
+  },
+  "complaint": {
+    "syn": [
+      [
+        "lawsuit filing",
+        "起訴狀"
+      ],
+      [
+        "claim",
+        "告訴"
+      ],
+      [
+        "grievance",
+        "申訴"
+      ]
+    ],
+    "ant": [
+      [
+        "settlement",
+        "和解"
+      ],
+      [
+        "withdrawal",
+        "撤回"
+      ]
+    ]
+  },
+  "overhaul": {
+    "syn": [
+      [
+        "revamp",
+        "翻修"
+      ],
+      [
+        "rebuild",
+        "重建"
+      ],
+      [
+        "upgrade",
+        "升級改造"
+      ]
+    ],
+    "ant": [
+      [
+        "tweak",
+        "微調"
+      ],
+      [
+        "leave unchanged",
+        "維持原樣"
+      ]
+    ]
+  },
+  "pay off": {
+    "syn": [
+      [
+        "bear fruit",
+        "得到回報"
+      ],
+      [
+        "succeed",
+        "成功"
+      ],
+      [
+        "be worthwhile",
+        "划得來"
+      ]
+    ],
+    "ant": [
+      [
+        "fall flat",
+        "沒效果"
+      ],
+      [
+        "fail",
+        "失敗"
+      ]
+    ]
+  },
+  "output": {
+    "syn": [
+      [
+        "production",
+        "產量"
+      ],
+      [
+        "yield",
+        "產出"
+      ],
+      [
+        "throughput",
+        "產出量"
+      ]
+    ],
+    "ant": [
+      [
+        "input",
+        "投入"
+      ],
+      [
+        "shutdown",
+        "停產"
+      ]
+    ]
+  },
+  "closure": {
+    "syn": [
+      [
+        "shutdown",
+        "關閉"
+      ],
+      [
+        "plant shutdown",
+        "工廠停工"
+      ],
+      [
+        "winding up",
+        "收攤"
+      ]
+    ],
+    "ant": [
+      [
+        "opening",
+        "開設"
+      ],
+      [
+        "reopening",
+        "重新開放"
+      ]
+    ]
+  },
+  "lawmakers": {
+    "syn": [
+      [
+        "legislators",
+        "立法者"
+      ],
+      [
+        "members of Congress",
+        "國會議員"
+      ],
+      [
+        "elected officials",
+        "民選官員"
+      ]
+    ],
+    "ant": []
+  },
+  "alleged": {
+    "syn": [
+      [
+        "purported",
+        "據稱的"
+      ],
+      [
+        "claimed",
+        "被指稱的"
+      ],
+      [
+        "supposed",
+        "所謂的"
+      ]
+    ],
+    "ant": [
+      [
+        "proven",
+        "已證實的"
+      ],
+      [
+        "confirmed",
+        "已確認的"
+      ]
+    ]
+  },
+  "testify": {
+    "syn": [
+      [
+        "give evidence",
+        "作證"
+      ],
+      [
+        "appear in a hearing",
+        "出席作證"
+      ],
+      [
+        "take the stand",
+        "出庭說明"
+      ]
+    ],
+    "ant": [
+      [
+        "remain silent",
+        "保持沉默"
+      ]
+    ]
+  },
+  "encryption": {
+    "syn": [
+      [
+        "encoding",
+        "編碼加密"
+      ],
+      [
+        "ciphering",
+        "加密處理"
+      ],
+      [
+        "scrambling",
+        "加擾"
+      ]
+    ],
+    "ant": [
+      [
+        "decryption",
+        "解密"
+      ],
+      [
+        "plaintext",
+        "明文"
+      ]
+    ]
+  },
+  "quantum-proof": {
+    "syn": [
+      [
+        "quantum-resistant",
+        "抗量子的"
+      ],
+      [
+        "post-quantum",
+        "後量子的"
+      ],
+      [
+        "quantum-safe",
+        "對量子安全的"
+      ]
+    ],
+    "ant": [
+      [
+        "quantum-vulnerable",
+        "易被量子破解的"
+      ]
+    ]
+  },
+  "withstand": {
+    "syn": [
+      [
+        "resist",
+        "抵擋"
+      ],
+      [
+        "endure",
+        "承受"
+      ],
+      [
+        "hold up against",
+        "撐得住"
+      ]
+    ],
+    "ant": [
+      [
+        "collapse under",
+        "承受不住"
+      ],
+      [
+        "give way",
+        "撐不住"
+      ]
+    ]
+  },
+  "robust": {
+    "syn": [
+      [
+        "strong",
+        "強健的"
+      ],
+      [
+        "sturdy",
+        "穩固的"
+      ],
+      [
+        "resilient",
+        "有韌性的"
+      ]
+    ],
+    "ant": [
+      [
+        "fragile",
+        "脆弱的"
+      ],
+      [
+        "weak",
+        "薄弱的"
+      ]
+    ]
+  },
+  "theoretical": {
+    "syn": [
+      [
+        "hypothetical",
+        "假設性的"
+      ],
+      [
+        "not yet practical",
+        "尚未實用的"
+      ],
+      [
+        "in theory",
+        "理論上的"
+      ]
+    ],
+    "ant": [
+      [
+        "practical",
+        "實務上的"
+      ],
+      [
+        "immediate",
+        "立即的"
+      ]
+    ]
+  },
+  "cryptographic": {
+    "syn": [
+      [
+        "crypto",
+        "密碼相關的"
+      ],
+      [
+        "encryption-related",
+        "加密相關的"
+      ],
+      [
+        "cipher-related",
+        "密碼術的"
+      ]
+    ],
+    "ant": []
+  },
+  "briefed": {
+    "syn": [
+      [
+        "informed",
+        "已獲告知"
+      ],
+      [
+        "updated",
+        "已得知最新情況"
+      ],
+      [
+        "filled in",
+        "已被簡報"
+      ]
+    ],
+    "ant": [
+      [
+        "uninformed",
+        "不知情的"
+      ],
+      [
+        "kept in the dark",
+        "被蒙在鼓裡"
+      ]
+    ]
+  },
+  "rolled out": {
+    "syn": [
+      [
+        "launched",
+        "推出"
+      ],
+      [
+        "introduced",
+        "上路"
+      ],
+      [
+        "deployed",
+        "部署上線"
+      ]
+    ],
+    "ant": [
+      [
+        "withdrawn",
+        "撤回"
+      ],
+      [
+        "held back",
+        "尚未推出"
+      ]
+    ]
+  },
+  "affiliated": {
+    "syn": [
+      [
+        "linked",
+        "有關聯的"
+      ],
+      [
+        "associated",
+        "相聯繫的"
+      ],
+      [
+        "tied to",
+        "掛鉤的"
+      ]
+    ],
+    "ant": [
+      [
+        "independent",
+        "獨立的"
+      ],
+      [
+        "unrelated",
+        "無關的"
+      ]
+    ]
+  },
+  "compliance": {
+    "syn": [
+      [
+        "rule-following",
+        "法規遵循"
+      ],
+      [
+        "regulatory adherence",
+        "遵守規範"
+      ],
+      [
+        "conformity",
+        "合乎規定"
+      ]
+    ],
+    "ant": [
+      [
+        "noncompliance",
+        "未合規"
+      ],
+      [
+        "violation",
+        "違規"
+      ]
+    ]
+  },
+  "export-control": {
+    "syn": [
+      [
+        "export restriction",
+        "出口限制的"
+      ],
+      [
+        "trade-control",
+        "貿易管制的"
+      ],
+      [
+        "shipment-limit",
+        "限制出貨的"
+      ]
+    ],
+    "ant": [
+      [
+        "free-export",
+        "自由出口的"
+      ]
+    ]
+  },
+  "breach": {
+    "syn": [
+      [
+        "security incident",
+        "資安事件"
+      ],
+      [
+        "data leak",
+        "資料外洩"
+      ],
+      [
+        "break-in",
+        "遭闖入"
+      ]
+    ],
+    "ant": [
+      [
+        "secure system",
+        "系統安全"
+      ],
+      [
+        "intact defenses",
+        "防護完好"
+      ]
+    ]
+  },
+  "exposed": {
+    "syn": [
+      [
+        "leaked",
+        "外洩了"
+      ],
+      [
+        "disclosed",
+        "曝光了"
+      ],
+      [
+        "laid bare",
+        "曝光出來"
+      ]
+    ],
+    "ant": [
+      [
+        "protected",
+        "受到保護"
+      ],
+      [
+        "kept private",
+        "未被外洩"
+      ]
+    ]
+  },
+  "standards": {
+    "syn": [
+      [
+        "norms",
+        "規範"
+      ],
+      [
+        "benchmarks",
+        "基準"
+      ],
+      [
+        "specifications",
+        "規格"
+      ]
+    ],
+    "ant": []
+  },
+  "investigation": {
+    "syn": [
+      [
+        "inquiry",
+        "調查"
+      ],
+      [
+        "probe",
+        "追查"
+      ],
+      [
+        "review",
+        "檢視"
+      ]
+    ],
+    "ant": []
+  },
+  "agendas": {
+    "syn": [
+      [
+        "priorities",
+        "優先事項"
+      ],
+      [
+        "to-do lists",
+        "待辦清單"
+      ],
+      [
+        "schedules",
+        "行程議題"
+      ]
+    ],
+    "ant": []
+  },
+  "weaknesses": {
+    "syn": [
+      [
+        "flaws",
+        "缺陷"
+      ],
+      [
+        "vulnerabilities",
+        "弱點"
+      ],
+      [
+        "gaps",
+        "漏洞"
+      ]
+    ],
+    "ant": [
+      [
+        "strengths",
+        "優勢"
+      ],
+      [
+        "safeguards",
+        "防護"
+      ]
+    ]
+  },
+  "claims": {
+    "syn": [
+      [
+        "assertions",
+        "說法"
+      ],
+      [
+        "statements",
+        "陳述"
+      ],
+      [
+        "contentions",
+        "主張"
+      ]
+    ],
+    "ant": [
+      [
+        "denials",
+        "否認"
+      ],
+      [
+        "retractions",
+        "撤回說法"
+      ]
+    ]
+  },
+  "incident": {
+    "syn": [
+      [
+        "events",
+        "事件"
+      ],
+      [
+        "episodes",
+        "事故"
+      ],
+      [
+        "cases",
+        "發生的事情"
+      ]
+    ],
+    "ant": []
   }
 }

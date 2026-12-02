@@ -46,12 +46,12 @@
       }
     },
     "counts": {
-      "750": 177,
-      "850": 208,
-      "990": 187,
+      "750": 192,
+      "850": 223,
+      "990": 195,
       "專業": 6
     },
-    "n_words": 578
+    "n_words": 616
   },
   "levels": {
     "abandon": "850",
@@ -631,6 +631,44 @@
     "obligations": "990",
     "backlog": "990",
     "elevated": "990",
-    "pause": "990"
+    "pause": "990",
+    "market value": "750",
+    "restraint": "850",
+    "amassed": "990",
+    "reinstated": "990",
+    "confidential": "850",
+    "smuggled": "850",
+    "hearing": "750",
+    "class-action": "750",
+    "bundling": "850",
+    "petition": "750",
+    "filing": "850",
+    "complaint": "850",
+    "overhaul": "850",
+    "pay off": "750",
+    "output": "750",
+    "closure": "750",
+    "lawmakers": "990",
+    "alleged": "990",
+    "testify": "850",
+    "encryption": "990",
+    "quantum-proof": "990",
+    "withstand": "990",
+    "robust": "850",
+    "theoretical": "850",
+    "cryptographic": "990",
+    "briefed": "750",
+    "rolled out": "850",
+    "affiliated": "850",
+    "compliance": "750",
+    "export-control": "750",
+    "breach": "750",
+    "exposed": "850",
+    "standards": "750",
+    "investigation": "750",
+    "agendas": "850",
+    "weaknesses": "850",
+    "claims": "750",
+    "incident": "750"
   }
 }

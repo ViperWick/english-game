@@ -2722,5 +2722,157 @@
   "pause": {
     "kind": "chart",
     "id": "clock"
+  },
+  "market value": {
+    "kind": "chart",
+    "id": "valuation"
+  },
+  "restraint": {
+    "kind": "chart",
+    "id": "hedge"
+  },
+  "amassed": {
+    "kind": "chart",
+    "id": "wealth"
+  },
+  "reinstated": {
+    "kind": "chart",
+    "id": "aboutface"
+  },
+  "confidential": {
+    "kind": "chart",
+    "id": "document"
+  },
+  "smuggled": {
+    "kind": "chart",
+    "id": "warning"
+  },
+  "hearing": {
+    "kind": "chart",
+    "id": "legal"
+  },
+  "class-action": {
+    "kind": "chart",
+    "id": "legal"
+  },
+  "bundling": {
+    "kind": "chart",
+    "id": "compare"
+  },
+  "petition": {
+    "kind": "chart",
+    "id": "document"
+  },
+  "filing": {
+    "kind": "chart",
+    "id": "document"
+  },
+  "complaint": {
+    "kind": "chart",
+    "id": "legal"
+  },
+  "overhaul": {
+    "kind": "chart",
+    "id": "factory"
+  },
+  "pay off": {
+    "kind": "chart",
+    "id": "earnings"
+  },
+  "output": {
+    "kind": "chart",
+    "id": "factory"
+  },
+  "closure": {
+    "kind": "chart",
+    "id": "slash"
+  },
+  "lawmakers": {
+    "kind": "chart",
+    "id": "legal"
+  },
+  "alleged": {
+    "kind": "chart",
+    "id": "legal"
+  },
+  "testify": {
+    "kind": "chart",
+    "id": "legal"
+  },
+  "encryption": {
+    "kind": "chart",
+    "id": "unlock"
+  },
+  "quantum-proof": {
+    "kind": "chart",
+    "id": "brain"
+  },
+  "withstand": {
+    "kind": "chart",
+    "id": "support"
+  },
+  "robust": {
+    "kind": "chart",
+    "id": "support"
+  },
+  "theoretical": {
+    "kind": "chart",
+    "id": "trajectory"
+  },
+  "cryptographic": {
+    "kind": "chart",
+    "id": "unlock"
+  },
+  "briefed": {
+    "kind": "chart",
+    "id": "signal"
+  },
+  "rolled out": {
+    "kind": "chart",
+    "id": "growth"
+  },
+  "affiliated": {
+    "kind": "chart",
+    "id": "handshake"
+  },
+  "compliance": {
+    "kind": "chart",
+    "id": "legal"
+  },
+  "export-control": {
+    "kind": "chart",
+    "id": "legal"
+  },
+  "breach": {
+    "kind": "chart",
+    "id": "warning"
+  },
+  "exposed": {
+    "kind": "chart",
+    "id": "warning"
+  },
+  "standards": {
+    "kind": "chart",
+    "id": "document"
+  },
+  "investigation": {
+    "kind": "chart",
+    "id": "search"
+  },
+  "agendas": {
+    "kind": "chart",
+    "id": "document"
+  },
+  "weaknesses": {
+    "kind": "chart",
+    "id": "risk"
+  },
+  "claims": {
+    "kind": "chart",
+    "id": "document"
+  },
+  "incident": {
+    "kind": "chart",
+    "id": "warning"
   }
 }

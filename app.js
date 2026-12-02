@@ -13,8 +13,15 @@ const words = t => (t.match(/[A-Za-z][A-Za-z'-]*/g) || []);
 const norm = w => String(w || "").toLowerCase().replace(/[^a-z'-]/g, "");
 
 /* ---------- 存檔 ---------- */
-const S = Object.assign({ xp: 0, days: {}, streak: 0, lastDay: "", best: {}, srs: {}, slow: false, cover: true, totals: { listen: 0, fill: 0 } },
-  JSON.parse(localStorage.getItem("eg_state") || "{}"));
+function loadState() {
+  try { return JSON.parse(localStorage.getItem("eg_state") || "{}") || {}; } catch (e) { return {}; }
+}
+const S = Object.assign({ xp: 0, days: {}, streak: 0, lastDay: "", best: {}, srs: {}, slow: false, cover: true, totals: { listen: 0, fill: 0 } }, loadState());
+if (!S.srs || typeof S.srs !== "object") S.srs = {};
+if (!S.best || typeof S.best !== "object") S.best = {};
+if (!S.days || typeof S.days !== "object") S.days = {};
+if (!S.totals || typeof S.totals !== "object") S.totals = { listen: 0, fill: 0 };
+S.totals.listen = S.totals.listen || 0; S.totals.fill = S.totals.fill || 0;
 const save = () => localStorage.setItem("eg_state", JSON.stringify(S));
 function touchDay() {
   const t = today();
@@ -59,11 +66,36 @@ function renderTop() {
 /* ---------- 資料 ---------- */
 let LEVELS = [], CACHE = {};
 const STATIC = !!window.EG_STATIC;
+const SHARE_ALIAS = { "wsj-whatsnews-20261201": "share/buffett.html" };
+function siteBase() {
+  const path = location.pathname.replace(/index\.html$/, "");
+  const dir = path.endsWith("/") ? path : path.replace(/\/[^/]*$/, "/");
+  return location.origin + dir;
+}
+function sharePath(id) { return SHARE_ALIAS[id] || ("l/" + encodeURIComponent(id) + ".html"); }
+function shareUrl(id) { return siteBase() + sharePath(id); }
+function copyShare(id, ev) {
+  if (ev) ev.preventDefault();
+  const url = shareUrl(id);
+  const go = () => { toast("連結已複製，可以傳給朋友"); };
+  if (navigator.share) { navigator.share({ title: "英文闖關", url }).catch(() => {}); return false; }
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(go).catch(() => toast(url));
+  else toast(url);
+  return false;
+}
 async function api(path, body) {
   if (STATIC) {
-    if (path === "/api/levels") return (await fetch("levels/index.json")).json();
+    if (path === "/api/levels") {
+      const r = await fetch("levels/index.json");
+      if (!r.ok) throw new Error("找不到關卡列表");
+      return r.json();
+    }
     const m = path.match(/^\/api\/level\/([\w-]+)$/);
-    if (m) return (await fetch("levels/" + m[1] + ".json")).json();
+    if (m) {
+      const r = await fetch("levels/" + encodeURIComponent(m[1]) + ".json");
+      if (!r.ok) throw new Error("找不到關卡");
+      return r.json();
+    }
     if (path === "/api/save_vocab") return { ok: true };
     return { ok: false, error: "網路版不能用這個功能" };
   }
@@ -196,7 +228,8 @@ function levelCard(L, lv, i, vs, cnt) {
         <div>✏️ ${Math.round((b.fill || 0) * 100)}%<div class="bar"><div class="fill" style="width:${(b.fill || 0) * 100}%"></div></div></div>
         <div>🃏 ${vs.mastered}/${L.n_vocab}<div class="bar"><div class="fill" style="width:${L.n_vocab ? vs.mastered / L.n_vocab * 100 : 0}%"></div></div></div>
       </div>
-      <div class="modes n${modes.length}">${modes.join("")}</div>${link}</div>`;
+      <div class="modes n${modes.length}">${modes.join("")}</div>${link}
+      <a class="srcLink shareLink" href="${esc(sharePath(L.id))}" onclick="return copyShare('${esc(L.id)}', event)">📤 分享這關</a></div>`;
   el.querySelectorAll("button[data-m]").forEach(btn => btn.onclick = () => startGame(L.id, btn.dataset.m));
   return el;
 }
@@ -313,7 +346,12 @@ function setProgress() {
 }
 function quitGame() { G = null; go("home"); }
 async function startGame(lid, mode) {
-  const lv = await getLevel(lid);
+  let lv;
+  try { lv = await getLevel(lid); } catch (e) { toast("找不到這一關"); G = null; go("home"); return; }
+  if (!lv || lv.error || !lv.id || !Array.isArray(lv.sentences)) { toast("找不到這一關"); G = null; go("home"); return; }
+  if (!["listen", "fill", "vocab", "read"].includes(mode)) mode = "listen";
+  if (mode === "read" && !lv.paragraphs) mode = "listen";
+  renderTop();
   G = { lv, mode, i: 0, right: 0, combo: 0, xpGained: 0, items: [] };
   $("#gTitle").textContent = { listen: "🎧 聽力挑戰", fill: "✏️ 填空", vocab: "🃏 單字卡", read: "📖 閱讀" }[mode] + "｜" + lv.title;
   const art = lv.type === "article";
@@ -674,6 +712,31 @@ document.addEventListener("keydown", e => {
   if (k >= 0 && G && G.mode === "listen") { const b = $("#qCol").querySelectorAll(".opt")[k % 4]; if (b) b.click(); }
 });
 if (STATIC) document.querySelectorAll(".onlyLocal").forEach(e => e.remove());
-go("home");
-{ const m = location.hash.match(/^#play=([\w-]+):(listen|fill|vocab|read)$/); if (m) startGame(m[1], m[2]); }
-if (location.hash === "#toeic") go("toeic");
+
+/* 深層連結：?level=<id>&mode=listen  或  #level=<id>  或舊的  #play=<id>:listen */
+const LEVEL_ID_RE = /^[A-Za-z0-9_-]+$/;
+function levelLink() {
+  const q = new URLSearchParams(location.search);
+  const h = (location.hash || "").replace(/^#/, "");
+  let id = (q.get("level") || q.get("l") || "").trim();
+  let mode = (q.get("mode") || "").trim();
+  let m = h.match(/^(?:level|play)=([A-Za-z0-9_-]+)(?::(listen|fill|vocab|read))?$/);
+  if (m) { id = m[1]; if (m[2]) mode = m[2]; }
+  if (!LEVEL_ID_RE.test(id)) return null;
+  if (!["listen", "fill", "vocab", "read"].includes(mode)) mode = "listen";
+  return { id, mode };
+}
+async function boot() {
+  renderTop();
+  if (!levelLink() && location.hash === "#toeic") { go("toeic"); return; }
+  const link = levelLink();
+  if (!link) { go("home"); return; }
+  try {
+    await startGame(link.id, link.mode);
+    if (!G) go("home");
+  } catch (e) {
+    toast("找不到這一關");
+    go("home");
+  }
+}
+boot();

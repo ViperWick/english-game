@@ -17,6 +17,10 @@
     <div class="ring" id="tRing"><span id="tToday">0</span></div><small>今日</small>
   </div>
 </header>
+<nav id="tabs">
+  <button type="button" class="tab on" data-tab="home" onclick="go('home')"><span>🎮</span> 英文闖關</button>
+  <button type="button" class="tab" data-tab="toeic" onclick="go('toeic')"><span>📝</span> 多益練習</button>
+</nav>
 
 <main>
   <!-- 首頁 -->
@@ -36,8 +40,30 @@
         <div><b id="sDue">0</b><small>今天該複習</small></div>
       </div>
     </div>
+    <div class="toeicBanner card">
+      <div class="tbHead"><span class="tbT">📝 多益練習</span><a class="tbAll" href="#toeic" onclick="go('toeic');return false">全部 →</a></div>
+      <div class="tbRow">
+        <a class="tq" data-tk="toeic/index.html" href="toeic/index.html"><span class="ti">📚</span><b>閱讀練習</b></a>
+        <a class="tq" data-tk="toeic/mock1.html" href="toeic/mock1.html"><span class="ti">🧪</span><b>模擬考</b></a>
+        <a class="tq" data-tk="toeic/plan.html" href="toeic/plan.html"><span class="ti">🗓️</span><b>重考計畫</b></a>
+        <a class="tq" data-tk="toeic/week1.html" href="toeic/week1.html"><span class="ti">📅</span><b>第 1 週</b></a>
+      </div>
+    </div>
     <div class="secHead"><h2>🗺️ 關卡</h2><button class="btn ghost onlyLocal" onclick="go('add')">➕ 新增關卡</button></div>
+    <div id="homeFilters"></div>
     <div id="levelGrid" class="groups"></div>
+  </section>
+
+  <!-- 多益 -->
+  <section id="v-toeic" class="view">
+    <div class="secHead"><h2>📝 多益練習</h2><button class="btn ghost" onclick="go('home')">🏠 回闖關</button></div>
+    <p class="tsub">自己做的多益練習題，跟英文闖關放在同一個網站。進度存在這支手機／電腦的瀏覽器裡，不會上傳。</p>
+    <div class="tgrid">
+      <a class="tcard c1" data-tk="toeic/index.html" href="toeic/index.html"><span class="tbig">📚</span><div><b>閱讀練習</b><small>多益閱讀練習題</small></div><i class="tdot">● 有進度</i></a>
+      <a class="tcard c2" data-tk="toeic/mock1.html" href="toeic/mock1.html"><span class="tbig">🧪</span><div><b>模擬考 1（200 題）</b><small>200 題，有音檔和圖片</small></div><i class="tdot">● 有進度</i></a>
+      <a class="tcard c3" data-tk="toeic/plan.html" href="toeic/plan.html"><span class="tbig">🗓️</span><div><b>10 週重考計畫</b><small>多益聽讀 10 週重考計畫</small></div><i class="tdot">● 有進度</i></a>
+      <a class="tcard c4" data-tk="toeic/week1.html" href="toeic/week1.html"><span class="tbig">📅</span><div><b>第 1 週：在文章裡認字</b><small>第 1 週練習</small></div><i class="tdot">● 有進度</i></a>
+    </div>
   </section>
 
   <!-- 遊戲畫面（聽力 / 填空 / 單字共用影片區） -->

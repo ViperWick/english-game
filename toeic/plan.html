@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>多益聽讀 10 週重考計畫</title>
+<style>
+:root{
+  --bg:#f6f4ef; --card:#fff; --ink:#1c1917; --muted:#57534e; --line:#d6d3d1;
+  --accent:#0f4c81; --accent-soft:#e8f0f7; --ok:#166534; --ok-bg:#dcfce7;
+  --focus:#1d4ed8;
+  --p1:#0f4c81; --p2:#0f766e; --p3:#9a3412;
+  --p1-soft:#e8f0f7; --p2-soft:#e6f4f2; --p3-soft:#f8ebe6;
+  --heat-0:#e7e5e4; --heat-1:#93c5c0; --heat-2:#3d9a91; --heat-3:#0f766e;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+  font:18px/1.55 "Segoe UI","Microsoft JhengHei","Noto Sans TC","PingFang TC",sans-serif;}
+body{max-width:860px;margin:0 auto;padding:16px 16px 80px;}
+h1{font-size:1.45rem;line-height:1.3;margin:0 0 6px}
+h2{font-size:1.15rem;margin:0 0 10px}
+a{color:var(--accent);font-weight:650;text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{
+  outline:3px solid var(--focus);outline-offset:2px}
+.back{margin:0 0 10px;font-size:.95rem;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+.practice-btn{display:inline-block;background:var(--accent);color:#fff;border-radius:10px;
+  padding:10px 16px;min-height:44px;font-weight:650;line-height:24px}
+.practice-btn:hover{color:#fff;text-decoration:none;opacity:.92}
+.meta{color:var(--muted);margin:0 0 16px;font-size:.95rem}
+.metrics{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px}
+.metric{flex:1 1 120px;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:12px 14px;text-align:center}
+.metric b{display:block;font-size:1.6rem;line-height:1.2;font-weight:700;font-variant-numeric:tabular-nums}
+.metric span{color:var(--muted);font-size:.85rem}
+section{margin:0 0 28px}
+.legend{display:flex;flex-wrap:wrap;gap:12px 16px;margin:0 0 12px;font-size:.9rem;color:var(--muted)}
+.swatch{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:middle}
+.swatch.p1{background:var(--p1)} .swatch.p2{background:var(--p2)} .swatch.p3{background:var(--p3)}
+.timeline{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 12px 10px;margin:0 0 12px}
+.tl-nums,.tl-bars,.tl-dates{display:flex;width:100%;gap:4px}
+.tl-nums span,.tl-dates span{flex:1;text-align:center;font-size:.8rem;color:var(--muted);min-width:0}
+.tl-nums span{font-weight:650;color:var(--ink);margin-bottom:6px;position:relative}
+.tl-nums span.today::after{
+  content:"今天";position:absolute;left:50%;top:-16px;transform:translateX(-50%);
+  font-size:.7rem;color:var(--ink);font-weight:700;white-space:nowrap}
+.tl-nums span.start-soon::after{content:"開始 11/30"}
+.tl-bar{height:16px;border-radius:6px;flex:1}
+.tl-bar.p1{background:var(--p1);flex:4}
+.tl-bar.p2{background:var(--p2);flex:4}
+.tl-bar.p3{background:var(--p3);flex:2}
+.tl-dates{margin-top:8px}
+.tl-dates .d1{flex:4} .tl-dates .d2{flex:4} .tl-dates .d3{flex:2}
+.tl-after{text-align:center;color:var(--muted);font-size:.85rem;margin:10px 0 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:8px 0;background:var(--card)}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#f5f5f4;font-weight:650}
+td:nth-child(1),td:nth-child(2){white-space:nowrap}
+.callout{background:var(--accent-soft);border:1px solid #c5d6e6;border-radius:12px;padding:14px 16px;margin:0 0 28px}
+.callout strong{display:block;color:var(--accent);margin-bottom:4px}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.seg button{
+  font:inherit;color:inherit;border:1.5px solid var(--line);border-radius:10px;
+  background:#fff;padding:8px 14px;min-height:44px;cursor:pointer;font-weight:650}
+.seg button[aria-selected="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.lead{color:var(--muted);margin:0 0 10px;font-size:.95rem}
+.routine{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.r-row{display:flex;gap:12px;padding:12px 14px;border-top:1px solid var(--line);align-items:flex-start}
+.r-row:first-child{border-top:none}
+.r-lead{flex:0 0 3.2em;font-weight:700;color:var(--phase,#0f4c81);font-size:.9rem;padding-top:2px}
+.r-body b{display:block;font-size:1rem}
+.r-body span{display:block;color:var(--muted);font-size:.92rem}
+.caption{color:var(--muted);font-size:.92rem;margin:0 0 10px}
+.day-block{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 14px;margin:0 0 10px}
+.day-block.today{border-color:var(--accent);box-shadow:inset 3px 0 0 var(--accent)}
+.day-h{font-size:.9rem;font-weight:700;color:var(--muted);padding:10px 0 2px}
+.day-block.today .day-h{color:var(--accent)}
+.tick{display:flex;align-items:flex-start;gap:12px;width:100%;text-align:left;
+  font:inherit;color:var(--ink);border:none;border-top:1px solid var(--line);
+  background:transparent;padding:10px 0;cursor:pointer}
+.tick:first-of-type{border-top:none}
+.box{flex:0 0 20px;width:20px;height:20px;margin-top:2px;border-radius:4px;
+  border:1.5px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center;
+  color:#fff;font-size:13px;line-height:1}
+.tick[aria-pressed="true"]{color:var(--muted)}
+.tick[aria-pressed="true"] .box{background:var(--ok);border-color:var(--ok)}
+.ghost{font:inherit;color:var(--muted);border:1.5px solid var(--line);border-radius:10px;
+  background:#fff;padding:8px 14px;min-height:44px;cursor:pointer;margin:4px 0 16px}
+.heat-wrap{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.heat-head,.heat{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.heat-head span{text-align:center;font-size:.75rem;color:var(--muted)}
+.heat-cell{aspect-ratio:1;border-radius:5px;background:var(--heat-0);min-height:18px}
+.heat-cell.v1{background:var(--heat-1)} .heat-cell.v2{background:var(--heat-2)} .heat-cell.v3{background:var(--heat-3)}
+.heat-cell.today{outline:2px solid var(--ink);outline-offset:1px}
+.hint{color:var(--muted);font-size:.85rem;margin:8px 0 0}
+.props{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:12px 0;overflow:hidden}
+.prop{display:flex;gap:16px;padding:10px 14px;border-top:1px solid var(--line)}
+.prop:first-child{border-top:none}
+.prop b{flex:0 0 3em;color:var(--muted);font-weight:650}
+.links{list-style:none;padding:0;margin:12px 0 0}
+.links li{margin:0 0 8px}
+footer{color:var(--muted);font-size:.85rem;text-align:center;margin-top:32px;line-height:1.6}
+@media (max-width:520px){
+  td:nth-child(1),td:nth-child(2){white-space:normal}
+  .r-lead{flex-basis:2.8em;font-size:.85rem}
+}
+</style>
+</head>
+<body>
+<div id="eg-nav" style="background:#1b1f3b;padding:8px 14px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;font:700 15px/1.4 system-ui,'Microsoft JhengHei',sans-serif"><a href="../index.html" style="color:#fbbf24;text-decoration:none">🎮 英文闖關</a><a href="../index.html#toeic" style="color:#93c5fd;text-decoration:none">📝 多益首頁</a></div>
+
+  <p class="back">
+    <a href="index.html">← 練習題庫</a>
+    <a class="practice-btn" href="week1.html">第 1 週練習：在文章裡認字</a>
+  </p>
+  <header>
+    <h1>多益聽讀 10 週重考計畫</h1>
+    <p class="meta">10 週 · 2026/11/30–2027/2/7 · 目標 750 · 晉誠</p>
+    <div class="metrics">
+      <div class="metric"><b>495</b><span>11/26 模考</span></div>
+      <div class="metric"><b>750</b><span>目標</span></div>
+      <div class="metric"><b>10 週</b><span>計畫</span></div>
+    </div>
+  </header>
+
+  <section>
+    <h2>十週一覽</h2>
+    <div class="legend">
+      <span><i class="swatch p1"></i>單字 1–4 週</span>
+      <span><i class="swatch p2"></i>速度 5–8 週</span>
+      <span><i class="swatch p3"></i>模考 9–10 週</span>
+    </div>
+    <div class="timeline" id="timeline"></div>
+    <table>
+      <thead><tr><th>週次</th><th>日期</th><th>重點</th></tr></thead>
+      <tbody id="week-table"></tbody>
+    </table>
+  </section>
+
+  <aside class="callout">
+    <strong>什麼時候該停</strong>
+    聽力恍神就放過那題，接下題。閱讀不會就猜，不留空。讀不進去就停，留給明天。成績出來後，再依聽力、閱讀分數微調重點。
+  </aside>
+
+  <section>
+    <h2>每日行程</h2>
+    <div class="seg" id="phase-seg" role="tablist" aria-label="階段"></div>
+    <p class="lead" id="phase-lead"></p>
+    <div class="routine" id="routine"></div>
+  </section>
+
+  <section>
+    <h2>本週打卡</h2>
+    <p class="caption" id="week-caption"></p>
+    <div class="seg" id="week-seg" role="tablist" aria-label="週次"></div>
+    <div id="ticks"></div>
+    <button type="button" class="ghost" id="clear-week">清除本週勾選</button>
+    <div class="heat-wrap">
+      <div class="heat-head" aria-hidden="true">
+        <span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span>
+      </div>
+      <div class="heat" id="heat" role="img" aria-label="十週完成進度"></div>
+    </div>
+    <p class="hint">顏色越深，當天完成的項目越多。勾選會記在這台裝置上。</p>
+  </section>
+
+  <section>
+    <h2>這之後</h2>
+    <p>聽讀先走完這 10 週。口說寫作另報名，建議排在 2027 年 3–4 月。單字與讀文章本來就會幫到寫作。</p>
+    <div class="props">
+      <div class="prop"><b>順序</b><span>先聽讀，後口說寫作</span></div>
+      <div class="prop"><b>報名</b><span>考期與截止日請上忠欣官網確認</span></div>
+    </div>
+    <ul class="links">
+      <li><a href="https://viperwick.github.io/english-game/" target="_blank" rel="noopener noreferrer">英文遊戲關卡</a></li>
+      <li><a href="https://www.toeic.com.tw/toeic/listening-reading/registration/test-dates/" target="_blank" rel="noopener noreferrer">忠欣：考期與報名</a></li>
+    </ul>
+  </section>
+
+  <footer>Made by Grok Bot on Nov 29, 2026. 考期與報名截止日可能變動，請上忠欣官網確認。</footer>
+
+<script>
+(function () {
+  "use strict";
+  const STORAGE_KEY = "toeic-retake-plan-v1";
+
+  const WEEKS = [
+    {id:"1", phase:"vocab", range:"11/30–12/6", start:"2026-11-30", focus:"單字：在文章裡認字", days:[
+      {date:"2026-11-30", weekday:"週一", tasks:["開新關卡，從文章挑 30 個字並寫中文意思","10 題詞性（-ify 是動詞，-al 是形容詞）","睡前覆誦今天最難的 5 個字"]},
+      {date:"2026-12-01", weekday:"週二", tasks:["先複習昨天 30 字，再從新段落補 15 字","10 題介系詞 vs 連接詞（despite / although）","用 3 個新字各寫一句"]},
+      {date:"2026-12-02", weekday:"週三", tasks:["新關卡，把今日單字分成動詞／名詞／形容詞","10 題 V-ing vs to-V","出聲讀文章一段"]},
+      {date:"2026-12-03", weekday:"週四", tasks:["複習前三天模糊的字，再補滿 30 個","10 題時態（ago / since / by the time）","把錯題的關鍵字抄一次"]},
+      {date:"2026-12-04", weekday:"週五", tasks:["新關卡，記 30 個字","15 題混合 Part 5","用本週 5 個難字造句"]},
+      {date:"2026-12-05", weekday:"週六", tasks:["本週單字小考：蓋住中文，寫出英文","錯的字再造 5 句","輕鬆重讀一篇已玩過的關卡"]},
+      {date:"2026-12-06", weekday:"週日", tasks:["輕日：出聲重讀一篇文章","只記仍模糊的字","休息，不趕進度"]}
+    ]},
+    {id:"2", phase:"vocab", range:"12/7–12/13", start:"2026-12-07", focus:"單字：固定搭配", days:[
+      {date:"2026-12-07", weekday:"週一", tasks:["新關卡 30 字，特別標固定搭配","10 題 known for / as / to、arrive in / at","睡前覆誦 5 個搭配"]},
+      {date:"2026-12-08", weekday:"週二", tasks:["複習昨天，再補 15 個新字","10 題 be + 形容詞 + 介系詞（responsible for）","用 3 組搭配各寫一句"]},
+      {date:"2026-12-09", weekday:"週三", tasks:["關卡單字分成「看過會」和「還不熟」","10 題 who / whom、whoever / whomever","出聲讀一段，留意搭配"]},
+      {date:"2026-12-10", weekday:"週四", tasks:["專攻還不熟的字，補滿 30 個","10 題 request / suggest that + 原形動詞","把錯題關鍵字抄一次"]},
+      {date:"2026-12-11", weekday:"週五", tasks:["新關卡 30 字","15 題混合，含 by far、neither…nor","本週 5 個難搭配造句"]},
+      {date:"2026-12-12", weekday:"週六", tasks:["本週單字與搭配小考","寫 5 張對照：介系詞+名詞 vs 連接詞+子句","重讀一篇舊關卡"]},
+      {date:"2026-12-13", weekday:"週日", tasks:["輕日：出聲讀一段，標出搭配","只記仍不熟的字","休息，不趕進度"]}
+    ]},
+    {id:"3", phase:"vocab", range:"12/14–12/20", start:"2026-12-14", focus:"單字：先抓大意", days:[
+      {date:"2026-12-14", weekday:"週一", tasks:["關卡 30 字：讀完先用中文講出段落大意，再查字","10 題詞性","睡前覆誦 5 個字"]},
+      {date:"2026-12-15", weekday:"週二", tasks:["先限時 5 分鐘掃一篇，再補單字到 30 個","10 題介系詞 vs 連接詞","用 3 個新字造句"]},
+      {date:"2026-12-16", weekday:"週三", tasks:["關卡：只查影響理解的字，其餘先猜","10 題 V-ing vs to-V","出聲讀一段並講大意"]},
+      {date:"2026-12-17", weekday:"週四", tasks:["複習模糊字並補滿 30 個","10 題時態","把今天猜錯的字列入名單"]},
+      {date:"2026-12-18", weekday:"週五", tasks:["關卡 30 字","15 題混合 Part 5","用 30 秒對自己講今日文章大意"]},
+      {date:"2026-12-19", weekday:"週六", tasks:["本週單字小考","計時重讀兩篇舊關卡，看能不能更快抓大意","猜錯的字再記一遍"]},
+      {date:"2026-12-20", weekday:"週日", tasks:["輕日：只看本週「猜錯的字」名單","出聲讀一段","休息，不趕進度"]}
+    ]},
+    {id:"4", phase:"vocab", range:"12/21–12/27", start:"2026-12-21", focus:"單字：四週總複習", days:[
+      {date:"2026-12-21", weekday:"週一", tasks:["關卡 30 字","10 題介系詞 vs 連接詞","睡前覆誦 5 個字"]},
+      {date:"2026-12-22", weekday:"週二", tasks:["複習第 1–3 週最難的 40 字，再補新字","10 題詞性","用 3 個舊難字造句"]},
+      {date:"2026-12-23", weekday:"週三", tasks:["關卡 30 字，標出會拖慢閱讀的字","10 題時態與 by the time","出聲讀一段"]},
+      {date:"2026-12-24", weekday:"週四", tasks:["專攻拖慢閱讀的字，補滿 30 個","15 題混合 Part 5","難字造句"]},
+      {date:"2026-12-25", weekday:"週五", tasks:["輕日：只複習本週單字，不開新關卡","10 題輕鬆 Part 5","早休息"]},
+      {date:"2026-12-26", weekday:"週六", tasks:["四週單字總複習：只測「還不熟」的字","錯字造句","重讀一篇喜歡的關卡"]},
+      {date:"2026-12-27", weekday:"週日", tasks:["輕日：重讀一篇關卡，準備進入速度期","掃過仍模糊的字","休息，不趕進度"]}
+    ]},
+    {id:"5", phase:"speed", range:"12/28–1/3", start:"2026-12-28", focus:"速度：計時與跟讀", days:[
+      {date:"2026-12-28", weekday:"週一", tasks:["計時一篇 Part 7 單篇（每題約 1 分鐘）","Part 3 三題組，不暫停","跟讀 ARK 或 Bloomberg 1 分鐘"]},
+      {date:"2026-12-29", weekday:"週二", tasks:["Part 7 雙篇計時","Part 4 三題組，聽完再看哪題恍神","跟讀同一段，對照自己卡的字"]},
+      {date:"2026-12-30", weekday:"週三", tasks:["兩篇短 Part 7 連做","Part 3，先讀題再聽","跟讀 Stripe 或 Tesla 短片 1–2 分鐘"]},
+      {date:"2026-12-31", weekday:"週四", tasks:["一篇 Part 7 信件／公告","Part 4 不倒帶","跟讀後把新字寫 5 個"]},
+      {date:"2027-01-01", weekday:"週五", tasks:["輕日：只跟讀 2 分鐘核准頻道影片","複習本週聽錯的題","早休息"]},
+      {date:"2027-01-02", weekday:"週六", tasks:["一篇較長 Part 7 計時","聽一段 Part 3 加 Part 4","影片跟讀最後一分鐘"]},
+      {date:"2027-01-03", weekday:"週日", tasks:["輕日：重聽本週最難的一組，先看題再聽","抄幾個聽不懂的字","休息，不趕進度"]}
+    ]},
+    {id:"6", phase:"speed", range:"1/4–1/10", start:"2027-01-04", focus:"速度：不會就猜", days:[
+      {date:"2027-01-04", weekday:"週一", tasks:["Part 7 雙篇，嚴格 1 分鐘／題，不會就猜","Part 3：聽清是誰在說話","跟讀 Lex 或 All-In 1–2 分鐘"]},
+      {date:"2027-01-05", weekday:"週二", tasks:["Part 7 單篇加圖表題計時","Part 4：聽目的與下一步","跟讀後再默念一次"]},
+      {date:"2027-01-06", weekday:"週三", tasks:["兩封信／通知連做","Part 3 不暫停，恍神就標記","SpaceX 或 Tesla 短片跟讀"]},
+      {date:"2027-01-07", weekday:"週四", tasks:["雙篇計時，做完只看錯題的句子","Part 4 不倒帶","抄下聽錯的關鍵字"]},
+      {date:"2027-01-08", weekday:"週五", tasks:["迷你模考：一篇 Part 7 + 一組 Part 3 + 一組 Part 4","跟讀 2 分鐘","檢討今日最慢的部分"]},
+      {date:"2027-01-09", weekday:"週六", tasks:["核准頻道影片 5–8 分鐘，最後 1 分鐘跟讀","一篇 Part 7 計時","複習本週生字"]},
+      {date:"2027-01-10", weekday:"週日", tasks:["輕日：只重聽錯題","抄幾個仍不熟的字","休息，不趕進度"]}
+    ]},
+    {id:"7", phase:"speed", range:"1/11–1/17", start:"2027-01-11", focus:"速度：練不恍神", days:[
+      {date:"2027-01-11", weekday:"週一", tasks:["Part 7 計時","Part 3：練習「掉了就接下題」","跟讀 Bloomberg 1 分鐘"]},
+      {date:"2027-01-12", weekday:"週二", tasks:["Part 7 雙篇計時","Part 4：聽完立刻用中文講大意","跟讀同一段"]},
+      {date:"2027-01-13", weekday:"週三", tasks:["短篇兩則計時","Part 3：先不看選項，只聽再選","ARK 短片跟讀"]},
+      {date:"2027-01-14", weekday:"週四", tasks:["信件三則連做","Part 4 不倒帶","5 個聽不懂的字入名單"]},
+      {date:"2027-01-15", weekday:"週五", tasks:["迷你模考：Part 3 加 4 連續做完","跟讀 2 分鐘","一篇 Part 7 計時"]},
+      {date:"2027-01-16", weekday:"週六", tasks:["影片 5 分鐘，跟讀尾聲","Part 7 一篇計時，複習錯句","掃一遍聽力字名單"]},
+      {date:"2027-01-17", weekday:"週日", tasks:["輕日：名單上的字，放回句子裡看","重聽一組最難的","休息，不趕進度"]}
+    ]},
+    {id:"8", phase:"speed", range:"1/18–1/24", start:"2027-01-18", focus:"速度：鎖住手感", days:[
+      {date:"2027-01-18", weekday:"週一", tasks:["Part 7 雙篇計時","Part 3 不暫停","跟讀 All-In 或 Lex 1–2 分鐘"]},
+      {date:"2027-01-19", weekday:"週二", tasks:["圖表加單篇計時","Part 4 不倒帶","跟讀同一段"]},
+      {date:"2027-01-20", weekday:"週三", tasks:["信件／公告計時衝速度","Part 3 不暫停","Stripe 短片跟讀"]},
+      {date:"2027-01-21", weekday:"週四", tasks:["雙篇計時，記錄實際每題秒數","Part 4","檢討哪些題型最慢"]},
+      {date:"2027-01-22", weekday:"週五", tasks:["迷你模考：聽力 3+4 與兩篇 Part 7","跟讀 2 分鐘","檢討超時處"]},
+      {date:"2027-01-23", weekday:"週六", tasks:["最慢的 Part 7 題型再做一篇","跟讀喜歡的核准頻道","整理會拖時間的字與題型"]},
+      {date:"2027-01-24", weekday:"週日", tasks:["輕日：掃一遍「會拖時間的字與題型」","短聽一組保持手感","休息，準備模考期"]}
+    ]},
+    {id:"9", phase:"mock", range:"1/25–1/31", start:"2027-01-25", focus:"模考：計時與檢討", days:[
+      {date:"2027-01-25", weekday:"週一", tasks:["只做 Part 5+6，Part 5 每題約 20 秒","檢討錯題文法點","10 個模考生字入名單"]},
+      {date:"2027-01-26", weekday:"週二", tasks:["完整聽力 Part 1–4，一次做完不暫停","標記恍神的題號","只重聽那些題"]},
+      {date:"2027-01-27", weekday:"週三", tasks:["只做 Part 7，每題約 1 分鐘，猜了就走","檢討慢的文章類型","生字 10 個入名單"]},
+      {date:"2027-01-28", weekday:"週四", tasks:["複習本週錯題與生字，造句記住","短聽力一組保持手感","不新開完整模考"]},
+      {date:"2027-01-29", weekday:"週五", tasks:["再做一次完整聽力，練習掉題就回神","錯題再聽一次","抄下仍不熟的字"]},
+      {date:"2027-01-30", weekday:"週六", tasks:["完整閱讀計時","檢討哪部分超時","超時處的生字再記一遍"]},
+      {date:"2027-01-31", weekday:"週日", tasks:["輕日：只看錯題與生字，不新考","快速掃過文法口訣","休息，不趕進度"]}
+    ]},
+    {id:"10", phase:"mock", range:"2/1–2/7", start:"2027-02-01", focus:"模考：完整計時", days:[
+      {date:"2027-02-01", weekday:"週一", tasks:["完整聽力加閱讀，嚴格計時","記下恍神與超時的題","生字入名單"]},
+      {date:"2027-02-02", weekday:"週二", tasks:["只複習：生字、超時處、恍神處","不新考","難字造句記住"]},
+      {date:"2027-02-03", weekday:"週三", tasks:["混合短練：Part 5 二十題","一篇 Part 7 計時","一組 Part 3"]},
+      {date:"2027-02-04", weekday:"週四", tasks:["完整聽力，專心練習","只重聽恍神的題","幾個聽不懂的字再記"]},
+      {date:"2027-02-05", weekday:"週五", tasks:["完整閱讀，最後一次計時","檢討時間分配","超時處的字再記一遍"]},
+      {date:"2027-02-06", weekday:"週六", tasks:["輕：15 個核心字","一小段聽力","早睡"]},
+      {date:"2027-02-07", weekday:"週日", tasks:["休息。可快速掃過介系詞 vs 連接詞、詞性、時態","不新開模考","考期請上忠欣官網確認"]}
+    ]}
+  ];
+
+  const ROUTINES = {
+    vocab: {
+      heading: "單字期 · 第 1–4 週",
+      color: "var(--p1)",
+      rows: [
+        {lead:"早上", title:"英文遊戲關卡", detail:"在文章裡學約 30 個字，先抓大意再記字"},
+        {lead:"晚上", title:"Part 5 維持", detail:"約 10–15 題，練介系詞與連接詞、詞性、時態"},
+        {lead:"睡前", title:"複習難字", detail:"只看今天最不熟的 5 個"}
+      ]
+    },
+    speed: {
+      heading: "速度期 · 第 5–8 週",
+      color: "var(--p2)",
+      rows: [
+        {lead:"聽力", title:"Part 3 或 4", detail:"不暫停；恍神就標記，接下題"},
+        {lead:"閱讀", title:"一篇 Part 7", detail:"每題約 1 分鐘，不會就猜"},
+        {lead:"跟讀", title:"原聲影片 1–2 分鐘", detail:"ARK Invest、Bloomberg Originals、Lex Fridman、All-In、SpaceX、Tesla、Stripe"}
+      ]
+    },
+    mock: {
+      heading: "模考期 · 第 9–10 週",
+      color: "var(--p3)",
+      rows: [
+        {lead:"計時", title:"依當日課表模考", detail:"完整聽力或閱讀，中途不暫停"},
+        {lead:"策略", title:"時間分配", detail:"Part 5 約 20 秒；Part 7 約 1 分鐘；不留空"},
+        {lead:"檢討", title:"錯題與生字", detail:"只記會再錯的文法點與單字"}
+      ]
+    }
+  };
+
+  const PHASES = [
+    {id:"vocab", label:"單字期"},
+    {id:"speed", label:"速度期"},
+    {id:"mock", label:"模考期"}
+  ];
+
+  function isoToday() {
+    const d = new Date();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return d.getFullYear() + "-" + m + "-" + day;
+  }
+  function tickKey(date, i) { return date + ":" + i; }
+  function shortDate(iso) { return iso.slice(5).replace("-", "/"); }
+  function esc(s) {
+    return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  }
+  function weekById(id) { return WEEKS.find(function (w) { return w.id === id; }) || WEEKS[0]; }
+  function weekIdForToday() {
+    const today = isoToday();
+    const first = WEEKS[0], last = WEEKS[WEEKS.length - 1];
+    if (today < first.start) return first.id;
+    const lastDay = last.days[last.days.length - 1].date;
+    if (today > lastDay) return last.id;
+    for (let i = 0; i < WEEKS.length; i++) {
+      const w = WEEKS[i];
+      const end = w.days[w.days.length - 1].date;
+      if (today >= w.start && today <= end) return w.id;
+    }
+    return first.id;
+  }
+  function loadTicks() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return {};
+      const parsed = JSON.parse(raw);
+      if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return {};
+      const out = {};
+      Object.keys(parsed).forEach(function (k) {
+        if (typeof parsed[k] === "boolean") out[k] = parsed[k];
+      });
+      return out;
+    } catch (e) { return {}; }
+  }
+  function saveTicks(ticks) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(ticks)); } catch (e) {}
+  }
+  function dayDone(ticks, day) {
+    let n = 0;
+    for (let i = 0; i < day.tasks.length; i++) if (ticks[tickKey(day.date, i)]) n++;
+    return n;
+  }
+  function countWeek(ticks, week) {
+    let done = 0, total = 0;
+    week.days.forEach(function (d) { total += d.tasks.length; done += dayDone(ticks, d); });
+    return {done: done, total: total};
+  }
+  function countAll(ticks) {
+    let done = 0, total = 0;
+    WEEKS.forEach(function (w) {
+      const c = countWeek(ticks, w);
+      done += c.done; total += c.total;
+    });
+    return {done: done, total: total};
+  }
+
+  const state = { weekId: weekIdForToday(), ticks: loadTicks() };
+  const today = isoToday();
+
+  function selected() { return weekById(state.weekId); }
+
+  function renderTimeline() {
+    const start = "2026-11-30", end = "2027-02-07";
+    const nums = WEEKS.map(function (w, i) {
+      const endDay = w.days[w.days.length - 1].date;
+      let cls = "";
+      if (today >= w.start && today <= endDay) cls = "today";
+      else if (i === 0 && today < start) cls = "start-soon";
+      return '<span class="' + cls + '">' + w.id + "</span>";
+    }).join("");
+    document.getElementById("timeline").innerHTML =
+      '<div class="tl-nums">' + nums + "</div>" +
+      '<div class="tl-bars" aria-hidden="true">' +
+        '<div class="tl-bar p1"></div><div class="tl-bar p2"></div><div class="tl-bar p3"></div>' +
+      "</div>" +
+      '<div class="tl-dates">' +
+        '<span class="d1" style="flex:4">11/30–12/27</span>' +
+        '<span class="d2" style="flex:4">12/28–1/24</span>' +
+        '<span class="d3" style="flex:2">1/25–2/7</span>' +
+      "</div>" +
+      '<p class="tl-after">這之後：口說寫作，約 2027 年 3–4 月</p>';
+    document.getElementById("week-table").innerHTML = WEEKS.map(function (w) {
+      var focus = esc(w.focus);
+      if (w.id === "1") focus += ' · <a href="week1.html">開始練習</a>';
+      return "<tr><td>第 " + w.id + " 週</td><td>" + esc(w.range) + "</td><td>" + focus + "</td></tr>";
+    }).join("");
+  }
+
+  function renderPhase() {
+    const week = selected();
+    const phase = week.phase;
+    const info = ROUTINES[phase];
+    document.getElementById("phase-seg").innerHTML = PHASES.map(function (p) {
+      return '<button type="button" data-phase="' + p.id + '" aria-selected="' + (p.id === phase) + '">' + p.label + "</button>";
+    }).join("");
+    document.getElementById("phase-lead").textContent = info.heading + "。每天的細項看下方打卡表，不用天天做一樣的事。";
+    document.getElementById("routine").style.setProperty("--phase", info.color);
+    document.getElementById("routine").innerHTML = info.rows.map(function (r) {
+      return '<div class="r-row"><div class="r-lead">' + esc(r.lead) + '</div><div class="r-body"><b>' +
+        esc(r.title) + "</b><span>" + esc(r.detail) + "</span></div></div>";
+    }).join("");
+  }
+
+  function renderWeek() {
+    const week = selected();
+    const phaseWeeks = WEEKS.filter(function (w) { return w.phase === week.phase; });
+    const wc = countWeek(state.ticks, week);
+    const ac = countAll(state.ticks);
+    document.getElementById("week-caption").textContent =
+      "第 " + week.id + " 週 · " + week.range + " · 已完成 " + wc.done + "／" + wc.total +
+      " · 全程 " + ac.done + "／" + ac.total;
+    document.getElementById("week-seg").innerHTML = phaseWeeks.map(function (w) {
+      return '<button type="button" data-week="' + w.id + '" aria-selected="' + (w.id === week.id) + '">第 ' + w.id + " 週</button>";
+    }).join("");
+    document.getElementById("ticks").innerHTML = week.days.map(function (day) {
+      const isToday = day.date === today;
+      const rows = day.tasks.map(function (task, i) {
+        const on = !!state.ticks[tickKey(day.date, i)];
+        return '<button type="button" class="tick" data-date="' + day.date + '" data-i="' + i +
+          '" aria-pressed="' + on + '"><span class="box">' + (on ? "✓" : "") + "</span><span>" +
+          esc(task) + "</span></button>";
+      }).join("");
+      return '<div class="day-block' + (isToday ? " today" : "") + '"><div class="day-h">' +
+        esc(day.weekday) + " " + shortDate(day.date) + (isToday ? " · 今天" : "") + "</div>" + rows + "</div>";
+    }).join("");
+    document.getElementById("heat").innerHTML = WEEKS.map(function (w) {
+      return w.days.map(function (day) {
+        const n = dayDone(state.ticks, day);
+        const cls = "heat-cell v" + n + (day.date === today ? " today" : "");
+        return '<div class="' + cls + '" title="' + shortDate(day.date) + " · " + n + "／" + day.tasks.length + '"></div>';
+      }).join("");
+    }).join("");
+  }
+
+  function renderAll() { renderPhase(); renderWeek(); }
+
+  document.getElementById("phase-seg").addEventListener("click", function (e) {
+    const btn = e.target.closest("button[data-phase]");
+    if (!btn) return;
+    const first = WEEKS.find(function (w) { return w.phase === btn.getAttribute("data-phase"); });
+    if (first) { state.weekId = first.id; renderAll(); }
+  });
+  document.getElementById("week-seg").addEventListener("click", function (e) {
+    const btn = e.target.closest("button[data-week]");
+    if (!btn) return;
+    state.weekId = btn.getAttribute("data-week");
+    renderAll();
+  });
+  document.getElementById("ticks").addEventListener("click", function (e) {
+    const btn = e.target.closest("button.tick");
+    if (!btn) return;
+    const key = tickKey(btn.getAttribute("data-date"), btn.getAttribute("data-i"));
+    state.ticks[key] = !state.ticks[key];
+    saveTicks(state.ticks);
+    renderWeek();
+  });
+  document.getElementById("clear-week").addEventListener("click", function () {
+    const week = selected();
+    if (!window.confirm("確定清除第 " + week.id + " 週的勾選？")) return;
+    week.days.forEach(function (day) {
+      day.tasks.forEach(function (_t, i) { delete state.ticks[tickKey(day.date, i)]; });
+    });
+    saveTicks(state.ticks);
+    renderWeek();
+  });
+
+  renderTimeline();
+  renderAll();
+})();
+</script>
+</body>
+</html>

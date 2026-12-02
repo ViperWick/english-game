@@ -81,6 +81,20 @@ const starsOf = pct => pct >= .9 ? 3 : pct >= .7 ? 2 : pct >= .5 ? 1 : 0;
 const starStr = n => "⭐".repeat(n) + "☆".repeat(3 - n);
 
 /* ---------- 首頁 ---------- */
+/* ---- 領域（domain）：圖示 + 顏色；順序就是晶片的順序 ---- */
+const DOMAINS = [["商業財經", "💼", "#f59e0b"], ["投資市場", "📈", "#22c55e"], ["科技AI", "🤖", "#38bdf8"], ["量子與資安", "⚛️", "#a78bfa"],
+  ["太空能源", "🚀", "#fb7185"], ["日常職場", "🧑‍💼", "#2dd4bf"], ["時事國際", "🌍", "#818cf8"]];
+const DOMAIN_OTHER = ["其他", "✨", "#94a3b8"];
+const domInfo = name => DOMAINS.find(d => d[0] === name) || DOMAIN_OTHER;
+const domainOf = L => (DOMAINS.some(d => d[0] === L.domain) ? L.domain : DOMAIN_OTHER[0]);
+function domainFilter() {
+  const v = S.domainFilter;
+  return (v && v !== "all" && (DOMAINS.some(d => d[0] === v) || v === DOMAIN_OTHER[0])) ? v : "all";
+}
+const TOEIC_OPTS = [["all", "全部", ""], ["750", "750", "t750"], ["850", "850", "t850"], ["990", "990", "t990"], ["專業", "專業", "tpro"]];
+const TOEIC_CLS = { "750": "t750", "850": "t850", "990": "t990", "專業": "tpro" };
+let HOME = [];
+
 async function renderHome() {
   renderTop();
   LEVELS = await api("/api/levels");
@@ -91,35 +105,83 @@ async function renderHome() {
   $("#gNow").textContent = Math.round(600 + 150 * p);
   $("#gNow").parentElement.title = "練習進度：" + S.xp + " / " + XP_GOAL + " XP（不是分數預測）";
   $("#sListen").textContent = S.totals.listen; $("#sFill").textContent = S.totals.fill;
+  const lvs = await Promise.all(LEVELS.map(L => getLevel(L.id)));
   let mastered = 0, due = 0;
+  HOME = LEVELS.map((L, i) => {
+    const lv = lvs[i], vs = vocabStats(lv), cnt = {};
+    mastered += vs.mastered; due += vs.due;
+    (lv.vocab || []).forEach(v => { const t = toeicOf(v); if (t) cnt[t] = (cnt[t] || 0) + 1; });
+    return { L, lv, vs, cnt, dom: domainOf(L) };
+  });
+  $("#sWords").textContent = mastered; $("#sDue").textContent = due;
+  drawHome();
+  quickToeicStatus();
+}
+
+/* 首頁：篩選列（領域 + 多益程度）＋關卡格子。只重畫這一塊，不重新抓資料，畫面不會跳。 */
+function drawHome() {
+  const want = toeicFilter(), dom = domainFilter();
+  const passT = x => want === "all" || (x.cnt[want] || 0) > 0;
+  const byT = HOME.filter(passT);
+  const domCnt = {}; byT.forEach(x => { domCnt[x.dom] = (domCnt[x.dom] || 0) + 1; });
+  const names = [...DOMAINS.map(d => d[0]), ...(HOME.some(x => x.dom === DOMAIN_OTHER[0]) ? [DOMAIN_OTHER[0]] : [])];
+  const tile = (k, ic, col, lab, n) =>
+    `<button type="button" class="dchip${dom === k ? " on" : ""}${n === 0 && k !== "all" ? " zero" : ""}" data-dom="${esc(k)}" style="--dc:${col}"><span class="di">${ic}</span><span class="dn">${esc(lab)}</span><span class="dcnt">${n}</span></button>`;
+  $("#homeFilters").innerHTML =
+    `<div class="domRow">${tile("all", "🗺️", "#a78bfa", "全部", byT.length)}${names.map(n => { const d = domInfo(n); return tile(n, d[1], d[2], n, domCnt[n] || 0); }).join("")}</div>
+     <div class="toeicRow"><span class="toeicLab">📚 多益程度</span><div class="lvfilter" id="homeLv">${TOEIC_OPTS.map(([k, lab, cls]) =>
+       `<button type="button" class="lvfchip ${cls}${want === k ? " on" : ""}" data-hlv="${k}">${lab}</button>`).join("")}</div></div>`;
+  $("#homeFilters").querySelectorAll("[data-dom]").forEach(b => b.onclick = () => {
+    S.domainFilter = (b.dataset.dom === dom && dom !== "all") ? "all" : b.dataset.dom; save(); drawHome();
+  });
+  $("#homeFilters").querySelectorAll("[data-hlv]").forEach(b => b.onclick = () => { S.toeicFilter = b.dataset.hlv; save(); drawHome(); });
+
   const grid = $("#levelGrid"); grid.innerHTML = "";
   const groups = [["video", "🎬 影片關卡", "聽真人說話"], ["article", "📰 文章關卡", "讀新聞學單字"]];
+  let shown = 0;
   for (const [type, label, sub] of groups) {
-    const list = LEVELS.filter(L => (L.type || "video") === type);
+    const all = HOME.filter(x => (x.L.type || "video") === type);
+    const list = all.filter(x => passT(x) && (dom === "all" || x.dom === dom));
     if (!list.length) continue;
+    shown += list.length;
     const head = document.createElement("div"); head.className = "groupHead";
     head.innerHTML = `<span class="gLabel">${label}</span><span class="gSub">${sub}・${list.length} 關</span>`;
     grid.appendChild(head);
     const box = document.createElement("div"); box.className = "grid"; grid.appendChild(box);
-    for (const [i, L] of list.entries()) {
-      const lv = await getLevel(L.id);
-      const vs = vocabStats(lv); mastered += vs.mastered; due += vs.due;
-      box.appendChild(levelCard(L, lv, i, vs));
-    }
+    for (const x of list) box.appendChild(levelCard(x.L, x.lv, all.indexOf(x), x.vs, x.cnt));
   }
-  $("#sWords").textContent = mastered; $("#sDue").textContent = due;
+  if (!shown) {
+    const e = document.createElement("div"); e.className = "lvempty";
+    e.innerHTML = `🔍 這個組合目前沒有關卡<br><button class="btn ghost" id="resetF" style="margin-top:10px">🔄 看全部</button>`;
+    grid.appendChild(e);
+    $("#resetF").onclick = () => { S.domainFilter = "all"; S.toeicFilter = "all"; save(); drawHome(); };
+  }
 }
 
-function levelCard(L, lv, i, vs) {
+/* 首頁「多益練習」快捷：有進度的頁面打一個點（同一個網址底下的 localStorage） */
+const TOEIC_KEYS = { "toeic/index.html": "toeic-practice-local-v1", "toeic/plan.html": "toeic-retake-plan-v1", "toeic/week1.html": "toeic-week1-v1", "toeic/mock1.html": "toeic-mock1-v1" };
+function quickToeicStatus() {
+  document.querySelectorAll("[data-tk]").forEach(a => {
+    let has = false;
+    try { has = !!localStorage.getItem(TOEIC_KEYS[a.dataset.tk]); } catch (e) {}
+    a.classList.toggle("has", has);
+  });
+}
+function renderToeic() { quickToeicStatus(); }
+
+function levelCard(L, lv, i, vs, cnt) {
   const b = S.best[L.id] || {}, art = (L.type === "article");
   const st = starsOf(Math.max(b.listen || 0, b.fill || 0));
+  const dm = domInfo(domainOf(L));
   const badge = `<span class="srcBadge">${esc(L.source || "")}</span>${L.date ? `<span class="dateBadge">📅 ${esc(L.date)}</span>` : ""}`;
-  const el = document.createElement("div"); el.className = "lv" + (art ? " art" : "");
+  const domBadge = `<span class="domBadge" style="--dc:${dm[2]}">${dm[1]} ${esc(dm[0])}</span>`;
+  const tmini = Object.keys(TOEIC_CLS).filter(k => cnt && cnt[k]).map(k => `<span class="toelv ${TOEIC_CLS[k]}">${k} ${cnt[k]}</span>`).join(" ");
+  const el = document.createElement("div"); el.className = "lv" + (art ? " art" : ""); el.style.setProperty("--dc", dm[2]);
   const top = art
     ? `<div class="thumb artThumb"><div class="num">${esc(L.emoji || "📰")} 文章 ${i + 1}</div><div class="lvStars">${starStr(st)}</div>
-         <div class="artBig">${esc(L.emoji || "📰")}</div><div class="badges">${badge}</div></div>`
+         <div class="artBig">${esc(L.emoji || "📰")}</div><div class="badges">${domBadge}${badge}</div></div>`
     : `<div class="thumb" style="background-image:url(https://i.ytimg.com/vi/${esc(L.video_id)}/hqdefault.jpg)">
-         <div class="num">${esc(L.emoji || "🎬")} 第 ${i + 1} 關</div><div class="lvStars">${starStr(st)}</div><div class="badges">${badge}</div></div>`;
+         <div class="num">${esc(L.emoji || "🎬")} 第 ${i + 1} 關</div><div class="lvStars">${starStr(st)}</div><div class="badges">${domBadge}${badge}</div></div>`;
   const modes = [];
   if (art && L.has_text) modes.push(`<button class="btn m4" data-m="read">📖 閱讀</button>`);
   modes.push(`<button class="btn m1" data-m="listen">🎧 聽力</button>`, `<button class="btn m2" data-m="fill">✏️ 填空</button>`,
@@ -128,6 +190,7 @@ function levelCard(L, lv, i, vs) {
   el.innerHTML = `${top}
     <div class="lvBody">
       <div class="lvT">${esc(L.title)}</div><div class="lvS">${esc(L.subtitle || L.title_zh || "")}</div>
+      ${tmini ? `<div class="lvToeic" title="這一關的單字，各個多益程度各有幾個">${tmini}</div>` : ""}
       <div class="meters">
         <div>🎧 ${Math.round((b.listen || 0) * 100)}%<div class="bar"><div class="fill" style="width:${(b.listen || 0) * 100}%"></div></div></div>
         <div>✏️ ${Math.round((b.fill || 0) * 100)}%<div class="bar"><div class="fill" style="width:${(b.fill || 0) * 100}%"></div></div></div>
@@ -143,8 +206,10 @@ function go(v) {
   document.querySelectorAll(".view").forEach(e => e.classList.remove("on"));
   $("#v-" + v).classList.add("on");
   if (v !== "game") stopClip();
+  document.querySelectorAll("#tabs [data-tab]").forEach(t => t.classList.toggle("on", t.dataset.tab === (v === "toeic" ? "toeic" : "home")));
   if (v === "home") renderHome();
   if (v === "add") renderAdd();
+  if (v === "toeic") renderToeic();
   scrollTo(0, 0);
 }
 
@@ -611,3 +676,4 @@ document.addEventListener("keydown", e => {
 if (STATIC) document.querySelectorAll(".onlyLocal").forEach(e => e.remove());
 go("home");
 { const m = location.hash.match(/^#play=([\w-]+):(listen|fill|vocab|read)$/); if (m) startGame(m[1], m[2]); }
+if (location.hash === "#toeic") go("toeic");

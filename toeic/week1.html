@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 1 週練習：在文章裡認字</title>
+<style>
+:root{
+  --bg:#f6f4ef; --card:#fff; --ink:#1c1917; --muted:#57534e; --line:#d6d3d1;
+  --accent:#0f4c81; --accent-soft:#e8f0f7; --ok:#166534; --ok-bg:#dcfce7;
+  --bad:#b91c1c; --bad-bg:#fee2e2; --focus:#1d4ed8;
+  --p1:#0f4c81;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+  font:18px/1.55 "Segoe UI","Microsoft JhengHei","Noto Sans TC","PingFang TC",sans-serif;}
+body{max-width:860px;margin:0 auto;padding:16px 16px 120px;}
+h1{font-size:1.5rem;line-height:1.3;margin:0 0 6px}
+h2{font-size:1.2rem;margin:0 0 10px}
+a{color:var(--accent);font-weight:650;text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.back{margin:0 0 10px;font-size:.95rem;display:flex;flex-wrap:wrap;gap:12px}
+.meta{color:var(--muted);margin:0 0 16px;font-size:.95rem}
+.metrics{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
+.metric{flex:1 1 110px;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:12px 14px;text-align:center}
+.metric b{display:block;font-size:1.5rem;line-height:1.2;font-weight:700;font-variant-numeric:tabular-nums}
+.metric span{color:var(--muted);font-size:.82rem}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.seg button{
+  font:inherit;color:inherit;border:1.5px solid var(--line);border-radius:12px;
+  background:#fff;padding:10px 12px;min-height:52px;cursor:pointer;font-weight:650;
+  flex:1 1 calc(50% - 8px);text-align:center}
+@media (min-width:640px){ .seg button{flex:1 1 calc(14% - 8px)} }
+.seg button[aria-selected="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.seg button .sub{display:block;font-size:.78rem;font-weight:500;opacity:.85}
+.hint{color:var(--muted);font-size:.92rem;margin:0 0 12px}
+section{margin:0 0 28px}
+.doc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 18px;line-height:1.7;font-size:1.05rem}
+.doc .kicker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  font-size:.78rem;font-weight:700;letter-spacing:.04em;border-radius:999px;padding:3px 10px;margin:0 0 8px}
+.doc h3{margin:0 0 12px;font-size:1.15rem}
+.doc.notice{border-left:6px solid var(--accent)}
+.doc.ad{background:linear-gradient(#fff, #fff 0), var(--card);border:2px solid var(--accent)}
+.doc.memo{font-size:1.02rem}
+.doc.announce{border-top:6px solid var(--accent)}
+.doc.letter,.doc.news{padding-top:18px}
+button.w{font:inherit;font-weight:700;color:var(--accent);background:var(--accent-soft);
+  border:none;border-bottom:2px solid var(--accent);border-radius:6px;padding:0 5px;margin:0 1px;
+  cursor:pointer;line-height:1.6}
+button.w.is-viewed{background:var(--ok-bg);color:var(--ok);border-bottom-color:var(--ok)}
+button.w.is-missed{background:var(--bad-bg);color:var(--bad);border-bottom-color:var(--bad)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.chip{font:inherit;font-size:.92rem;font-weight:650;border:1.5px solid var(--line);background:#fff;
+  border-radius:999px;padding:8px 12px;min-height:44px;cursor:pointer;color:var(--ink)}
+.chip.is-viewed{background:var(--ok-bg);border-color:#86efac;color:var(--ok)}
+.chip.is-missed{background:var(--bad-bg);border-color:#fca5a5;color:var(--bad)}
+.chip[aria-selected="true"]{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 12px}
+.qhead{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 8px;color:var(--muted);font-size:.9rem;font-weight:650}
+.stem{font-size:1.12rem;font-weight:650;margin:0 0 12px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;align-items:center;gap:10px;width:100%;text-align:left;min-height:54px;
+  font:inherit;border:1.5px solid var(--line);border-radius:12px;background:#fff;padding:10px 12px;cursor:pointer}
+.opt .L{font-weight:800;min-width:1.4em;color:var(--muted)}
+.opt.right{border-color:var(--ok);background:var(--ok-bg)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-bg)}
+.opt.dim{opacity:.55}
+.opt:disabled{cursor:default}
+.why{margin:12px 0 0;padding:12px;border-radius:10px;background:#f4f4f5}
+.why.ok{background:var(--ok-bg)}
+.why.bad{background:var(--bad-bg)}
+.why b{display:block;margin-bottom:4px}
+.qnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.qnav button{min-width:44px;min-height:44px;border-radius:10px;border:1.5px solid var(--line);
+  background:#fff;font:inherit;font-weight:700;cursor:pointer}
+.qnav button.cur{border-color:var(--focus);border-width:2.5px}
+.qnav button.ok{background:var(--ok-bg);border-color:var(--ok)}
+.qnav button.bad{background:var(--bad-bg);border-color:var(--bad)}
+.ghost,.primary{font:inherit;border-radius:12px;padding:10px 16px;min-height:48px;cursor:pointer;font-weight:650}
+.ghost{background:#fff;border:1.5px solid var(--line);color:var(--ink)}
+.primary{background:var(--accent);border:1.5px solid var(--accent);color:#fff}
+.row-btns{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.missed{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.missed li{margin:0 0 6px}
+#sheet{position:fixed;left:0;right:0;bottom:0;z-index:8;background:var(--card);
+  border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(28,25,23,.08);
+  padding:14px 16px 20px;max-width:860px;margin:0 auto}
+#sheet .en{font-size:1.4rem;font-weight:800;margin:0 0 4px}
+#sheet .pos{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:999px;padding:2px 10px;font-size:.85rem;font-weight:700;margin:0 0 8px}
+#sheet .zh{font-size:1.15rem;margin:0 0 12px}
+#sheet .actions{display:flex;flex-wrap:wrap;gap:8px}
+body.sheet-on{padding-bottom:200px}
+footer{color:var(--muted);font-size:.85rem;text-align:center;margin-top:24px;line-height:1.6}
+</style>
+</head>
+<body>
+<div id="eg-nav" style="background:#1b1f3b;padding:8px 14px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;font:700 15px/1.4 system-ui,'Microsoft JhengHei',sans-serif"><a href="../index.html" style="color:#fbbf24;text-decoration:none">🎮 英文闖關</a><a href="../index.html#toeic" style="color:#93c5fd;text-decoration:none">📝 多益首頁</a></div>
+
+  <p class="back">
+    <a href="plan.html">← 10 週計畫</a>
+    <a href="index.html">練習題庫</a>
+  </p>
+  <header>
+    <h1>第 1 週練習：在文章裡認字</h1>
+    <p class="meta">11/30–12/6 · 每天一篇原創商務短文，約 30 個字 · 再做 10 題</p>
+    <div class="metrics" id="metrics"></div>
+  </header>
+
+  <div class="seg" id="day-seg" role="tablist" aria-label="星期"></div>
+  <p class="hint" id="day-hint"></p>
+
+  <section>
+    <h2 id="passage-title">今日文章</h2>
+    <p class="hint">點文章裡的色塊單字，看中文、詞性，並聽發音。也可點下面的字卡。</p>
+    <div class="doc" id="doc"></div>
+    <div class="chips" id="chips"></div>
+  </section>
+
+  <section>
+    <h2>今日 10 題</h2>
+    <div class="qnav" id="qnav" aria-label="題號"></div>
+    <div class="qcard" id="qcard"></div>
+    <div class="row-btns">
+      <button type="button" class="ghost" id="prev-q">上一題</button>
+      <button type="button" class="primary" id="next-q">下一題</button>
+      <button type="button" class="ghost" id="retry">重做今日測驗</button>
+    </div>
+  </section>
+
+  <section>
+    <h2>我錯過的字</h2>
+    <div class="missed" id="missed"></div>
+  </section>
+
+  <div id="sheet" hidden></div>
+  <footer>原創練習，不含官方題文。Made by Grok Bot on Nov 29, 2026.</footer>
+
+<script>
+(function () {
+  "use strict";
+  const STORAGE_KEY = "toeic-week1-v1";
+  const DAYS = [{"id":"1","date":"2026-11-30","weekday":"週一","label":"11/30","kind":"email","title":"信件：延期產品說明會","words":[{"w":"agenda","zh":"議程","pos":"名詞"},{"w":"attach","zh":"附上","pos":"動詞"},{"w":"confirm","zh":"確認","pos":"動詞"},{"w":"convenient","zh":"方便的","pos":"形容詞"},{"w":"coordinate","zh":"協調","pos":"動詞"},{"w":"deadline","zh":"截止日期","pos":"名詞"},{"w":"enclose","zh":"隨函檢附","pos":"動詞"},{"w":"inquire","zh":"詢問","pos":"動詞"},{"w":"notify","zh":"通知","pos":"動詞"},{"w":"postpone","zh":"延期","pos":"動詞"},{"w":"regarding","zh":"關於","pos":"介系詞"},{"w":"reminder","zh":"提醒、備忘","pos":"名詞"},{"w":"request","zh":"請求","pos":"名詞／動詞"},{"w":"schedule","zh":"行程、安排","pos":"名詞／動詞"},{"w":"appointment","zh":"預約、會面","pos":"名詞"},{"w":"available","zh":"有空的、可用的","pos":"形容詞"},{"w":"briefing","zh":"簡報、說明會","pos":"名詞"},{"w":"conference","zh":"會議","pos":"名詞"},{"w":"colleague","zh":"同事","pos":"名詞"},{"w":"discuss","zh":"討論","pos":"動詞"},{"w":"draft","zh":"草稿、起草","pos":"名詞／動詞"},{"w":"follow-up","zh":"後續（追蹤）","pos":"名詞"},{"w":"forward","zh":"轉寄","pos":"動詞"},{"w":"mention","zh":"提到","pos":"動詞"},{"w":"outline","zh":"大綱","pos":"名詞"},{"w":"propose","zh":"提議","pos":"動詞"},{"w":"recipient","zh":"收件人","pos":"名詞"},{"w":"sincerely","zh":"誠摯地（信末敬語）","pos":"副詞"},{"w":"update","zh":"更新","pos":"動詞／名詞"},{"w":"urgent","zh":"緊急的","pos":"形容詞"}],"html":"From: Marcus Lin, Project Office<br>\nTo: Product team<br>\nDate: 30 November 2026<br>\nSubject: <button type=\"button\" class=\"w\" data-word=\"request\">Request</button> to <button type=\"button\" class=\"w\" data-word=\"postpone\">postpone</button> Thursday&#x27;s <button type=\"button\" class=\"w\" data-word=\"briefing\">briefing</button><br>\n<br>\nDear <button type=\"button\" class=\"w\" data-word=\"colleague\">colleagues</button>,<br>\n<br>\nI am writing <button type=\"button\" class=\"w\" data-word=\"regarding\">regarding</button> our product <button type=\"button\" class=\"w\" data-word=\"briefing\">briefing</button>, which is currently on the <button type=\"button\" class=\"w\" data-word=\"schedule\">schedule</button> for Thursday morning. Several <button type=\"button\" class=\"w\" data-word=\"recipient\">recipients</button> of the invitation have asked whether a later time would be more <button type=\"button\" class=\"w\" data-word=\"convenient\">convenient</button>, so I would like to <button type=\"button\" class=\"w\" data-word=\"discuss\">discuss</button> a possible change.<br>\n<br>\nCould you please <button type=\"button\" class=\"w\" data-word=\"confirm\">confirm</button> whether Friday at 10:00 is <button type=\"button\" class=\"w\" data-word=\"available\">available</button>? If we <button type=\"button\" class=\"w\" data-word=\"postpone\">postpone</button> the session, I will <button type=\"button\" class=\"w\" data-word=\"notify\">notify</button> every <button type=\"button\" class=\"w\" data-word=\"colleague\">colleague</button> on the list and <button type=\"button\" class=\"w\" data-word=\"forward\">forward</button> a new calendar <button type=\"button\" class=\"w\" data-word=\"appointment\">appointment</button> before Tuesday&#x27;s <button type=\"button\" class=\"w\" data-word=\"deadline\">deadline</button>.<br>\n<br>\nI will <button type=\"button\" class=\"w\" data-word=\"attach\">attach</button> a short <button type=\"button\" class=\"w\" data-word=\"outline\">outline</button> of the <button type=\"button\" class=\"w\" data-word=\"agenda\">agenda</button> and a <button type=\"button\" class=\"w\" data-word=\"draft\">draft</button> of the slides to this message. I also <button type=\"button\" class=\"w\" data-word=\"enclose\">enclose</button> a one-page <button type=\"button\" class=\"w\" data-word=\"reminder\">reminder</button> of the figures we should <button type=\"button\" class=\"w\" data-word=\"mention\">mention</button>. Please send comments in a <button type=\"button\" class=\"w\" data-word=\"follow-up\">follow-up</button> note.<br>\n<br>\nMs. Chen will <button type=\"button\" class=\"w\" data-word=\"coordinate\">coordinate</button> the <button type=\"button\" class=\"w\" data-word=\"conference\">conference</button> room and <button type=\"button\" class=\"w\" data-word=\"update\">update</button> the shared calendar. If you wish to <button type=\"button\" class=\"w\" data-word=\"inquire\">inquire</button> about the timing or <button type=\"button\" class=\"w\" data-word=\"propose\">propose</button> an extra topic, reply so I can <button type=\"button\" class=\"w\" data-word=\"request\">request</button> a slot.<br>\n<br>\nThis is an <button type=\"button\" class=\"w\" data-word=\"urgent\">urgent</button> matter, as the <button type=\"button\" class=\"w\" data-word=\"briefing\">briefing</button> materials must be ready this week.<br>\n<br>\n<button type=\"button\" class=\"w\" data-word=\"sincerely\">Sincerely</button>,<br>\nMarcus Lin<br>\nProject Office","questions":[{"stem":"If we cannot meet on Thursday, we may _____ the briefing until Friday.","opts":[{"t":"postpone","ok":true},{"t":"propose","ok":false},{"t":"purchase","ok":false},{"t":"promote","ok":false}],"word":"postpone","why":"postpone 是「延期」。propose 是提議；promote 是升遷或宣傳；purchase 是購買。"},{"stem":"Please _____ that you can come at 10:00.","opts":[{"t":"confirm","ok":true},{"t":"confess","ok":false},{"t":"confine","ok":false},{"t":"conform","ok":false}],"word":"confirm","why":"confirm 是確認。conform 是遵守（conform to）；confine 是限制；confess 是承認錯誤。"},{"stem":"Tuesday is the _____ for comments on the slides.","opts":[{"t":"deadline","ok":true},{"t":"headline","ok":false},{"t":"outline","ok":false},{"t":"timeline","ok":false}],"word":"deadline","why":"deadline 是截止日期。headline 是標題；outline 是大綱；timeline 是時間軸。"},{"stem":"A later time would be more _____ for the Taipei office.","opts":[{"t":"convenient","ok":true},{"t":"conventional","ok":false},{"t":"convinced","ok":false},{"t":"converted","ok":false}],"word":"convenient","why":"convenient 是方便的。conventional 是傳統的；convinced 是確信的。不要看到 conven- 就猜錯。"},{"stem":"I am writing _____ the Thursday meeting.","opts":[{"t":"regarding","ok":true},{"t":"regardless","ok":false},{"t":"rewarding","ok":false},{"t":"regretting","ok":false}],"word":"regarding","why":"regarding 是「關於」。regardless 是不管怎樣；rewarding 是有收穫的。不要和 regardless of 搞混。"},{"stem":"I will _____ the outline to this email.","opts":[{"t":"attach","ok":true},{"t":"attack","ok":false},{"t":"attain","ok":false},{"t":"attract","ok":false}],"word":"attach","why":"attach 是附上檔案。enclose 也是檢附，較常指「隨信附上」的文件。attack 是攻擊；attain 是達成。"},{"stem":"She will _____ every colleague if the time changes.","opts":[{"t":"notify","ok":true},{"t":"notice","ok":false},{"t":"note","ok":false},{"t":"ignore","ok":false}],"word":"notify","why":"notify 是動詞「通知某人」。notice 可當名詞「公告」，或動詞「注意到」，通常不是「通知某人」的意思。"},{"stem":"The _____ of the email is the person who receives it.","opts":[{"t":"recipient","ok":true},{"t":"receipt","ok":false},{"t":"recipe","ok":false},{"t":"receptionist","ok":false}],"word":"recipient","why":"recipient 是收件人。receipt 是收據；recipe 是食譜；receptionist 是接待員。這幾個詞很容易看錯。"},{"stem":"“_____,” is a polite closing in a business email.","opts":[{"t":"Sincerely","ok":true},{"t":"Seriously","ok":false},{"t":"Secretly","ok":false},{"t":"Scarcely","ok":false}],"word":"sincerely","why":"Sincerely 是商務信件結尾的敬語。不要寫成 Seriously（認真地）。"},{"stem":"An _____ request must be handled first.","opts":[{"t":"urgent","ok":true},{"t":"urban","ok":false},{"t":"honest","ok":false},{"t":"organic","ok":false}],"word":"urgent","why":"urgent 是緊急的。urban 是都市的，只是前面幾個字母有點像。"}]},{"id":"2","date":"2026-12-01","weekday":"週二","label":"12/1","kind":"notice","title":"公告：大廳與電梯維修","words":[{"w":"access","zh":"進入、使用權","pos":"名詞／動詞"},{"w":"apologize","zh":"道歉","pos":"動詞"},{"w":"authorized","zh":"獲授權的","pos":"形容詞"},{"w":"caution","zh":"小心、警示","pos":"名詞"},{"w":"comply","zh":"遵守","pos":"動詞"},{"w":"contractor","zh":"承包商","pos":"名詞"},{"w":"duration","zh":"持續時間","pos":"名詞"},{"w":"elevator","zh":"電梯","pos":"名詞"},{"w":"entrance","zh":"入口","pos":"名詞"},{"w":"facility","zh":"設施、場所","pos":"名詞"},{"w":"hallway","zh":"走廊","pos":"名詞"},{"w":"inconvenience","zh":"不便","pos":"名詞"},{"w":"inspection","zh":"檢查、巡查","pos":"名詞"},{"w":"interrupt","zh":"打斷、干擾","pos":"動詞"},{"w":"maintenance","zh":"維修保養","pos":"名詞"},{"w":"occupy","zh":"佔用、使用","pos":"動詞"},{"w":"parking","zh":"停車","pos":"名詞"},{"w":"premises","zh":"場所、建築範圍","pos":"名詞"},{"w":"promptly","zh":"立即、迅速地","pos":"副詞"},{"w":"regulation","zh":"規定","pos":"名詞"},{"w":"renovation","zh":"整修","pos":"名詞"},{"w":"restricted","zh":"受限制的","pos":"形容詞"},{"w":"restore","zh":"恢復、修復","pos":"動詞"},{"w":"temporarily","zh":"暫時地","pos":"副詞"},{"w":"vacant","zh":"空的、空置的","pos":"形容詞"},{"w":"visitor","zh":"訪客","pos":"名詞"},{"w":"relocate","zh":"搬遷","pos":"動詞"},{"w":"nearby","zh":"附近的","pos":"形容詞／副詞"},{"w":"announcement","zh":"公告","pos":"名詞"},{"w":"lobby","zh":"大廳","pos":"名詞"}],"html":"FACILITY NOTICE<br>\n<button type=\"button\" class=\"w\" data-word=\"lobby\">Lobby</button> and <button type=\"button\" class=\"w\" data-word=\"elevator\">Elevator</button> <button type=\"button\" class=\"w\" data-word=\"maintenance\">Maintenance</button><br>\n<br>\nPlease read this <button type=\"button\" class=\"w\" data-word=\"announcement\">announcement</button> carefully.<br>\n<br>\nFrom Monday, 1 December, a <button type=\"button\" class=\"w\" data-word=\"contractor\">contractor</button> will begin <button type=\"button\" class=\"w\" data-word=\"renovation\">renovation</button> on the first-floor <button type=\"button\" class=\"w\" data-word=\"lobby\">lobby</button> and the north <button type=\"button\" class=\"w\" data-word=\"elevator\">elevator</button>. <button type=\"button\" class=\"w\" data-word=\"access\">Access</button> to the main <button type=\"button\" class=\"w\" data-word=\"entrance\">entrance</button> will be <button type=\"button\" class=\"w\" data-word=\"temporarily\">temporarily</button> <button type=\"button\" class=\"w\" data-word=\"restricted\">restricted</button>. <button type=\"button\" class=\"w\" data-word=\"visitor\">Visitors</button> should use the side door <button type=\"button\" class=\"w\" data-word=\"nearby\">nearby</button> the <button type=\"button\" class=\"w\" data-word=\"parking\">parking</button> area and check in at the reception desk.<br>\n<br>\nThe work will last for a <button type=\"button\" class=\"w\" data-word=\"duration\">duration</button> of five days. During <button type=\"button\" class=\"w\" data-word=\"inspection\">inspection</button> hours (09:00–11:00), staff may hear noise in the <button type=\"button\" class=\"w\" data-word=\"hallway\">hallway</button>. We <button type=\"button\" class=\"w\" data-word=\"apologize\">apologize</button> for the <button type=\"button\" class=\"w\" data-word=\"inconvenience\">inconvenience</button> and ask every team that <button type=\"button\" class=\"w\" data-word=\"occupy\">occupies</button> the east wing to <button type=\"button\" class=\"w\" data-word=\"comply\">comply</button> with the safety <button type=\"button\" class=\"w\" data-word=\"regulation\">regulation</button> posted on each floor.<br>\n<br>\nOnly <button type=\"button\" class=\"w\" data-word=\"authorized\">authorized</button> workers may pass the <button type=\"button\" class=\"w\" data-word=\"caution\">caution</button> tape. Please do not <button type=\"button\" class=\"w\" data-word=\"interrupt\">interrupt</button> the crew. If your office must <button type=\"button\" class=\"w\" data-word=\"relocate\">relocate</button> for a short time, the <button type=\"button\" class=\"w\" data-word=\"facility\">facility</button> manager will <button type=\"button\" class=\"w\" data-word=\"promptly\">promptly</button> assign a <button type=\"button\" class=\"w\" data-word=\"vacant\">vacant</button> meeting room on the second floor.<br>\n<br>\nThe <button type=\"button\" class=\"w\" data-word=\"premises\">premises</button> will remain open. After the crew <button type=\"button\" class=\"w\" data-word=\"restore\">restore</button> the <button type=\"button\" class=\"w\" data-word=\"elevator\">elevator</button>, a final <button type=\"button\" class=\"w\" data-word=\"inspection\">inspection</button> will take place before regular <button type=\"button\" class=\"w\" data-word=\"visitor\">visitor</button> <button type=\"button\" class=\"w\" data-word=\"access\">access</button> returns.<br>\n<br>\nThank you for your cooperation.<br>\nBuilding Services","questions":[{"stem":"Only _____ staff may enter the work area.","opts":[{"t":"authorized","ok":true},{"t":"authored","ok":false},{"t":"authentic","ok":false},{"t":"automatic","ok":false}],"word":"authorized","why":"authorized 是獲授權的。authentic 是真正的、正宗的；authored 是撰寫的。"},{"stem":"The lift is closed for _____.","opts":[{"t":"maintenance","ok":true},{"t":"mention","ok":false},{"t":"mountain","ok":false},{"t":"remaining","ok":false}],"word":"maintenance","why":"maintenance 是維修保養。remaining 是剩餘的，不要看到 main- 就選錯。"},{"stem":"We _____ for the noise during the morning hours.","opts":[{"t":"apologize","ok":true},{"t":"appreciate","ok":false},{"t":"appoint","ok":false},{"t":"appeal","ok":false}],"word":"apologize","why":"apologize 是道歉（後面常接 for）。appreciate 是感謝、欣賞，意思正好不同。"},{"stem":"The front door is _____ until Friday.","opts":[{"t":"restricted","ok":true},{"t":"restored","ok":false},{"t":"released","ok":false},{"t":"registered","ok":false}],"word":"restricted","why":"restricted 是受限制的。restore 是恢復原狀，意思幾乎相反。"},{"stem":"Please _____ with the safety rules on each floor.","opts":[{"t":"comply","ok":true},{"t":"complain","ok":false},{"t":"complete","ok":false},{"t":"compile","ok":false}],"word":"comply","why":"comply with 是遵守。complain 是抱怨；compile 是彙整資料。"},{"stem":"The _____ of the work is five days.","opts":[{"t":"duration","ok":true},{"t":"donation","ok":false},{"t":"direction","ok":false},{"t":"departure","ok":false}],"word":"duration","why":"duration 是持續的時間。donation 是捐贈；departure 是出發。"},{"stem":"A _____ room on the second floor is free for temporary use.","opts":[{"t":"vacant","ok":true},{"t":"vacation","ok":false},{"t":"vacuum","ok":false},{"t":"vaccine","ok":false}],"word":"vacant","why":"vacant 是空置的（房間或職位）。vacation 是假期；vaccine 是疫苗。"},{"stem":"Visitors should use the _____ next to the parking area.","opts":[{"t":"entrance","ok":true},{"t":"enter","ok":false},{"t":"intern","ok":false},{"t":"interest","ok":false}],"word":"entrance","why":"entrance 是入口（名詞）。enter 是動詞「進入」，詞性不同。"},{"stem":"The crew will _____ the elevator before it reopens.","opts":[{"t":"restore","ok":true},{"t":"remain","ok":false},{"t":"resign","ok":false},{"t":"rest","ok":false}],"word":"restore","why":"restore 是恢復、修復。remain 是仍然保持；resign 是辭職。"},{"stem":"Teams that _____ the east wing should expect some noise.","opts":[{"t":"occupy","ok":true},{"t":"occur","ok":false},{"t":"omit","ok":false},{"t":"offer","ok":false}],"word":"occupy","why":"occupy 是佔用、使用空間。occur 是發生；omit 是省略。"}]},{"id":"3","date":"2026-12-02","weekday":"週三","label":"12/2","kind":"ad","title":"徵才廣告：營運協調員","words":[{"w":"applicant","zh":"應徵者","pos":"名詞"},{"w":"qualified","zh":"合格的、有資格的","pos":"形容詞"},{"w":"resume","zh":"履歷","pos":"名詞"},{"w":"experience","zh":"經驗","pos":"名詞"},{"w":"requirement","zh":"條件、要求","pos":"名詞"},{"w":"salary","zh":"薪資","pos":"名詞"},{"w":"benefit","zh":"福利","pos":"名詞"},{"w":"vacancy","zh":"職缺","pos":"名詞"},{"w":"candidate","zh":"候選人、應徵者","pos":"名詞"},{"w":"interview","zh":"面試","pos":"名詞／動詞"},{"w":"position","zh":"職位","pos":"名詞"},{"w":"responsibility","zh":"職責","pos":"名詞"},{"w":"degree","zh":"學位","pos":"名詞"},{"w":"skill","zh":"技能","pos":"名詞"},{"w":"fluent","zh":"流利的","pos":"形容詞"},{"w":"preferred","zh":"優先的、較希望的","pos":"形容詞"},{"w":"submit","zh":"繳交","pos":"動詞"},{"w":"headquarters","zh":"總部","pos":"名詞"},{"w":"full-time","zh":"全職的","pos":"形容詞"},{"w":"competitive","zh":"有競爭力的","pos":"形容詞"},{"w":"demonstrate","zh":"展現、證明","pos":"動詞"},{"w":"motivated","zh":"積極的","pos":"形容詞"},{"w":"thorough","zh":"徹底的、仔細的","pos":"形容詞"},{"w":"outstanding","zh":"傑出的","pos":"形容詞"},{"w":"reference","zh":"推薦人、推薦信","pos":"名詞"},{"w":"negotiate","zh":"談判、協商","pos":"動詞"},{"w":"compensation","zh":"薪酬、補償","pos":"名詞"},{"w":"eligible","zh":"符合資格的","pos":"形容詞"},{"w":"shift","zh":"班別、輪班","pos":"名詞"},{"w":"oversee","zh":"監督、統籌","pos":"動詞"}],"html":"NOW HIRING<br>\nOperations Coordinator (<button type=\"button\" class=\"w\" data-word=\"full-time\">Full-time</button>)<br>\n<br>\nHarbor &amp; Pike Ltd. is seeking a <button type=\"button\" class=\"w\" data-word=\"motivated\">motivated</button> <button type=\"button\" class=\"w\" data-word=\"applicant\">applicant</button> for a <button type=\"button\" class=\"w\" data-word=\"full-time\">full-time</button> <button type=\"button\" class=\"w\" data-word=\"position\">position</button> at our Taipei <button type=\"button\" class=\"w\" data-word=\"headquarters\">headquarters</button>. The <button type=\"button\" class=\"w\" data-word=\"vacancy\">vacancy</button> is in the logistics team, and the successful <button type=\"button\" class=\"w\" data-word=\"candidate\">candidate</button> will <button type=\"button\" class=\"w\" data-word=\"oversee\">oversee</button> daily timetables and vendor contacts.<br>\n<br>\nKey <button type=\"button\" class=\"w\" data-word=\"responsibility\">responsibility</button>: keep vendor records and <button type=\"button\" class=\"w\" data-word=\"demonstrate\">demonstrate</button> <button type=\"button\" class=\"w\" data-word=\"thorough\">thorough</button> follow-through on each task.<br>\n<br>\nWe offer <button type=\"button\" class=\"w\" data-word=\"competitive\">competitive</button> <button type=\"button\" class=\"w\" data-word=\"compensation\">compensation</button>, a health <button type=\"button\" class=\"w\" data-word=\"benefit\">benefit</button> package, and an <button type=\"button\" class=\"w\" data-word=\"eligible\">eligible</button> annual bonus. The <button type=\"button\" class=\"w\" data-word=\"salary\">salary</button> will be discussed at the <button type=\"button\" class=\"w\" data-word=\"interview\">interview</button>.<br>\n<br>\n<button type=\"button\" class=\"w\" data-word=\"candidate\">Candidates</button> who are <button type=\"button\" class=\"w\" data-word=\"qualified\">qualified</button> should <button type=\"button\" class=\"w\" data-word=\"submit\">submit</button> a <button type=\"button\" class=\"w\" data-word=\"resume\">resume</button>, a <button type=\"button\" class=\"w\" data-word=\"degree\">degree</button> certificate, and one professional <button type=\"button\" class=\"w\" data-word=\"reference\">reference</button> by 18 December.<br>\n<br>\n<button type=\"button\" class=\"w\" data-word=\"requirement\">Requirements</button>: three years of <button type=\"button\" class=\"w\" data-word=\"experience\">experience</button>, <button type=\"button\" class=\"w\" data-word=\"fluent\">fluent</button> English, and the <button type=\"button\" class=\"w\" data-word=\"skill\">skill</button> to <button type=\"button\" class=\"w\" data-word=\"negotiate\">negotiate</button> with suppliers. A logistics certificate is <button type=\"button\" class=\"w\" data-word=\"preferred\">preferred</button> but not required. The role may include an early-morning <button type=\"button\" class=\"w\" data-word=\"shift\">shift</button>.<br>\n<br>\nIf you can <button type=\"button\" class=\"w\" data-word=\"demonstrate\">demonstrate</button> that you are <button type=\"button\" class=\"w\" data-word=\"thorough\">thorough</button> and <button type=\"button\" class=\"w\" data-word=\"outstanding\">outstanding</button> in problem-solving, we welcome your application. Please send materials to careers@harborpike.example.<br>\n<br>\nHarbor &amp; Pike Ltd.","questions":[{"stem":"Please _____ your resume by 18 December.","opts":[{"t":"submit","ok":true},{"t":"sublet","ok":false},{"t":"subtract","ok":false},{"t":"subscribe","ok":false}],"word":"submit","why":"submit 是繳交文件。subscribe 是訂閱；subtract 是減去；sublet 是轉租。"},{"stem":"The company offers _____ pay and a health plan.","opts":[{"t":"competitive","ok":true},{"t":"competent","ok":false},{"t":"complete","ok":false},{"t":"competing","ok":false}],"word":"competitive","why":"competitive 可指「有競爭力的（薪資）」。competent 是能勝任的（用來形容人），兩個很常搞混。"},{"stem":"A _____ is a person who applies for the job.","opts":[{"t":"candidate","ok":true},{"t":"calendar","ok":false},{"t":"capacity","ok":false},{"t":"accident","ok":false}],"word":"candidate","why":"candidate 是應徵者、候選人。calendar 是行事曆；capacity 是容量或能力。"},{"stem":"The job is a _____ position in Taipei.","opts":[{"t":"full-time","ok":true},{"t":"part-time","ok":false},{"t":"pastime","ok":false},{"t":"sometime","ok":false}],"word":"full-time","why":"full-time 是全職。part-time 是兼職；pastime 是消遣，只是發音有一點像。"},{"stem":"You must be _____ in English.","opts":[{"t":"fluent","ok":true},{"t":"fluid","ok":false},{"t":"frequent","ok":false},{"t":"fluffy","ok":false}],"word":"fluent","why":"fluent 是（語言）流利的。frequent 是頻繁的；fluid 是流體，或「流暢的」，較少用來形容外語能力。"},{"stem":"Three years of _____ is required.","opts":[{"t":"experience","ok":true},{"t":"experiment","ok":false},{"t":"expense","ok":false},{"t":"expert","ok":false}],"word":"experience","why":"experience 是經驗。experiment 是實驗；expense 是費用；expert 是專家。"},{"stem":"The new hire will _____ the daily timetable.","opts":[{"t":"oversee","ok":true},{"t":"overlook","ok":false},{"t":"overcome","ok":false},{"t":"overtake","ok":false}],"word":"oversee","why":"oversee 是監督、統籌。overlook 是忽略（或俯瞰）；overcome 是克服；overtake 是超車、超越。"},{"stem":"Staff who are _____ may receive an annual bonus.","opts":[{"t":"eligible","ok":true},{"t":"illegible","ok":false},{"t":"elegant","ok":false},{"t":"edible","ok":false}],"word":"eligible","why":"eligible 是符合資格的。illegible 是字跡難以辨認的，兩個只差一個字母，非常容易看錯。"},{"stem":"Please include one professional _____.","opts":[{"t":"reference","ok":true},{"t":"preference","ok":false},{"t":"inference","ok":false},{"t":"conference","ok":false}],"word":"reference","why":"reference 這裡是推薦人或推薦信。preference 是偏好；inference 是推論；conference 是會議。"},{"stem":"The starting _____ will be discussed at the interview.","opts":[{"t":"salary","ok":true},{"t":"celery","ok":false},{"t":"sale","ok":false},{"t":"summary","ok":false}],"word":"salary","why":"salary 是薪資（多半按月）。sale 是特價、銷售；celery 是芹菜，字形有一點像。"}]},{"id":"4","date":"2026-12-03","weekday":"週四","label":"12/3","kind":"memo","title":"內部備忘：差旅報銷規定","words":[{"w":"effective","zh":"生效的、有效的","pos":"形容詞"},{"w":"implement","zh":"實施","pos":"動詞"},{"w":"mandatory","zh":"強制的","pos":"形容詞"},{"w":"policy","zh":"政策、規定","pos":"名詞"},{"w":"procedure","zh":"程序、步驟","pos":"名詞"},{"w":"revise","zh":"修訂","pos":"動詞"},{"w":"approve","zh":"核准","pos":"動詞"},{"w":"budget","zh":"預算","pos":"名詞"},{"w":"allocate","zh":"分配、撥給","pos":"動詞"},{"w":"exceed","zh":"超過","pos":"動詞"},{"w":"expenditure","zh":"支出","pos":"名詞"},{"w":"reimbursement","zh":"報銷、償還","pos":"名詞"},{"w":"receipt","zh":"收據","pos":"名詞"},{"w":"supervisor","zh":"主管","pos":"名詞"},{"w":"department","zh":"部門","pos":"名詞"},{"w":"accordingly","zh":"據此、照辦","pos":"副詞"},{"w":"henceforth","zh":"從此以後","pos":"副詞"},{"w":"confidential","zh":"機密的","pos":"形容詞"},{"w":"personnel","zh":"人事、員工","pos":"名詞"},{"w":"overdue","zh":"逾期的","pos":"形容詞"},{"w":"extension","zh":"延期、延長","pos":"名詞"},{"w":"prior","zh":"在先的","pos":"形容詞"},{"w":"unless","zh":"除非","pos":"連接詞"},{"w":"furthermore","zh":"此外","pos":"副詞"},{"w":"therefore","zh":"因此","pos":"副詞"},{"w":"compliance","zh":"遵守規定","pos":"名詞"},{"w":"violation","zh":"違反","pos":"名詞"},{"w":"except","zh":"除了","pos":"介系詞／連接詞"},{"w":"retain","zh":"保留","pos":"動詞"},{"w":"circulate","zh":"傳閱、分發","pos":"動詞"}],"html":"MEMORANDUM<br>\nTo: All <button type=\"button\" class=\"w\" data-word=\"department\">department</button> staff<br>\nFrom: H. Wu, Finance <button type=\"button\" class=\"w\" data-word=\"supervisor\">supervisor</button><br>\nDate: 3 December 2026<br>\nSubject: <button type=\"button\" class=\"w\" data-word=\"revise\">Revised</button> <button type=\"button\" class=\"w\" data-word=\"reimbursement\">reimbursement</button> <button type=\"button\" class=\"w\" data-word=\"policy\">policy</button><br>\n<br>\n<button type=\"button\" class=\"w\" data-word=\"effective\">Effective</button> 1 January, the company will <button type=\"button\" class=\"w\" data-word=\"implement\">implement</button> a <button type=\"button\" class=\"w\" data-word=\"mandatory\">mandatory</button> <button type=\"button\" class=\"w\" data-word=\"procedure\">procedure</button> for travel expenses. Please read this <button type=\"button\" class=\"w\" data-word=\"policy\">policy</button> carefully and <button type=\"button\" class=\"w\" data-word=\"circulate\">circulate</button> it within your <button type=\"button\" class=\"w\" data-word=\"department\">department</button>.<br>\n<br>\nEach team must <button type=\"button\" class=\"w\" data-word=\"allocate\">allocate</button> trip costs from the <button type=\"button\" class=\"w\" data-word=\"approve\">approved</button> <button type=\"button\" class=\"w\" data-word=\"budget\">budget</button>. Claims that <button type=\"button\" class=\"w\" data-word=\"exceed\">exceed</button> the daily cap will not receive <button type=\"button\" class=\"w\" data-word=\"reimbursement\">reimbursement</button> <button type=\"button\" class=\"w\" data-word=\"unless\">unless</button> a <button type=\"button\" class=\"w\" data-word=\"supervisor\">supervisor</button> grants an <button type=\"button\" class=\"w\" data-word=\"extension\">extension</button>. Provide every <button type=\"button\" class=\"w\" data-word=\"receipt\">receipt</button> <button type=\"button\" class=\"w\" data-word=\"prior\">prior</button> to the payment date. If an <button type=\"button\" class=\"w\" data-word=\"expenditure\">expenditure</button> is <button type=\"button\" class=\"w\" data-word=\"overdue\">overdue</button>, write to Finance before the cutoff.<br>\n<br>\n<button type=\"button\" class=\"w\" data-word=\"henceforth\">Henceforth</button>, all claim forms must remain <button type=\"button\" class=\"w\" data-word=\"confidential\">confidential</button>. <button type=\"button\" class=\"w\" data-word=\"personnel\">Personnel</button> records will be <button type=\"button\" class=\"w\" data-word=\"retain\">retained</button> for five years. Do not share them <button type=\"button\" class=\"w\" data-word=\"except\">except</button> with Finance reviewers.<br>\n<br>\n<button type=\"button\" class=\"w\" data-word=\"therefore\">Therefore</button>, please <button type=\"button\" class=\"w\" data-word=\"revise\">revise</button> older templates <button type=\"button\" class=\"w\" data-word=\"accordingly\">accordingly</button>. <button type=\"button\" class=\"w\" data-word=\"furthermore\">Furthermore</button>, any <button type=\"button\" class=\"w\" data-word=\"violation\">violation</button> of this <button type=\"button\" class=\"w\" data-word=\"compliance\">compliance</button> rule may delay payment. Managers should <button type=\"button\" class=\"w\" data-word=\"approve\">approve</button> a claim only when they <button type=\"button\" class=\"w\" data-word=\"retain\">retain</button> a copy of the <button type=\"button\" class=\"w\" data-word=\"receipt\">receipt</button>.","questions":[{"stem":"The new rule is _____ 1 January.","opts":[{"t":"effective","ok":true},{"t":"efficient","ok":false},{"t":"affected","ok":false},{"t":"affective","ok":false}],"word":"effective","why":"effective 可指「生效的」。efficient 是有效率的；affect 是動詞「影響」；affective 是情感的。"},{"stem":"This training is _____ for all staff.","opts":[{"t":"mandatory","ok":true},{"t":"manual","ok":false},{"t":"monetary","ok":false},{"t":"voluntary","ok":false}],"word":"mandatory","why":"mandatory 是強制的，和 voluntary（自願的）相反。monetary 是金錢上的；manual 是手動的、手冊。"},{"stem":"Claims that _____ the cap will be rejected.","opts":[{"t":"exceed","ok":true},{"t":"extend","ok":false},{"t":"except","ok":false},{"t":"excel","ok":false}],"word":"exceed","why":"exceed 是超過（數量或限度）。extend 是延長；except 是除了；excel 是擅長。"},{"stem":"Keep a _____ of every meal you paid for.","opts":[{"t":"receipt","ok":true},{"t":"recipe","ok":false},{"t":"recipient","ok":false},{"t":"reception","ok":false}],"word":"receipt","why":"receipt 是收據。recipe 是食譜；recipient 是收件人；reception 是接待或宴會。這組非常常考、也非常容易看錯。"},{"stem":"Do not share the file _____ with Finance.","opts":[{"t":"except","ok":true},{"t":"accept","ok":false},{"t":"expect","ok":false},{"t":"excerpt","ok":false}],"word":"except","why":"except 是「除了」。accept 是接受；expect 是預期；excerpt 是摘錄。accept / except 是經典易混詞。"},{"stem":"Staff records are _____.","opts":[{"t":"confidential","ok":true},{"t":"confident","ok":false},{"t":"confiding","ok":false},{"t":"colonial","ok":false}],"word":"confidential","why":"confidential 是機密的。confident 是有信心的，兩個只差幾個字母。"},{"stem":"If the form is late, ask for an _____.","opts":[{"t":"extension","ok":true},{"t":"extent","ok":false},{"t":"exterior","ok":false},{"t":"extinction","ok":false}],"word":"extension","why":"extension 是延長期限。extent 是程度；exterior 是外部；extinction 是滅絕。"},{"stem":"_____ 1 January, use only the new form.","opts":[{"t":"Henceforth","ok":true},{"t":"However","ok":false},{"t":"Hereby","ok":false},{"t":"Heritage","ok":false}],"word":"henceforth","why":"henceforth 是公文用語「從此以後」。hereby 是「特此」；however 是然而。"},{"stem":"Any _____ of the rule may delay payment.","opts":[{"t":"violation","ok":true},{"t":"vocation","ok":false},{"t":"volition","ok":false},{"t":"inflation","ok":false}],"word":"violation","why":"violation 是違反。vocation 是職業、志業；volition 是意志。"},{"stem":"The team must _____ money from the travel budget.","opts":[{"t":"allocate","ok":true},{"t":"locate","ok":false},{"t":"advocate","ok":false},{"t":"alienate","ok":false}],"word":"allocate","why":"allocate 是分配、撥給。locate 是找出位置；advocate 是主張、提倡。"}]},{"id":"5","date":"2026-12-04","weekday":"週五","label":"12/4","kind":"announce","title":"公告：本季營運報告","words":[{"w":"revenue","zh":"營收","pos":"名詞"},{"w":"profit","zh":"利潤","pos":"名詞"},{"w":"increase","zh":"增加","pos":"名詞／動詞"},{"w":"decline","zh":"下降、衰退","pos":"名詞／動詞"},{"w":"forecast","zh":"預測","pos":"名詞／動詞"},{"w":"quarter","zh":"季度","pos":"名詞"},{"w":"shareholder","zh":"股東","pos":"名詞"},{"w":"investment","zh":"投資","pos":"名詞"},{"w":"expansion","zh":"擴張","pos":"名詞"},{"w":"launch","zh":"推出、上市","pos":"名詞／動詞"},{"w":"merger","zh":"合併","pos":"名詞"},{"w":"acquisition","zh":"收購、取得","pos":"名詞"},{"w":"substantial","zh":"可觀的、重大的","pos":"形容詞"},{"w":"approximately","zh":"大約","pos":"副詞"},{"w":"compared","zh":"與……相比","pos":"動詞（過去分詞）"},{"w":"previous","zh":"先前的","pos":"形容詞"},{"w":"domestic","zh":"國內的","pos":"形容詞"},{"w":"overseas","zh":"海外的","pos":"形容詞／副詞"},{"w":"demand","zh":"需求","pos":"名詞"},{"w":"supply","zh":"供應","pos":"名詞／動詞"},{"w":"inventory","zh":"庫存","pos":"名詞"},{"w":"strategy","zh":"策略","pos":"名詞"},{"w":"objective","zh":"目標","pos":"名詞"},{"w":"achieve","zh":"達成","pos":"動詞"},{"w":"target","zh":"目標、指標","pos":"名詞"},{"w":"boost","zh":"推升、增加","pos":"動詞"},{"w":"stabilize","zh":"穩定","pos":"動詞"},{"w":"outlook","zh":"展望","pos":"名詞"},{"w":"dividend","zh":"股利","pos":"名詞"},{"w":"fiscal","zh":"財政的、會計年度的","pos":"形容詞"}],"html":"NORTHVALE TRADING<br>\n<button type=\"button\" class=\"w\" data-word=\"fiscal\">Fiscal</button> <button type=\"button\" class=\"w\" data-word=\"quarter\">Quarter</button> Update<br>\n<br>\nTo our <button type=\"button\" class=\"w\" data-word=\"shareholder\">shareholders</button> and staff:<br>\n<br>\nIn the <button type=\"button\" class=\"w\" data-word=\"previous\">previous</button> <button type=\"button\" class=\"w\" data-word=\"quarter\">quarter</button>, <button type=\"button\" class=\"w\" data-word=\"domestic\">domestic</button> <button type=\"button\" class=\"w\" data-word=\"revenue\">revenue</button> showed a <button type=\"button\" class=\"w\" data-word=\"substantial\">substantial</button> <button type=\"button\" class=\"w\" data-word=\"increase\">increase</button> <button type=\"button\" class=\"w\" data-word=\"compared\">compared</button> with the same period last year, rising <button type=\"button\" class=\"w\" data-word=\"approximately\">approximately</button> 8 percent. <button type=\"button\" class=\"w\" data-word=\"overseas\">Overseas</button> <button type=\"button\" class=\"w\" data-word=\"profit\">profit</button> did not <button type=\"button\" class=\"w\" data-word=\"decline\">decline</button>; it remained steady, which helped us <button type=\"button\" class=\"w\" data-word=\"stabilize\">stabilize</button> the <button type=\"button\" class=\"w\" data-word=\"outlook\">outlook</button> for the year.<br>\n<br>\nCustomer <button type=\"button\" class=\"w\" data-word=\"demand\">demand</button> for winter <button type=\"button\" class=\"w\" data-word=\"inventory\">inventory</button> was stronger than expected, and our <button type=\"button\" class=\"w\" data-word=\"supply\">supply</button> chain met the <button type=\"button\" class=\"w\" data-word=\"target\">target</button> on time. The board&#x27;s <button type=\"button\" class=\"w\" data-word=\"strategy\">strategy</button> is to <button type=\"button\" class=\"w\" data-word=\"achieve\">achieve</button> the annual <button type=\"button\" class=\"w\" data-word=\"objective\">objective</button> and <button type=\"button\" class=\"w\" data-word=\"boost\">boost</button> <button type=\"button\" class=\"w\" data-word=\"investment\">investment</button> in two areas: the <button type=\"button\" class=\"w\" data-word=\"expansion\">expansion</button> of the Kaohsiung site, and the <button type=\"button\" class=\"w\" data-word=\"launch\">launch</button> of a new service line.<br>\n<br>\nWe also completed the <button type=\"button\" class=\"w\" data-word=\"acquisition\">acquisition</button> of a small parts firm and are reviewing one possible <button type=\"button\" class=\"w\" data-word=\"merger\">merger</button>. A modest <button type=\"button\" class=\"w\" data-word=\"dividend\">dividend</button> will be paid in March. The <button type=\"button\" class=\"w\" data-word=\"fiscal\">fiscal</button> year <button type=\"button\" class=\"w\" data-word=\"forecast\">forecast</button> will be published next week.<br>\n<br>\nThank you for your continued support.<br>\n<br>\nIvy Chen<br>\nChief Financial Officer","questions":[{"stem":"Domestic _____ rose by about 8 percent.","opts":[{"t":"revenue","ok":true},{"t":"revenge","ok":false},{"t":"review","ok":false},{"t":"reveal","ok":false}],"word":"revenue","why":"revenue 是營收。revenge 是報復；reveal 是揭露；review 是檢討、評論。"},{"stem":"Overseas profit did not _____.","opts":[{"t":"decline","ok":true},{"t":"incline","ok":false},{"t":"declare","ok":false},{"t":"recline","ok":false}],"word":"decline","why":"decline 可當動詞「下降」，也可當名詞「衰退」。incline 是傾向；declare 是宣布；recline 是向後靠。"},{"stem":"The figure rose _____ 8 percent.","opts":[{"t":"approximately","ok":true},{"t":"appropriately","ok":false},{"t":"apparently","ok":false},{"t":"appreciably","ok":false}],"word":"approximately","why":"approximately 是大約。appropriately 是恰當地，詞形很像，意思完全不同。"},{"stem":"In the _____ quarter, sales were lower.","opts":[{"t":"previous","ok":true},{"t":"precious","ok":false},{"t":"preview","ok":false},{"t":"serious","ok":false}],"word":"previous","why":"previous 是先前的。precious 是珍貴的；preview 是預覽。"},{"stem":"The company may pay a _____ in March.","opts":[{"t":"dividend","ok":true},{"t":"division","ok":false},{"t":"divider","ok":false},{"t":"divine","ok":false}],"word":"dividend","why":"dividend 是股利。division 是部門或除法；divine 是神聖的。"},{"stem":"We completed the _____ of a small parts firm.","opts":[{"t":"acquisition","ok":true},{"t":"inquisition","ok":false},{"t":"requirement","ok":false},{"t":"exhibition","ok":false}],"word":"acquisition","why":"acquisition 是收購、取得。requirement 是要求；exhibition 是展覽。"},{"stem":"A _____ is the joining of two companies.","opts":[{"t":"merger","ok":true},{"t":"manager","ok":false},{"t":"margin","ok":false},{"t":"messenger","ok":false}],"word":"merger","why":"merger 是（公司）合併。margin 是利潤空間或頁邊；manager 是經理。"},{"stem":"The _____ year forecast will be published next week.","opts":[{"t":"fiscal","ok":true},{"t":"physical","ok":false},{"t":"facial","ok":false},{"t":"final","ok":false}],"word":"fiscal","why":"fiscal 是財政的、會計年度的。physical 是身體的或實體的；facial 是面部的。"},{"stem":"Strong demand helped us _____ the yearly plan.","opts":[{"t":"achieve","ok":true},{"t":"receive","ok":false},{"t":"believe","ok":false},{"t":"arrive","ok":false}],"word":"achieve","why":"achieve an objective / target 是達成目標。arrive 是到達，要加 in / at，後面不能直接接 the plan。"},{"stem":"The board wants to _____ investment in the new site.","opts":[{"t":"boost","ok":true},{"t":"boast","ok":false},{"t":"boot","ok":false},{"t":"burst","ok":false}],"word":"boost","why":"boost 是推升、增加。boast 是吹噓，只差一個字母。"}]},{"id":"6","date":"2026-12-05","weekday":"週六","label":"12/5","kind":"letter","title":"客服信：延遲出貨說明","words":[{"w":"shipment","zh":"出貨、貨件","pos":"名詞"},{"w":"invoice","zh":"發票、請款單","pos":"名詞"},{"w":"warranty","zh":"保固、保證","pos":"名詞"},{"w":"refund","zh":"退款","pos":"名詞／動詞"},{"w":"replacement","zh":"替換品、更換","pos":"名詞"},{"w":"defective","zh":"有瑕疵的","pos":"形容詞"},{"w":"deliver","zh":"送達","pos":"動詞"},{"w":"estimate","zh":"估計、估價","pos":"名詞／動詞"},{"w":"purchase","zh":"購買","pos":"名詞／動詞"},{"w":"discount","zh":"折扣","pos":"名詞"},{"w":"complimentary","zh":"免費贈送的、讚美的","pos":"形容詞"},{"w":"freight","zh":"運費、貨運","pos":"名詞"},{"w":"warehouse","zh":"倉庫","pos":"名詞"},{"w":"delayed","zh":"延遲的","pos":"形容詞"},{"w":"courier","zh":"快遞、承運商","pos":"名詞"},{"w":"packing","zh":"包裝","pos":"名詞"},{"w":"damaged","zh":"損壞的","pos":"形容詞"},{"w":"resolution","zh":"解決辦法","pos":"名詞"},{"w":"satisfaction","zh":"滿意","pos":"名詞"},{"w":"courtesy","zh":"禮貌、優待","pos":"名詞"},{"w":"carton","zh":"紙箱","pos":"名詞"},{"w":"expedite","zh":"加速處理","pos":"動詞"},{"w":"tracking","zh":"追蹤","pos":"名詞"},{"w":"merchandise","zh":"商品","pos":"名詞"},{"w":"wholesale","zh":"批發","pos":"名詞／形容詞"},{"w":"retail","zh":"零售","pos":"名詞／形容詞"},{"w":"customer","zh":"顧客","pos":"名詞"},{"w":"reliable","zh":"可靠的","pos":"形容詞"},{"w":"confirmation","zh":"確認函","pos":"名詞"},{"w":"destination","zh":"目的地","pos":"名詞"}],"html":"Linden Goods — Customer Care<br>\n<br>\nDear <button type=\"button\" class=\"w\" data-word=\"customer\">customer</button>,<br>\n<br>\nThank you for your recent <button type=\"button\" class=\"w\" data-word=\"purchase\">purchase</button>. We write with a <button type=\"button\" class=\"w\" data-word=\"confirmation\">confirmation</button> of order No. 4821 and an apology for a <button type=\"button\" class=\"w\" data-word=\"delayed\">delayed</button> <button type=\"button\" class=\"w\" data-word=\"shipment\">shipment</button>.<br>\n<br>\nThe <button type=\"button\" class=\"w\" data-word=\"merchandise\">merchandise</button> left our <button type=\"button\" class=\"w\" data-word=\"warehouse\">warehouse</button> on 28 November, but a <button type=\"button\" class=\"w\" data-word=\"carton\">carton</button> was <button type=\"button\" class=\"w\" data-word=\"damaged\">damaged</button> in transit. Our <button type=\"button\" class=\"w\" data-word=\"courier\">courier</button> has opened a claim, and we will <button type=\"button\" class=\"w\" data-word=\"expedite\">expedite</button> a <button type=\"button\" class=\"w\" data-word=\"replacement\">replacement</button> at no extra <button type=\"button\" class=\"w\" data-word=\"freight\">freight</button> charge. If any item is <button type=\"button\" class=\"w\" data-word=\"defective\">defective</button>, you may request a <button type=\"button\" class=\"w\" data-word=\"refund\">refund</button> or a repair under the <button type=\"button\" class=\"w\" data-word=\"warranty\">warranty</button>. Please keep the <button type=\"button\" class=\"w\" data-word=\"packing\">packing</button> list and the <button type=\"button\" class=\"w\" data-word=\"invoice\">invoice</button> for <button type=\"button\" class=\"w\" data-word=\"tracking\">tracking</button>.<br>\n<br>\nWe can <button type=\"button\" class=\"w\" data-word=\"deliver\">deliver</button> the new goods to your <button type=\"button\" class=\"w\" data-word=\"destination\">destination</button> by Friday. For <button type=\"button\" class=\"w\" data-word=\"wholesale\">wholesale</button> partners, a 5 percent <button type=\"button\" class=\"w\" data-word=\"discount\">discount</button> will appear on the next statement; <button type=\"button\" class=\"w\" data-word=\"retail\">retail</button> orders receive a <button type=\"button\" class=\"w\" data-word=\"complimentary\">complimentary</button> gift note as a <button type=\"button\" class=\"w\" data-word=\"courtesy\">courtesy</button>. A revised <button type=\"button\" class=\"w\" data-word=\"estimate\">estimate</button> of arrival time is in this letter.<br>\n<br>\nOur goal is a fair <button type=\"button\" class=\"w\" data-word=\"resolution\">resolution</button> and your complete <button type=\"button\" class=\"w\" data-word=\"satisfaction\">satisfaction</button>. We are a <button type=\"button\" class=\"w\" data-word=\"reliable\">reliable</button> partner for both <button type=\"button\" class=\"w\" data-word=\"packing\">packing</button> quality and on-time service. You can follow the <button type=\"button\" class=\"w\" data-word=\"tracking\">tracking</button> number below.<br>\n<br>\nWith thanks,<br>\nCustomer Care<br>\nLinden Goods","questions":[{"stem":"Please keep the _____ for your records.","opts":[{"t":"invoice","ok":true},{"t":"voice","ok":false},{"t":"invoke","ok":false},{"t":"involve","ok":false}],"word":"invoice","why":"invoice 是發票、請款單。invoke 是援引；involve 是涉及。"},{"stem":"The item is _____, so we will send a new one.","opts":[{"t":"defective","ok":true},{"t":"detective","ok":false},{"t":"effective","ok":false},{"t":"defensive","ok":false}],"word":"defective","why":"defective 是有缺陷的。detective 是偵探；effective 是有效的；defensive 是防禦的。"},{"stem":"Guests at the hotel received a _____ breakfast.","opts":[{"t":"complimentary","ok":true},{"t":"complementary","ok":false},{"t":"completing","ok":false},{"t":"complying","ok":false}],"word":"complimentary","why":"complimentary 是免費贈送的，也可指「讚美的」。complementary 是互補的，這兩個非常容易搞混。"},{"stem":"We will _____ the replacement so it arrives this week.","opts":[{"t":"expedite","ok":true},{"t":"expel","ok":false},{"t":"expand","ok":false},{"t":"expend","ok":false}],"word":"expedite","why":"expedite 是加速辦理。expand 是擴張；expend 是花費；expel 是驅逐。"},{"stem":"The goods were _____ in transit.","opts":[{"t":"damaged","ok":true},{"t":"damaging","ok":false},{"t":"danger","ok":false},{"t":"demanded","ok":false}],"word":"damaged","why":"damaged 是被損壞的。danger 是危險；demanded 是被要求的。"},{"stem":"You may ask for a _____ or a repair.","opts":[{"t":"refund","ok":true},{"t":"refuse","ok":false},{"t":"fund","ok":false},{"t":"reform","ok":false}],"word":"refund","why":"refund 是退款。refuse 是拒絕；reform 是改革。"},{"stem":"The _____ covers repairs for one year.","opts":[{"t":"warranty","ok":true},{"t":"warrant","ok":false},{"t":"warning","ok":false},{"t":"wardrobe","ok":false}],"word":"warranty","why":"warranty 是保固、保證條款。warning 是警告；warrant 是授權或正當理由；wardrobe 是衣櫃。"},{"stem":"Follow the _____ number to see where the box is.","opts":[{"t":"tracking","ok":true},{"t":"trucking","ok":false},{"t":"tracing","ok":false},{"t":"tackling","ok":false}],"word":"tracking","why":"tracking number 是物流追蹤號碼。tracing 也有追查的意思，但和 number 搭配時多用 tracking。"},{"stem":"_____ buyers purchase large amounts; retail buyers purchase small amounts.","opts":[{"t":"Wholesale","ok":true},{"t":"Wholesome","ok":false},{"t":"Homework","ok":false},{"t":"Handsome","ok":false}],"word":"wholesale","why":"wholesale 是批發。wholesome 是有益健康的；handsome 是英俊的或數額可觀的。"},{"stem":"We sent a _____ of the order by email.","opts":[{"t":"confirmation","ok":true},{"t":"constellation","ok":false},{"t":"confederation","ok":false},{"t":"consolation","ok":false}],"word":"confirmation","why":"confirmation 是確認、確認函。consolation 是安慰；這和 day 1 的 confirm（動詞「確認」）是同一組字。"}]},{"id":"7","date":"2026-12-06","weekday":"週日","label":"12/6","kind":"news","title":"電子報：週五寫作工作坊","words":[{"w":"workshop","zh":"工作坊","pos":"名詞"},{"w":"enroll","zh":"報名參加","pos":"動詞"},{"w":"seminar","zh":"研討會","pos":"名詞"},{"w":"participant","zh":"參加者","pos":"名詞"},{"w":"registration","zh":"報名、登記","pos":"名詞"},{"w":"venue","zh":"場地","pos":"名詞"},{"w":"refreshment","zh":"茶點","pos":"名詞"},{"w":"certificate","zh":"證書","pos":"名詞"},{"w":"attendance","zh":"出席","pos":"名詞"},{"w":"session","zh":"場次、課程時段","pos":"名詞"},{"w":"instructor","zh":"講師","pos":"名詞"},{"w":"handbook","zh":"手冊","pos":"名詞"},{"w":"orientation","zh":"新生訓練、導覽說明","pos":"名詞"},{"w":"voluntary","zh":"自願的","pos":"形容詞"},{"w":"encourage","zh":"鼓勵","pos":"動詞"},{"w":"improve","zh":"改進","pos":"動詞"},{"w":"feedback","zh":"回饋","pos":"名詞"},{"w":"survey","zh":"問卷、調查","pos":"名詞"},{"w":"evaluate","zh":"評估","pos":"動詞"},{"w":"performance","zh":"表現","pos":"名詞"},{"w":"promotion","zh":"升遷、宣傳","pos":"名詞"},{"w":"milestone","zh":"里程碑","pos":"名詞"},{"w":"recognition","zh":"表彰、認可","pos":"名詞"},{"w":"teamwork","zh":"團隊合作","pos":"名詞"},{"w":"initiative","zh":"主動、倡議","pos":"名詞"},{"w":"contribute","zh":"貢獻","pos":"動詞"},{"w":"valuable","zh":"有價值的","pos":"形容詞"},{"w":"opportunity","zh":"機會","pos":"名詞"},{"w":"enhance","zh":"提升","pos":"動詞"},{"w":"practical","zh":"實用的","pos":"形容詞"}],"html":"LEARNING WEEKLY — December Issue<br>\n<br>\nYou are invited to <button type=\"button\" class=\"w\" data-word=\"enroll\">enroll</button> in Friday&#x27;s <button type=\"button\" class=\"w\" data-word=\"workshop\">workshop</button>, a <button type=\"button\" class=\"w\" data-word=\"practical\">practical</button> <button type=\"button\" class=\"w\" data-word=\"seminar\">seminar</button> on client writing. Each <button type=\"button\" class=\"w\" data-word=\"participant\">participant</button> should complete <button type=\"button\" class=\"w\" data-word=\"registration\">registration</button> by Wednesday. The <button type=\"button\" class=\"w\" data-word=\"venue\">venue</button> is Training Room B; light <button type=\"button\" class=\"w\" data-word=\"refreshment\">refreshment</button> will be served.<br>\n<br>\nThe <button type=\"button\" class=\"w\" data-word=\"session\">session</button> lasts two hours. Our <button type=\"button\" class=\"w\" data-word=\"instructor\">instructor</button> will hand out a <button type=\"button\" class=\"w\" data-word=\"handbook\">handbook</button> during <button type=\"button\" class=\"w\" data-word=\"orientation\">orientation</button> and explain how <button type=\"button\" class=\"w\" data-word=\"attendance\">attendance</button> is recorded. A <button type=\"button\" class=\"w\" data-word=\"certificate\">certificate</button> is available to staff who finish the course. The program is <button type=\"button\" class=\"w\" data-word=\"voluntary\">voluntary</button>, but we <button type=\"button\" class=\"w\" data-word=\"encourage\">encourage</button> everyone to join and <button type=\"button\" class=\"w\" data-word=\"improve\">improve</button> one writing habit.<br>\n<br>\nAfter the class, please fill in a short <button type=\"button\" class=\"w\" data-word=\"survey\">survey</button> so we can <button type=\"button\" class=\"w\" data-word=\"evaluate\">evaluate</button> the <button type=\"button\" class=\"w\" data-word=\"session\">session</button> and collect <button type=\"button\" class=\"w\" data-word=\"feedback\">feedback</button>. Strong <button type=\"button\" class=\"w\" data-word=\"performance\">performance</button> and <button type=\"button\" class=\"w\" data-word=\"teamwork\">teamwork</button> will receive <button type=\"button\" class=\"w\" data-word=\"recognition\">recognition</button> in the January review, and a <button type=\"button\" class=\"w\" data-word=\"promotion\">promotion</button> is not the only <button type=\"button\" class=\"w\" data-word=\"milestone\">milestone</button> we celebrate. We also value <button type=\"button\" class=\"w\" data-word=\"initiative\">initiative</button>: if you <button type=\"button\" class=\"w\" data-word=\"contribute\">contribute</button> a useful idea, it can <button type=\"button\" class=\"w\" data-word=\"enhance\">enhance</button> a team <button type=\"button\" class=\"w\" data-word=\"opportunity\">opportunity</button>.<br>\n<br>\nA <button type=\"button\" class=\"w\" data-word=\"valuable\">valuable</button>, <button type=\"button\" class=\"w\" data-word=\"practical\">practical</button> course can still be relaxed — come as you are and learn with us.<br>\n<br>\nTraining &amp; Development","questions":[{"stem":"Please _____ in the Friday workshop.","opts":[{"t":"enroll","ok":true},{"t":"enclose","ok":false},{"t":"encode","ok":false},{"t":"ignore","ok":false}],"word":"enroll","why":"enroll 是登記參加（也可寫成 enrol）。enclose 是隨函附上，意思完全不同。"},{"stem":"The _____ is Training Room B.","opts":[{"t":"venue","ok":true},{"t":"menu","ok":false},{"t":"avenue","ok":false},{"t":"value","ok":false}],"word":"venue","why":"venue 是活動場地。avenue 是大街；value 是價值；menu 是菜單。"},{"stem":"Light _____ will be served after the talk.","opts":[{"t":"refreshment","ok":true},{"t":"refresh","ok":false},{"t":"refrigerator","ok":false},{"t":"refund","ok":false}],"word":"refreshment","why":"refreshment 是茶點、點心（名詞）。refresh 是動詞「使恢復精神」。"},{"stem":"A _____ is given to staff who finish the course.","opts":[{"t":"certificate","ok":true},{"t":"quality","ok":false},{"t":"courtesy","ok":false},{"t":"benefit","ok":false}],"word":"certificate","why":"certificate 是證書。quality 是品質；qualification 才比較接近「資格」。"},{"stem":"The course is _____, not required.","opts":[{"t":"voluntary","ok":true},{"t":"mandatory","ok":false},{"t":"lonely","ok":false},{"t":"monetary","ok":false}],"word":"voluntary","why":"voluntary 是自願的，和 mandatory（強制的）相反。monetary 是金錢上的。"},{"stem":"Please fill in the _____ so we can improve the class.","opts":[{"t":"survey","ok":true},{"t":"survive","ok":false},{"t":"surgery","ok":false},{"t":"surely","ok":false}],"word":"survey","why":"survey 是調查問卷。surgery 是手術；survive 是存活。"},{"stem":"The team showed good _____ on the project.","opts":[{"t":"teamwork","ok":true},{"t":"network","ok":false},{"t":"framework","ok":false},{"t":"homework","ok":false}],"word":"teamwork","why":"teamwork 是團隊合作。network 是網路或人脈；framework 是架構。"},{"stem":"A new idea can _____ our service.","opts":[{"t":"enhance","ok":true},{"t":"enlarge","ok":false},{"t":"entrance","ok":false},{"t":"endure","ok":false}],"word":"enhance","why":"enhance 是提升品質或價值。entrance 是入口；enlarge 是放大；endure 是忍受、持續。"},{"stem":"This is a good _____ to practice writing.","opts":[{"t":"opportunity","ok":true},{"t":"opponent","ok":false},{"t":"opposite","ok":false},{"t":"option","ok":false}],"word":"opportunity","why":"opportunity 是機會。option 是選項；opponent 是對手；opposite 是相反的。"},{"stem":"After the class we will _____ the session and read your comments.","opts":[{"t":"evaluate","ok":true},{"t":"evacuate","ok":false},{"t":"evolve","ok":false},{"t":"value","ok":false}],"word":"evaluate","why":"evaluate 是評估。evacuate 是疏散；evolve 是演進；value 當動詞是重視或估價。"}]}];
+  const LETTERS = ["A","B","C","D"];
+
+  function isoToday() {
+    const d = new Date();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return d.getFullYear() + "-" + m + "-" + day;
+  }
+  function esc(s) {
+    return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  }
+  function load() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return { days: {} };
+      const p = JSON.parse(raw);
+      if (!p || typeof p !== "object") return { days: {} };
+      if (!p.days || typeof p.days !== "object") p.days = {};
+      return p;
+    } catch (e) { return { days: {} }; }
+  }
+  function save() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(store)); } catch (e) {}
+  }
+  function dayState(id) {
+    if (!store.days[id]) store.days[id] = { viewed: [], missed: [], answers: {}, order: null };
+    const st = store.days[id];
+    if (!Array.isArray(st.viewed)) st.viewed = [];
+    if (!Array.isArray(st.missed)) st.missed = [];
+    if (!st.answers || typeof st.answers !== "object") st.answers = {};
+    return st;
+  }
+  function shuffleOptions(day) {
+    const st = dayState(day.id);
+    if (Array.isArray(st.order) && st.order.length === day.questions.length) return;
+    function perm() { return [0,1,2,3].sort(function () { return Math.random() - 0.5; }); }
+    let order, guard = 0;
+    do {
+      order = day.questions.map(function () { return perm(); });
+      guard++;
+    } while (guard < 20 && order.every(function (p, qi) { return day.questions[qi].opts[p[0]].ok; }));
+    st.order = order;
+    save();
+  }
+  function wordMap(day) {
+    const m = {};
+    day.words.forEach(function (w) { m[w.w.toLowerCase()] = w; });
+    return m;
+  }
+
+  const store = load();
+  const today = isoToday();
+  let dayId = "1";
+  DAYS.forEach(function (d) { if (d.date === today) dayId = d.id; });
+  let qIndex = 0;
+  let openWord = null;
+  let enUsVoice = null;
+
+  function pickVoice() {
+    if (!window.speechSynthesis) return;
+    const list = speechSynthesis.getVoices() || [];
+    enUsVoice = list.find(function (v) { return /^en-US/i.test(v.lang); }) ||
+                list.find(function (v) { return /^en/i.test(v.lang); }) || null;
+  }
+  if (window.speechSynthesis) {
+    pickVoice();
+    speechSynthesis.addEventListener("voiceschanged", pickVoice);
+  }
+  function speak(text) {
+    if (!window.speechSynthesis) return;
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "en-US";
+    if (enUsVoice) u.voice = enUsVoice;
+    speechSynthesis.speak(u);
+  }
+
+  function current() { return DAYS.find(function (d) { return d.id === dayId; }) || DAYS[0]; }
+
+  function scoreOf(day) {
+    const st = dayState(day.id);
+    let right = 0, done = 0;
+    day.questions.forEach(function (_q, i) {
+      const a = st.answers[String(i)];
+      if (!a) return;
+      done++;
+      if (a.ok) right++;
+    });
+    return { right: right, done: done, total: day.questions.length };
+  }
+
+  function renderMetrics() {
+    let viewed = 0, right = 0, done = 0, miss = 0;
+    DAYS.forEach(function (d) {
+      const st = dayState(d.id);
+      viewed += st.viewed.length;
+      const sc = scoreOf(d);
+      right += sc.right; done += sc.done;
+      miss += st.missed.length;
+    });
+    const day = current();
+    const st = dayState(day.id);
+    const sc = scoreOf(day);
+    document.getElementById("metrics").innerHTML =
+      '<div class="metric"><b>' + st.viewed.length + "／30</b><span>今日已點的字</span></div>" +
+      '<div class="metric"><b>' + sc.right + "／" + sc.done + "</b><span>今日測驗</span></div>" +
+      '<div class="metric"><b>' + right + "／" + done + "</b><span>本週得分</span></div>" +
+      '<div class="metric"><b>' + miss + "</b><span>錯過的字</span></div>";
+  }
+
+  function renderDays() {
+    document.getElementById("day-seg").innerHTML = DAYS.map(function (d) {
+      const sc = scoreOf(d);
+      const done = sc.done === sc.total ? " · 完成 " + sc.right + "／10" : (sc.done ? " · " + sc.done + "／10" : "");
+      return '<button type="button" data-day="' + d.id + '" aria-selected="' + (d.id === dayId) + '">' +
+        esc(d.weekday) + '<span class="sub">' + esc(d.label) + done + "</span></button>";
+    }).join("");
+    const day = current();
+    let hint = day.weekday + " " + day.label + " · " + day.title + "。點單字看意思，再做下面 10 題。";
+    if (today < "2026-11-30") hint = "第 1 週從 11/30 開始，可先預習週一。" + hint;
+    document.getElementById("day-hint").textContent = hint;
+  }
+
+  function markClass(st, key) {
+    if (st.missed.indexOf(key) !== -1) return " is-missed";
+    if (st.viewed.indexOf(key) !== -1) return " is-viewed";
+    return "";
+  }
+
+  function renderPassage() {
+    const day = current();
+    const st = dayState(day.id);
+    const doc = document.getElementById("doc");
+    doc.className = "doc " + day.kind;
+    const kindLabel = {email:"信件", notice:"公告", ad:"徵才廣告", memo:"內部備忘", announce:"營運公告", letter:"客服信", news:"電子報"}[day.kind] || "短文";
+    document.getElementById("passage-title").textContent = "今日文章 · " + day.title;
+    doc.innerHTML = '<div class="kicker">' + esc(kindLabel) + "</div><h3>" + esc(day.title) + "</h3>" + day.html;
+    doc.querySelectorAll("button.w").forEach(function (btn) {
+      btn.className = "w" + markClass(st, btn.getAttribute("data-word"));
+    });
+    document.getElementById("chips").innerHTML = day.words.map(function (w) {
+      const key = w.w.toLowerCase();
+      const sel = openWord === key ? ' aria-selected="true"' : "";
+      return '<button type="button" class="chip' + markClass(st, key) + '" data-word="' + esc(key) + '"' + sel + ">" + esc(w.w) + "</button>";
+    }).join("");
+  }
+
+  function openSheet(key) {
+    const day = current();
+    const info = wordMap(day)[key];
+    if (!info) return;
+    const st = dayState(day.id);
+    if (st.viewed.indexOf(key) === -1) { st.viewed.push(key); save(); }
+    openWord = key;
+    document.body.classList.add("sheet-on");
+    const sheet = document.getElementById("sheet");
+    sheet.hidden = false;
+    const missed = st.missed.indexOf(key) !== -1;
+    sheet.innerHTML = '<p class="en">' + esc(info.w) + '</p><p class="pos">' + esc(info.pos) +
+      '</p><p class="zh">' + esc(info.zh) + '</p><div class="actions">' +
+      '<button type="button" class="primary" id="speak-btn">聽發音</button>' +
+      '<button type="button" class="ghost" id="miss-btn">' + (missed ? "從錯過清單移除" : "還不熟，先記下") + "</button>" +
+      '<button type="button" class="ghost" id="close-sheet">關閉</button></div>';
+    document.getElementById("speak-btn").onclick = function () { speak(info.w); };
+    document.getElementById("close-sheet").onclick = closeSheet;
+    document.getElementById("miss-btn").onclick = function () {
+      const i = st.missed.indexOf(key);
+      if (i === -1) st.missed.push(key); else st.missed.splice(i, 1);
+      save(); openSheet(key); renderPassage(); renderMissed(); renderMetrics();
+    };
+    speak(info.w);
+    renderPassage();
+    renderMetrics();
+  }
+  function closeSheet() {
+    openWord = null;
+    document.getElementById("sheet").hidden = true;
+    document.body.classList.remove("sheet-on");
+    renderPassage();
+  }
+
+  function renderQuiz() {
+    const day = current();
+    shuffleOptions(day);
+    const st = dayState(day.id);
+    if (qIndex < 0) qIndex = 0;
+    if (qIndex > day.questions.length - 1) qIndex = day.questions.length - 1;
+    document.getElementById("qnav").innerHTML = day.questions.map(function (_q, i) {
+      const a = st.answers[String(i)];
+      let cls = i === qIndex ? "cur" : "";
+      if (a) cls += a.ok ? " ok" : " bad";
+      return '<button type="button" class="' + cls + '" data-qi="' + i + '">' + (i + 1) + "</button>";
+    }).join("");
+    const q = day.questions[qIndex];
+    const order = st.order[qIndex];
+    const ans = st.answers[String(qIndex)];
+    const opts = order.map(function (oi, pos) {
+      const opt = q.opts[oi];
+      let cls = "opt";
+      let disabled = "";
+      if (ans) {
+        disabled = " disabled";
+        if (opt.ok) cls += " right";
+        else if (ans.pick === opt.t) cls += " wrong";
+        else cls += " dim";
+      }
+      return '<button type="button" class="' + cls + '" data-pick="' + esc(opt.t) + '" data-ok="' + (opt.ok ? "1" : "0") + '"' + disabled + ">" +
+        '<span class="L">' + LETTERS[pos] + "</span><span>" + esc(opt.t) + "</span></button>";
+    }).join("");
+    let why = "";
+    if (ans) {
+      why = '<div class="why ' + (ans.ok ? "ok" : "bad") + '"><b>' + (ans.ok ? "正確" : "正確答案是 " + esc(q.opts.find(function (o) { return o.ok; }).t)) +
+        "</b>" + esc(q.why) + "</div>";
+    }
+    document.getElementById("qcard").innerHTML =
+      '<div class="qhead">第 ' + (qIndex + 1) + ' 題／10</div><p class="stem">' + esc(q.stem) + '</p>' +
+      '<div class="opts">' + opts + "</div>" + why;
+  }
+
+  function renderMissed() {
+    const day = current();
+    const st = dayState(day.id);
+    const box = document.getElementById("missed");
+    if (!st.missed.length) {
+      box.innerHTML = "<p>目前沒有錯過的字。答錯題，或在單字卡點「還不熟」，就會出現在這裡。</p>";
+      return;
+    }
+    const map = wordMap(day);
+    box.innerHTML = "<p>今日錯過 " + st.missed.length + " 個字，點字可以再聽一次。</p><ul>" +
+      st.missed.map(function (k) {
+        const w = map[k];
+        if (!w) return "<li>" + esc(k) + "</li>";
+        return '<li><button type="button" class="w is-missed" data-word="' + esc(k) + '">' + esc(w.w) +
+          "</button> · " + esc(w.pos) + " · " + esc(w.zh) + "</li>";
+      }).join("") + "</ul>";
+  }
+
+  function renderAll() {
+    const day = current();
+    shuffleOptions(day);
+    renderDays();
+    renderMetrics();
+    renderPassage();
+    renderQuiz();
+    renderMissed();
+  }
+
+  document.getElementById("day-seg").addEventListener("click", function (e) {
+    const btn = e.target.closest("button[data-day]");
+    if (!btn) return;
+    dayId = btn.getAttribute("data-day");
+    qIndex = 0;
+    closeSheet();
+    renderAll();
+    window.scrollTo(0, 0);
+  });
+  document.getElementById("doc").addEventListener("click", function (e) {
+    const btn = e.target.closest("button.w");
+    if (btn) openSheet(btn.getAttribute("data-word"));
+  });
+  document.getElementById("chips").addEventListener("click", function (e) {
+    const btn = e.target.closest("button.chip");
+    if (btn) openSheet(btn.getAttribute("data-word"));
+  });
+  document.getElementById("missed").addEventListener("click", function (e) {
+    const btn = e.target.closest("button.w");
+    if (btn) openSheet(btn.getAttribute("data-word"));
+  });
+  document.getElementById("qnav").addEventListener("click", function (e) {
+    const btn = e.target.closest("button[data-qi]");
+    if (!btn) return;
+    qIndex = Number(btn.getAttribute("data-qi"));
+    renderQuiz();
+  });
+  document.getElementById("qcard").addEventListener("click", function (e) {
+    const btn = e.target.closest("button.opt");
+    if (!btn || btn.disabled) return;
+    const day = current();
+    const st = dayState(day.id);
+    const pick = btn.getAttribute("data-pick");
+    const ok = btn.getAttribute("data-ok") === "1";
+    st.answers[String(qIndex)] = { pick: pick, ok: ok };
+    const word = day.questions[qIndex].word.toLowerCase();
+    if (!ok && st.missed.indexOf(word) === -1) st.missed.push(word);
+    save();
+    renderQuiz();
+    renderMissed();
+    renderMetrics();
+    renderDays();
+  });
+  document.getElementById("prev-q").addEventListener("click", function () {
+    qIndex = Math.max(0, qIndex - 1); renderQuiz();
+  });
+  document.getElementById("next-q").addEventListener("click", function () {
+    qIndex = Math.min(current().questions.length - 1, qIndex + 1); renderQuiz();
+  });
+  document.getElementById("retry").addEventListener("click", function () {
+    if (!window.confirm("確定重做今日 10 題？今日作答會清空，錯過的字會保留。")) return;
+    const st = dayState(current().id);
+    st.answers = {};
+    st.order = null;
+    save();
+    qIndex = 0;
+    renderAll();
+  });
+
+  renderAll();
+})();
+</script>
+</body>
+</html>

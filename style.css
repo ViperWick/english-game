@@ -246,3 +246,52 @@ main{max-width:1180px;margin:0 auto;padding:22px}
   .lvfchip{padding:6px 9px;font-size:12px;min-height:32px}
   .toelv{font-size:10px;padding:2px 7px}
 }
+
+/* ---- v3: 領域篩選、多益入口 ---- */
+#tabs{display:flex;gap:8px;max-width:1100px;margin:0 auto;padding:10px 18px 0}
+.tab{flex:1;border:0;border-radius:14px 14px 0 0;padding:10px 8px;font:inherit;font-size:17px;font-weight:800;color:var(--sub);background:#161a35;cursor:pointer;border-bottom:3px solid transparent}
+.tab span{font-size:20px}
+.tab.on{color:var(--txt);background:var(--card);border-bottom-color:var(--gold)}
+.toeicBanner{margin-top:16px;padding:14px 16px}
+.tbHead{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.tbT{font-size:19px;font-weight:900}
+.tbAll{color:var(--blue);text-decoration:none;font-weight:800;font-size:14px}
+.tbRow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.tq{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 4px;border-radius:16px;background:var(--card2);color:var(--txt);text-decoration:none;font-size:14px;border:2px solid transparent}
+.tq .ti{font-size:30px}
+.tq:hover{border-color:var(--gold)}
+.tq.has::after{content:"";position:absolute;right:8px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--ok)}
+.tsub{color:var(--sub);margin:0 0 14px}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.tcard{position:relative;display:flex;align-items:center;gap:14px;padding:18px;border-radius:20px;text-decoration:none;color:#fff;box-shadow:0 8px 30px rgba(0,0,0,.25);transition:transform .15s}
+.tcard:hover{transform:translateY(-3px)}
+.tcard.c1{background:linear-gradient(135deg,#1d4ed8,#6366f1)}.tcard.c2{background:linear-gradient(135deg,#be185d,#f97316)}
+.tcard.c3{background:linear-gradient(135deg,#047857,#0ea5e9)}.tcard.c4{background:linear-gradient(135deg,#7c3aed,#db2777)}
+.tbig{font-size:46px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.35))}
+.tcard b{display:block;font-size:19px}.tcard small{display:block;opacity:.9;margin-top:3px;font-size:13px;line-height:1.35}
+.tdot{display:none;position:absolute;right:12px;top:10px;font-style:normal;font-size:12px;font-weight:800;background:rgba(0,0,0,.35);border-radius:99px;padding:2px 10px}
+.tcard.has .tdot{display:block}
+#homeFilters{margin:0 0 6px}
+.domRow{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px;margin-bottom:12px}
+.dchip{display:flex;flex-direction:column;align-items:center;gap:2px;position:relative;border:2px solid color-mix(in srgb,var(--dc) 55%,#1b1f3b);background:color-mix(in srgb,var(--dc) 14%,#151933);color:var(--txt);border-radius:18px;padding:10px 6px 8px;font-family:inherit;cursor:pointer;min-height:84px;transition:transform .1s}
+.dchip:hover{transform:translateY(-2px)}
+.dchip .di{font-size:30px;line-height:1.1}
+.dchip .dn{font-size:14px;font-weight:800;white-space:nowrap}
+.dchip .dcnt{position:absolute;right:7px;top:5px;background:rgba(0,0,0,.45);border-radius:99px;padding:0 7px;font-size:11px;font-weight:800;line-height:18px;min-width:18px;text-align:center}
+.dchip.on{background:color-mix(in srgb,var(--dc) 38%,#151933);border-color:var(--dc);box-shadow:0 0 0 2px var(--dc),0 6px 18px rgba(0,0,0,.35)}
+.dchip.zero{opacity:.4}
+.toeicRow{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:6px}
+.toeicLab{font-weight:800;color:var(--sub);font-size:14px}
+.toeicRow .lvfilter{margin:0;justify-content:flex-start}
+.lv{border-top:5px solid var(--dc,transparent)}
+.domBadge{background:color-mix(in srgb,var(--dc) 80%,#000);border-radius:99px;padding:3px 10px;font-size:12px;font-weight:800;color:#fff}
+.lvToeic{display:flex;flex-wrap:wrap;gap:5px;margin:-2px 0 10px}
+@media(max-width:600px){
+ #tabs{padding:8px 12px 0}.tab{font-size:15px}
+ .tbRow{gap:6px}.tq{font-size:12px;padding:10px 2px}.tq .ti{font-size:26px}
+ .domRow{grid-template-columns:repeat(4,1fr);gap:7px}
+ .dchip{min-height:74px;padding:8px 2px 6px;border-radius:15px}.dchip .di{font-size:26px}.dchip .dn{font-size:12px}
+ .toeicRow{gap:4px}.toeicRow .lvfilter{justify-content:flex-start}
+ .tgrid{grid-template-columns:1fr}.tcard{padding:16px}.tbig{font-size:40px}
+ .badges{right:12px}
+}

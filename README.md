@@ -53,6 +53,8 @@
 | [Warren Buffett Dies at 96, Leaving Berkshire at a Turning Point](https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d) | WSJ What's News | 2026-12-01 |
 | [AI Research Raises Doubts About Quantum-Proof Encryption](https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e) | WSJ Pro Cybersecurity | 2026-12-01 |
 | [Greg Abel's Tribute: Warren Buffett, the Great American](https://berkshirehathaway.com/dec0126.pdf) | Berkshire Hathaway | 2026-12-01 |
+| [A Budget Crisis Looms. Babies to the Rescue?](https://www.wsj.com/finance/investing/a-budget-crisis-looms-babies-to-the-rescue-dd99c4ef) | WSJ Markets A.M. | 2026-12-03 |
+| [The Contractor Behind America’s Air-Traffic Chaos](https://www.wsj.com/world/trump-administration-calls-for-probe-of-contractor-behind-air-traffic-outage-f0704c25) | WSJ The 10-Point | 2026-12-03 |
 
 文章版權屬於原出版者。網路版只引用出題用的少量短句（每篇最多 15 句），不放全文；**全文請看原文**（多數需訂閱）。
 

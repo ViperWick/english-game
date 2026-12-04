@@ -55,6 +55,7 @@
 | [Greg Abel's Tribute: Warren Buffett, the Great American](https://berkshirehathaway.com/dec0126.pdf) | Berkshire Hathaway | 2026-12-01 |
 | [A Budget Crisis Looms. Babies to the Rescue?](https://www.wsj.com/finance/investing/a-budget-crisis-looms-babies-to-the-rescue-dd99c4ef) | WSJ Markets A.M. | 2026-12-03 |
 | [The Contractor Behind America’s Air-Traffic Chaos](https://www.wsj.com/world/trump-administration-calls-for-probe-of-contractor-behind-air-traffic-outage-f0704c25) | WSJ The 10-Point | 2026-12-03 |
+| [Jensen Huang's Rough Day on Capitol Hill](https://www.wsj.com/politics/policy/nvidias-huang-grilled-over-affair-and-leadership-in-bruising-senate-hearing-ebb2279e) | WSJ What's News | 2026-12-03 |
 
 文章版權屬於原出版者。網路版只引用出題用的少量短句（每篇最多 15 句），不放全文；**全文請看原文**（多數需訂閱）。
 

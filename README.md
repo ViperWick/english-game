@@ -60,6 +60,8 @@
 | [Jensen Huang's Rough Day on Capitol Hill](https://www.wsj.com/politics/policy/nvidias-huang-grilled-over-affair-and-leadership-in-bruising-senate-hearing-ebb2279e) | WSJ What's News | 2026-12-03 |
 | [Potato Chips Are Trouncing Microchips. Don’t Overpay.](https://www.wsj.com/finance/investing/potato-chips-are-trouncing-microchips-dont-overpay-8a413546) | WSJ Markets A.M. | 2026-12-04 |
 | [Huang’s All-Knowing Image Crumbles on Capitol Hill](https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5) | WSJ The 10-Point | 2026-12-04 |
+| [Pressure Builds on Bank of America’s CEO](https://www.wsj.com/finance/investing/bank-of-america-investors-privately-question-ceos-future-3749ccc0) | WSJ The 10-Point | 2026-12-05 |
+| OpenAI Misses Targets | WSJ Markets P.M. | 2026-12-04 |
 
 文章版權屬於原出版者。網路版只引用出題用的少量短句（每篇最多 15 句），不放全文；**全文請看原文**（多數需訂閱）。
 

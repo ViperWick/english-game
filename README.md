@@ -25,6 +25,7 @@
 | 8 | [Elon Musk on DOGE, Optimus, Starlink Smartphones, Evolving with AI, Why the West is Imploding](https://www.youtube.com/watch?v=qeZqZBRA-6Q) | [All-In Podcast](https://www.youtube.com/@allin) |
 | 9 | [2025 Annual Shareholder Meeting ｜ Tesla](https://www.youtube.com/watch?v=VGPlvmMjPtE) | [Tesla](https://www.youtube.com/@tesla) |
 | 10 | [God Coded, Episode 1: Elon Musk: Tesla and SpaceX Founder on God, AI, and the Future of Humanity](https://www.youtube.com/watch?v=-c2zvob2TN0) | [TabletMagazine](https://www.youtube.com/@TabletMagazine) |
+| 11 | [Mark Cuban: Shark Tank, DEI & Wokeism Debate, Elon Musk, Politics & Drugs ｜ Lex Fridman Podcast #422](https://www.youtube.com/watch?v=0cn3VBjfN8g) | [Lex Fridman](https://www.youtube.com/@lexfridman) |
 
 影片與字幕的版權屬於原頻道；遊戲直接嵌入 YouTube 原影片播放，題目句子取自影片字幕，用來練習英文。請到原頻道支持創作者。
 

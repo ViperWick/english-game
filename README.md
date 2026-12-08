@@ -66,6 +66,8 @@
 | [Cognition’s $3 Billion Fundraising Reflects ‘Massive Market for Intelligence’](https://www.wsj.com/cio-journal/cognitions-3-billion-fundraising-reflects-massive-market-for-intelligence-d74e8409) | WSJ CIO Journal: The Morning Download | 2026-12-04 |
 | [The Race to Save Bitcoin](https://www.wsj.com/politics/policy/the-walls-protecting-bitcoin-are-starting-to-crumble-59f5ae63) | WSJ The 10-Point | 2026-12-07 |
 | [Nonstop Stock Trading Is Hazardous to Your Wealth](https://www.wsj.com/finance/stocks/nonstop-stock-trading-is-hazardous-to-your-wealth-cf2dc456) | WSJ Markets A.M. | 2026-12-07 |
+| [Gold Can Glitter Again, but Be Careful What You Wish For](https://www.wsj.com/finance/stocks/gold-can-glitter-again-but-be-careful-what-you-wish-for-ff01a45b) | WSJ Markets A.M. | 2026-12-08 |
+| Agentic Commerce Won Influence. Can It Win Checkout? | ARK Invest Newsletter | 2026-12-07 |
 
 文章版權屬於原出版者。網路版只引用出題用的少量短句（每篇最多 15 句），不放全文；**全文請看原文**（多數需訂閱）。
 

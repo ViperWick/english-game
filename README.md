@@ -71,6 +71,8 @@
 | Agentic Commerce Won Influence. Can It Win Checkout? | ARK Invest Newsletter | 2026-12-07 |
 | [The AI Drag on Stocks Is Worse Than It Looks](https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0) | WSJ The 10-Point | 2026-12-09 |
 | [This Successful Index Is Due for Another Run](https://www.wsj.com/finance/stocks/this-successful-index-is-due-for-another-run-1bdecd87) | WSJ Markets A.M. | 2026-12-09 |
+| [The Fed Braces for a Longer Inflation Fight](https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633) | WSJ The 10-Point | 2026-12-10 |
+| [’Tis the Season to Scoop Up Losing Stocks](https://www.wsj.com/finance/stocks/tis-the-season-to-scoop-up-losing-stocks-368e1d70) | WSJ Markets A.M. | 2026-12-10 |
 
 文章版權屬於原出版者。網路版只引用出題用的少量短句（每篇最多 15 句），不放全文；**全文請看原文**（多數需訂閱）。
 

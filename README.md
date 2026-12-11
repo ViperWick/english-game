@@ -73,6 +73,8 @@
 | [This Successful Index Is Due for Another Run](https://www.wsj.com/finance/stocks/this-successful-index-is-due-for-another-run-1bdecd87) | WSJ Markets A.M. | 2026-12-09 |
 | [The Fed Braces for a Longer Inflation Fight](https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633) | WSJ The 10-Point | 2026-12-10 |
 | [’Tis the Season to Scoop Up Losing Stocks](https://www.wsj.com/finance/stocks/tis-the-season-to-scoop-up-losing-stocks-368e1d70) | WSJ Markets A.M. | 2026-12-10 |
+| [Warning Signs Flash Red for America’s AI Bet](https://www.wsj.com/tech/ai/the-ai-boom-hits-a-wall-of-rising-rates-stalled-projects-and-debt-fears-04279b51) | WSJ The 10-Point | 2026-12-11 |
+| The CEO Is a Total Dork. That’s Good. | WSJ Markets A.M. | 2026-12-11 |
 
 文章版權屬於原出版者。網路版只引用出題用的少量短句（每篇最多 15 句），不放全文；**全文請看原文**（多數需訂閱）。
 

@@ -76,6 +76,8 @@
 | [Warning Signs Flash Red for America’s AI Bet](https://www.wsj.com/tech/ai/the-ai-boom-hits-a-wall-of-rising-rates-stalled-projects-and-debt-fears-04279b51) | WSJ The 10-Point | 2026-12-11 |
 | The CEO Is a Total Dork. That’s Good. | WSJ Markets A.M. | 2026-12-11 |
 | Office Renovation and a Rescheduled Client Seminar | 原創多益練習 | 2026-12-12 |
+| [Vance Warns of ‘Revolution’ if GOP Rejects Populism](https://www.wsj.com/articles/vance-warns-of-revolution-if-gop-rejects-populism-07e37327) | WSJ The 10-Point | 2026-12-12 |
+| [Stocks Stabilize After Big Drop](https://www.wsj.com/finance/stocks/stocks-stabilize-after-big-drop-3bda7056) | WSJ Markets P.M. | 2026-12-11 |
 
 文章版權屬於原出版者。網路版只引用出題用的少量短句（每篇最多 15 句），不放全文；**全文請看原文**（多數需訂閱）。
 

@@ -416,7 +416,7 @@ function sceneList(lv) {
   return [];
 }
 function sceneFig(im, eager) {
-  return `<figure class="scene"><img src="${esc(im.src)}" alt="${esc(im.alt || "")}" width="1280" height="720" decoding="async" loading="${eager ? "eager" : "lazy"}">${im.alt ? `<figcaption>${esc(im.alt)}</figcaption>` : ""}</figure>`;
+  return `<figure class="scene"><img src="${esc(im.src)}" alt="${esc(im.alt || "")}" width="1280" height="720" decoding="async" loading="${eager ? "eager" : "lazy"}"></figure>`;
 }
 function setScene(lv, s) {
   const box = $("#sceneBox"); if (!box) return;

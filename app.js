@@ -215,8 +215,9 @@ function levelCard(L, lv, i, vs, cnt) {
     : `<div class="thumb" style="background-image:url(https://i.ytimg.com/vi/${esc(L.video_id)}/hqdefault.jpg)">
          <div class="num">${esc(L.emoji || "🎬")} 第 ${i + 1} 關</div><div class="lvStars">${starStr(st)}</div><div class="badges">${domBadge}${badge}</div></div>`;
   const modes = [];
-  if (art && L.has_text) modes.push(`<button class="btn m4" data-m="read">📖 閱讀</button>`);
-  modes.push(`<button class="btn m1" data-m="listen">🎧 聽力</button>`, `<button class="btn m2" data-m="fill">✏️ 填空</button>`,
+  if (art && L.has_text) modes.push(`<button class="btn m4" data-m="read">🎧 聽讀</button>`);
+  else modes.push(`<button class="btn m1" data-m="listen">🎧 聽力</button>`);
+  modes.push(`<button class="btn m2" data-m="fill">✏️ 填空</button>`,
     `<button class="btn m3" data-m="vocab">🃏 單字${vs.due ? `<span class="badge">${vs.due}</span>` : ""}</button>`);
   const link = art ? (L.url ? `<a class="srcLink" href="${esc(L.url)}" target="_blank" rel="noopener">🔗 全文請看原文 ↗</a>` : (L.has_text ? "" : `<span class="srcLink">📄 全文請看原文（${esc(L.source || "")}）</span>`)) : "";
   el.innerHTML = `${top}
@@ -334,7 +335,7 @@ function playSent(s) {
   else { const r = clipRange(s); playClip(r[0], r[1]); }
 }
 function replay() { if (G && G.lv.type === "article") { if (curSay) sayText(curSay); } else if (curClip) playClip(curClip[0], curClip[1]); }
-function stopClip() { clearInterval(clipTimer); try { YTP && YTP.pauseVideo(); } catch (e) {} try { speechSynthesis.cancel(); } catch (e) {} }
+function stopClip() { try { if (typeof uniStop === "function") uniStop(); } catch (e) {} clearInterval(clipTimer); try { YTP && YTP.pauseVideo(); } catch (e) {} try { speechSynthesis.cancel(); } catch (e) {} }
 function toggleSlow() { S.slow = !S.slow; save(); $("#bSlow").classList.toggle("on", S.slow); applyRate(); }
 function toggleCover() { S.cover = !S.cover; save(); $("#cover").classList.toggle("off", !S.cover); $("#bCover").classList.toggle("on", S.cover); }
 
@@ -345,15 +346,17 @@ function setProgress() {
   $("#combo").textContent = G.combo >= 2 ? "🔥 x" + G.combo : "";
 }
 function quitGame() { G = null; go("home"); }
-async function startGame(lid, mode) {
+async function startGame(lid, mode, quiz) {
   let lv;
   try { lv = await getLevel(lid); } catch (e) { toast("找不到這一關"); G = null; go("home"); return; }
   if (!lv || lv.error || !lv.id || !Array.isArray(lv.sentences)) { toast("找不到這一關"); G = null; go("home"); return; }
   if (!["listen", "fill", "vocab", "read"].includes(mode)) mode = "listen";
   if (mode === "read" && !lv.paragraphs) mode = "listen";
+  // 有全文的原創文章：聽力＋閱讀合一成「聽讀」；quiz=true 才進選句子的聽力測驗
+  if (!quiz && lv.type === "article" && Array.isArray(lv.paragraphs) && lv.paragraphs.length && (mode === "listen" || mode === "read")) mode = "read";
   renderTop();
   G = { lv, mode, i: 0, right: 0, combo: 0, xpGained: 0, items: [] };
-  $("#gTitle").textContent = { listen: "🎧 聽力挑戰", fill: "✏️ 填空", vocab: "🃏 單字卡", read: "📖 閱讀" }[mode] + "｜" + lv.title;
+  $("#gTitle").textContent = { listen: "🎧 聽力挑戰", fill: "✏️ 填空", vocab: "🃏 單字卡", read: "🎧 聽讀" }[mode] + "｜" + lv.title;
   const art = lv.type === "article";
   $("#v-game").classList.toggle("article", art);
   $("#v-game").classList.toggle("reading", mode === "read");
@@ -405,7 +408,7 @@ function finish() {
     $("#rMsg").textContent = `這關已熟記 ${vs.mastered} / ${lv.vocab.length} 個單字`;
   }
   $("#rXP").textContent = "+" + G.xpGained + " XP";
-  $("#rAgain").onclick = () => startGame(lv.id, mode);
+  $("#rAgain").onclick = () => startGame(lv.id, mode, true);
   go("result");
 }
 
@@ -647,32 +650,108 @@ function qVocab() {
   speak(v.word);
 }
 
-/* ---------- 📖 閱讀 ---------- */
+/* ---------- 🎧 聽讀（聽力＋閱讀＋跟讀＋情境圖，合一畫面） ---------- */
+const UNI = { run: 0, idx: -1, last: -1, playing: false, blind: false, notes: false };
+function uniOrder(lv) { return [].concat(...lv.paragraphs); }
+function uniBtnPlay() {
+  const b = $("#uPlay"); if (!b || !G) return;
+  const ord = uniOrder(G.lv), pos = Math.max(0, ord.indexOf(UNI.idx)) + 1;
+  b.textContent = UNI.playing ? `⏸ 暫停 ${pos}/${ord.length}` : "▶ 整篇播放";
+  b.classList.toggle("on", UNI.playing);
+}
+function uniHalt() { UNI.run++; UNI.playing = false; uniBtnPlay(); }
+function uniStop() {   // 離開畫面／重畫時：全部停掉並清除標示
+  UNI.run++; UNI.playing = false; UNI.idx = -1; UNI.last = -1;
+  try { speechSynthesis.cancel(); } catch (e) {}
+  document.querySelectorAll(".sen.playing").forEach(e => e.classList.remove("playing"));
+  uniBtnPlay();
+}
+function uniMark(i) {
+  UNI.idx = i;
+  document.querySelectorAll(".sen.playing").forEach(e => e.classList.remove("playing"));
+  const el = document.querySelector(`.sen[data-id="${i}"]`); if (!el) return;
+  el.classList.add("playing");
+  const bar = $("#uBar"), top = (bar ? bar.getBoundingClientRect().bottom : 60) + 12, r = el.getBoundingClientRect();
+  if (r.top < top || r.bottom > innerHeight - 24) el.scrollIntoView({ behavior: "smooth", block: "center" });
+}
+function uniSpeak(i, done) {
+  const s = G && G.lv.sentences[i]; if (!s) { if (done) done(); return; }
+  const my = UNI.run;
+  uniMark(i); UNI.last = i; uniBtnPlay();
+  if (!window.speechSynthesis) { toast("這個瀏覽器不支援朗讀，請改用 Chrome / Edge / Safari"); uniHalt(); return; }
+  try { speechSynthesis.cancel(); } catch (e) {}
+  setTimeout(() => {
+    if (my !== UNI.run) return;
+    const u = new SpeechSynthesisUtterance(s.en); u.lang = "en-US"; if (VOICE) u.voice = VOICE; u.rate = S.slow ? 0.75 : 0.95;
+    u.onend = u.onerror = () => { if (my === UNI.run && done) done(); };
+    speechSynthesis.speak(u);
+  }, 60);
+}
+function uniPlayAll(from) {
+  const ord = uniOrder(G.lv);
+  UNI.run++; const my = UNI.run; UNI.playing = true;
+  const step = k => {
+    if (my !== UNI.run) return;
+    if (k >= ord.length) { UNI.playing = false; UNI.last = -1; uniBtnPlay(); document.querySelectorAll(".sen.playing").forEach(e => e.classList.remove("playing")); toast("🎉 整篇播完了"); return; }
+    uniSpeak(ord[k], () => setTimeout(() => step(k + 1), 350));
+  };
+  step(Math.max(0, ord.indexOf(from)));
+}
+function uniRefreshBar() {
+  const sp = $("#uSpeed"), bl = $("#uBlind"), nt = $("#uNotes");
+  if (sp) { sp.textContent = S.slow ? "🐢 0.75x" : "🐇 1.0x"; sp.classList.toggle("on", S.slow); }
+  if (bl) { bl.textContent = UNI.blind ? "👁 顯示英文" : "🙈 遮英文"; bl.classList.toggle("on", UNI.blind); }
+  if (nt) nt.classList.toggle("on", UNI.notes);
+  const a = $("#uArticle"); if (a) a.classList.toggle("blind", UNI.blind);
+  const h = $("#uHint"); if (h) h.style.display = UNI.blind ? "block" : "none";
+}
 function renderRead() {
   const lv = G.lv, seen = new Set();
+  uniStop(); UNI.blind = false; UNI.notes = false;
+  document.documentElement.style.setProperty("--tb", ($("#topbar") ? $("#topbar").offsetHeight : 52) + "px");
   const head = `<div class="readHead"><div class="rhT">${esc(lv.title)}</div><div class="rhZ">${esc(lv.title_zh || "")}</div>
     <div class="badges"><span class="srcBadge">${esc(lv.source || "")}</span>${lv.author ? `<span class="dateBadge">✍️ ${esc(lv.author)}</span>` : ""}<span class="dateBadge">📅 ${esc(lv.date || "")}</span>
-    ${lv.url ? `<a class="srcBadge link" href="${esc(lv.url)}" target="_blank" rel="noopener">🔗 原文</a>` : ""}</div></div>
-    <div class="readTip">👆 點句子 → 看中文　🟨 點黃色單字 → 看單字卡</div>`;
+    ${lv.url ? `<a class="srcBadge link" href="${esc(lv.url)}" target="_blank" rel="noopener">🔗 原文</a>` : ""}</div></div>`;
+  const bar = `<div class="uBar" id="uBar"><div class="uRow">
+      <button class="btn uPlay" id="uPlay">▶ 整篇播放</button>
+      <button class="btn uTg" id="uSpeed"></button>
+      <button class="btn uTg" id="uBlind"></button>
+      <button class="btn uTg uIcon" id="uNotes" title="全部展開／收合中文與筆記">📝</button></div>
+    <div class="uHint" id="uHint">🙈 盲聽中：看圖、聽聲音猜情境；點句子可單句重播</div></div>
+    <div class="readTip">👆 點句子：聽發音＋看中文與筆記　🟨 點黃色單字：單字卡</div>`;
   const sc = sceneList(lv);
   const body = lv.paragraphs.map((p, pi) => sc.filter(x => (x.from_para || 0) === pi).map(x => sceneFig(x, pi === 0)).join("") + "<p>" + p.map(id => {
     const s = lv.sentences[id], words = lv.vocab.map((v, k) => [v, k]).filter(([v]) => v.sid === id);
-    const h = markVocabIdx(s.en, words);
-    return `<span class="sen" data-id="${id}">${h}</span><span class="senZh" id="zh${id}">${esc(s.zh || "（沒有翻譯）")} <button class="mini" data-say="${id}">🔊</button></span> `;
+    const h = markVocabIdx(s.en, words), g = sentGrammar(s);
+    return `<span class="sen" data-id="${id}">${h}</span><span class="senZh" id="zh${id}"><span class="zhL">🇹🇼 ${esc(s.zh || "（沒有翻譯）")} <button class="mini" data-say="${id}">🔊</button></span>${g ? `<span class="zhL exgram">📝 ${esc(g)}</span>` : ""}</span> `;
   }).join("") + "</p>").join("");
-  $("#qCol").innerHTML = head + `<div class="article">${body}</div><button class="btn primary next" id="readDone">✅ 讀完了 +20 XP</button>`;
+  $("#qCol").innerHTML = head + bar + `<div class="article" id="uArticle">${body}</div>
+    <button class="btn primary next" id="readDone">✅ 讀完了 +20 XP</button>
+    <button class="btn next uQuiz" id="uQuiz">🎯 聽力小測驗（選出聽到的句子）</button>`;
+  uniRefreshBar();
+  $("#uPlay").onclick = () => { if (UNI.playing) { uniHalt(); try { speechSynthesis.cancel(); } catch (e) {} } else uniPlayAll(UNI.last >= 0 ? UNI.last : uniOrder(lv)[0]); };
+  $("#uSpeed").onclick = () => { S.slow = !S.slow; save(); uniRefreshBar(); if (UNI.playing && UNI.idx >= 0) uniPlayAll(UNI.idx); };
+  $("#uBlind").onclick = () => { UNI.blind = !UNI.blind; uniRefreshBar(); };
+  $("#uNotes").onclick = () => {
+    UNI.notes = !UNI.notes;
+    $("#qCol").querySelectorAll(".senZh").forEach(z => z.classList.toggle("on", UNI.notes));
+    $("#qCol").querySelectorAll(".sen").forEach(z => z.classList.toggle("open", UNI.notes));
+    uniRefreshBar();
+  };
   $("#qCol").querySelectorAll(".sen").forEach(el => el.onclick = ev => {
-    if (ev.target.classList.contains("vw")) return;
+    if (!UNI.blind && ev.target.classList.contains("vw")) return;
     const id = +el.dataset.id, z = $("#zh" + id);
-    z.classList.toggle("on"); el.classList.toggle("open");
+    if (!UNI.blind) { z.classList.toggle("on"); el.classList.toggle("open"); }
     if (!seen.has(id)) { seen.add(id); $("#qBar").style.width = (seen.size / lv.sentences.length * 100) + "%"; }
+    uniHalt(); uniSpeak(id);
   });
-  $("#qCol").querySelectorAll("[data-say]").forEach(b => b.onclick = ev => { ev.stopPropagation(); sayText(lv.sentences[+b.dataset.say].en); });
-  $("#qCol").querySelectorAll(".vw").forEach(b => b.onclick = ev => { ev.stopPropagation(); showWord(lv.vocab[+b.dataset.k]); });
+  $("#qCol").querySelectorAll("[data-say]").forEach(b => b.onclick = ev => { ev.stopPropagation(); uniHalt(); uniSpeak(+b.dataset.say); });
+  $("#qCol").querySelectorAll(".vw").forEach(b => b.onclick = ev => { if (UNI.blind) return; ev.stopPropagation(); showWord(lv.vocab[+b.dataset.k]); });
+  $("#uQuiz").onclick = () => { uniStop(); startGame(lv.id, "listen", true); };
   $("#readDone").onclick = ev => {
     const key = "read_" + lv.id + "_" + today();
-    if (!S[key]) { S[key] = 1; addXP(20, ev); toast("📖 讀完一篇！+20 XP"); } else toast("今天已經讀過這篇了 👍");
-    save(); G = null; go("home");
+    if (!S[key]) { S[key] = 1; addXP(20, ev); toast("🎧 聽讀完成！+20 XP"); } else toast("今天已經讀過這篇了 👍");
+    uniStop(); save(); G = null; go("home");
   };
 }
 function markVocabIdx(text, words) {

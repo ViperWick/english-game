@@ -128,6 +128,13 @@ main{max-width:1180px;margin:0 auto;padding:22px}
 @keyframes fly{to{transform:translateY(-80px);opacity:0}}
 .foot{text-align:center;color:var(--sub);font-size:13px;padding:30px 10px 40px}
 @media(max-width:900px){.stage{grid-template-columns:1fr}.goalStats{grid-template-columns:repeat(2,1fr)}}
+/* 情境圖（選用：level.scene_images / scene_image） */
+.sceneBox:empty{display:none}
+.scene{margin:0 0 12px;border-radius:16px;overflow:hidden;background:#1b2238;position:relative}
+.scene img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#1b2238}
+.scene figcaption{position:absolute;left:8px;bottom:8px;max-width:calc(100% - 16px);background:rgba(8,12,24,.72);color:#e8ecff;font-size:12.5px;line-height:1.35;border-radius:8px;padding:3px 8px}
+.article .scene{margin:14px 0 4px}
+#v-game.article .sceneBox .scene{margin-bottom:10px}
 @media(max-width:600px){
  #topbar{gap:10px;padding:8px 12px}.brand{font-size:17px}.stat .big{font-size:19px}.ring{width:36px;height:36px}
  main{padding:12px}.card{padding:16px}.goalHead{flex-direction:column;align-items:flex-start;gap:6px}.sub{margin-left:0;display:block}

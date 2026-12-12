@@ -360,6 +360,7 @@ async function startGame(lid, mode) {
   $("#v-game").classList.toggle("vocab", mode === "vocab");
   $("#bSlow").classList.toggle("on", S.slow); $("#cover").classList.toggle("off", !S.cover); $("#bCover").classList.toggle("on", S.cover);
   if (!art) loadVideo(lv.video_id); else stopClip();
+  setScene(lv, null);
   if (mode === "read") { go("game"); $("#qBar").style.width = "0"; renderRead(); return; }
   const sent = id => lv.sentences[id];
   if (mode === "listen") G.items = shuffle(lv.listening).slice(0, ROUND).map(x => sent(x.sid)).filter(Boolean);
@@ -408,6 +409,26 @@ function finish() {
   go("result");
 }
 
+/* ---------- 🖼 情境圖（選用） ---------- */
+function sceneList(lv) {
+  if (Array.isArray(lv.scene_images)) return lv.scene_images.filter(x => x && x.src);
+  if (lv.scene_image) return [{ src: lv.scene_image, alt: lv.scene_alt || "", from_para: 0 }];
+  return [];
+}
+function sceneFig(im, eager) {
+  return `<figure class="scene"><img src="${esc(im.src)}" alt="${esc(im.alt || "")}" width="1280" height="720" decoding="async" loading="${eager ? "eager" : "lazy"}">${im.alt ? `<figcaption>${esc(im.alt)}</figcaption>` : ""}</figure>`;
+}
+function setScene(lv, s) {
+  const box = $("#sceneBox"); if (!box) return;
+  const list = sceneList(lv);
+  if (!list.length || !s) { box.innerHTML = ""; box.dataset.src = ""; return; }
+  const p = s.p == null ? 0 : s.p;
+  let im = list[0];
+  for (const x of list) if ((x.from_para || 0) <= p) im = x;
+  if (box.dataset.src === im.src) return;   // 同一張圖就不重畫，避免閃一下
+  box.dataset.src = im.src; box.innerHTML = sceneFig(im, true);
+}
+
 /* ---------- 🎧 聽力 ---------- */
 function distractors(lv, correct, n) {
   const len = words(correct.en).length;
@@ -421,6 +442,7 @@ function distractors(lv, correct, n) {
 function qListen() {
   const s = G.items[G.i];
   const opts = shuffle([s, ...distractors(G.lv, s, 3)]);
+  setScene(G.lv, s);
   const prompt = (G.lv.type === "article") ? "👂 你聽到的是哪一句？" : "👂 聽聽這段（約 30 秒），哪一句有出現？";
   $("#qCol").innerHTML = `<div class="qLabel">第 ${G.i + 1} / ${G.items.length} 題　${prompt}</div>
     <div class="opts">${opts.map((o, k) => `<button class="btn opt" data-id="${o.id}"><span class="k">${"ABCD"[k]}</span>${esc(o.en)}</button>`).join("")}</div><div id="fb"></div>`;
@@ -632,7 +654,8 @@ function renderRead() {
     <div class="badges"><span class="srcBadge">${esc(lv.source || "")}</span>${lv.author ? `<span class="dateBadge">✍️ ${esc(lv.author)}</span>` : ""}<span class="dateBadge">📅 ${esc(lv.date || "")}</span>
     ${lv.url ? `<a class="srcBadge link" href="${esc(lv.url)}" target="_blank" rel="noopener">🔗 原文</a>` : ""}</div></div>
     <div class="readTip">👆 點句子 → 看中文　🟨 點黃色單字 → 看單字卡</div>`;
-  const body = lv.paragraphs.map(p => "<p>" + p.map(id => {
+  const sc = sceneList(lv);
+  const body = lv.paragraphs.map((p, pi) => sc.filter(x => (x.from_para || 0) === pi).map(x => sceneFig(x, pi === 0)).join("") + "<p>" + p.map(id => {
     const s = lv.sentences[id], words = lv.vocab.map((v, k) => [v, k]).filter(([v]) => v.sid === id);
     const h = markVocabIdx(s.en, words);
     return `<span class="sen" data-id="${id}">${h}</span><span class="senZh" id="zh${id}">${esc(s.zh || "（沒有翻譯）")} <button class="mini" data-say="${id}">🔊</button></span> `;

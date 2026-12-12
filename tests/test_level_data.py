@@ -115,6 +115,12 @@ class LevelDataTest(unittest.TestCase):
                 "huang",
                 "formula",
             ],
+            "wsj-10point-20261211": [
+                "sandals",
+                "discount",
+                "corral",
+                "slaughtered",
+            ],
         }
 
         for level_id, terms in banned.items():

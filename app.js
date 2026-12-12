@@ -208,16 +208,17 @@ function levelCard(L, lv, i, vs, cnt) {
   const badge = `<span class="srcBadge">${esc(L.source || "")}</span>${L.date ? `<span class="dateBadge">📅 ${esc(L.date)}</span>` : ""}`;
   const domBadge = `<span class="domBadge" style="--dc:${dm[2]}">${dm[1]} ${esc(dm[0])}</span>`;
   const tmini = Object.keys(TOEIC_CLS).filter(k => cnt && cnt[k]).map(k => `<span class="toelv ${TOEIC_CLS[k]}">${k} ${cnt[k]}</span>`).join(" ");
-  const el = document.createElement("div"); el.className = "lv" + (art ? " art" : ""); el.style.setProperty("--dc", dm[2]);
+  const el = document.createElement("div"); el.className = "lv" + (art ? " art" : "") + (art && L.has_text ? " uni" : ""); el.style.setProperty("--dc", dm[2]);
   const top = art
     ? `<div class="thumb artThumb"><div class="num">${esc(L.emoji || "📰")} 文章 ${i + 1}</div><div class="lvStars">${starStr(st)}</div>
          <div class="artBig">${esc(L.emoji || "📰")}</div><div class="badges">${domBadge}${badge}</div></div>`
     : `<div class="thumb" style="background-image:url(https://i.ytimg.com/vi/${esc(L.video_id)}/hqdefault.jpg)">
          <div class="num">${esc(L.emoji || "🎬")} 第 ${i + 1} 關</div><div class="lvStars">${starStr(st)}</div><div class="badges">${domBadge}${badge}</div></div>`;
   const modes = [];
-  if (art && L.has_text) modes.push(`<button class="btn m4" data-m="read">🎧 聽讀</button>`);
+  const uni = art && L.has_text;
+  if (uni) modes.push(`<button class="btn m4" data-m="read">🎧 聽讀（文章＋語音＋翻譯＋文法）</button>`);
   else modes.push(`<button class="btn m1" data-m="listen">🎧 聽力</button>`);
-  modes.push(`<button class="btn m2" data-m="fill">✏️ 填空</button>`,
+  if (!uni) modes.push(`<button class="btn m2" data-m="fill">✏️ 填空</button>`,
     `<button class="btn m3" data-m="vocab">🃏 單字${vs.due ? `<span class="badge">${vs.due}</span>` : ""}</button>`);
   const link = art ? (L.url ? `<a class="srcLink" href="${esc(L.url)}" target="_blank" rel="noopener">🔗 全文請看原文 ↗</a>` : (L.has_text ? "" : `<span class="srcLink">📄 全文請看原文（${esc(L.source || "")}）</span>`)) : "";
   el.innerHTML = `${top}
@@ -346,14 +347,14 @@ function setProgress() {
   $("#combo").textContent = G.combo >= 2 ? "🔥 x" + G.combo : "";
 }
 function quitGame() { G = null; go("home"); }
-async function startGame(lid, mode, quiz) {
+async function startGame(lid, mode) {
   let lv;
   try { lv = await getLevel(lid); } catch (e) { toast("找不到這一關"); G = null; go("home"); return; }
   if (!lv || lv.error || !lv.id || !Array.isArray(lv.sentences)) { toast("找不到這一關"); G = null; go("home"); return; }
   if (!["listen", "fill", "vocab", "read"].includes(mode)) mode = "listen";
   if (mode === "read" && !lv.paragraphs) mode = "listen";
   // 有全文的原創文章：聽力＋閱讀合一成「聽讀」；quiz=true 才進選句子的聽力測驗
-  if (!quiz && lv.type === "article" && Array.isArray(lv.paragraphs) && lv.paragraphs.length && (mode === "listen" || mode === "read")) mode = "read";
+  if (lv.type === "article" && Array.isArray(lv.paragraphs) && lv.paragraphs.length && ["listen", "read", "fill", "vocab"].includes(mode)) mode = "read";
   renderTop();
   G = { lv, mode, i: 0, right: 0, combo: 0, xpGained: 0, items: [] };
   $("#gTitle").textContent = { listen: "🎧 聽力挑戰", fill: "✏️ 填空", vocab: "🃏 單字卡", read: "🎧 聽讀" }[mode] + "｜" + lv.title;
@@ -408,7 +409,7 @@ function finish() {
     $("#rMsg").textContent = `這關已熟記 ${vs.mastered} / ${lv.vocab.length} 個單字`;
   }
   $("#rXP").textContent = "+" + G.xpGained + " XP";
-  $("#rAgain").onclick = () => startGame(lv.id, mode, true);
+  $("#rAgain").onclick = () => startGame(lv.id, mode);
   go("result");
 }
 
@@ -726,8 +727,7 @@ function renderRead() {
     return `<span class="sen" data-id="${id}">${h}</span><span class="senZh" id="zh${id}"><span class="zhL">🇹🇼 ${esc(s.zh || "（沒有翻譯）")} <button class="mini" data-say="${id}">🔊</button></span>${g ? `<span class="zhL exgram">📝 ${esc(g)}</span>` : ""}</span> `;
   }).join("") + "</p>").join("");
   $("#qCol").innerHTML = head + bar + `<div class="article" id="uArticle">${body}</div>
-    <button class="btn primary next" id="readDone">✅ 讀完了 +20 XP</button>
-    <button class="btn next uQuiz" id="uQuiz">🎯 聽力小測驗（選出聽到的句子）</button>`;
+    <button class="btn primary next" id="readDone">✅ 讀完了 +20 XP</button>`;
   uniRefreshBar();
   $("#uPlay").onclick = () => { if (UNI.playing) { uniHalt(); try { speechSynthesis.cancel(); } catch (e) {} } else uniPlayAll(UNI.last >= 0 ? UNI.last : uniOrder(lv)[0]); };
   $("#uSpeed").onclick = () => { S.slow = !S.slow; save(); uniRefreshBar(); if (UNI.playing && UNI.idx >= 0) uniPlayAll(UNI.idx); };
@@ -747,7 +747,6 @@ function renderRead() {
   });
   $("#qCol").querySelectorAll("[data-say]").forEach(b => b.onclick = ev => { ev.stopPropagation(); uniHalt(); uniSpeak(+b.dataset.say); });
   $("#qCol").querySelectorAll(".vw").forEach(b => b.onclick = ev => { if (UNI.blind) return; ev.stopPropagation(); showWord(lv.vocab[+b.dataset.k]); });
-  $("#uQuiz").onclick = () => { uniStop(); startGame(lv.id, "listen", true); };
   $("#readDone").onclick = ev => {
     const key = "read_" + lv.id + "_" + today();
     if (!S[key]) { S[key] = 1; addXP(20, ev); toast("🎧 聽讀完成！+20 XP"); } else toast("今天已經讀過這篇了 👍");

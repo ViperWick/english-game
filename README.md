@@ -80,6 +80,8 @@
 | [Vance Warns of ‘Revolution’ if GOP Rejects Populism](https://www.wsj.com/articles/vance-warns-of-revolution-if-gop-rejects-populism-07e37327) | WSJ The 10-Point | 2026-12-12 |
 | [Stocks Stabilize After Big Drop](https://www.wsj.com/finance/stocks/stocks-stabilize-after-big-drop-3bda7056) | WSJ Markets P.M. | 2026-12-11 |
 | [Wall Street’s Feared Investor Fights to Save His Crumbling Empire](https://www.wsj.com/tech/ai/wall-streets-feared-investor-fights-to-save-his-crumbling-empire-5c4c75a4) | WSJ The 10-Point | 2026-12-13 |
+| [A Market Downturn Could Change the Math for New Retirees](https://www.wsj.com/finance/investing/a-market-downturn-could-change-the-math-for-new-retirees-4e458975) | WSJ The 10-Point | 2026-12-14 |
+| [Your Hot Growth Stocks Are Officially in the Bargain Bin](https://www.wsj.com/finance/stocks/your-hot-growth-stocks-are-officially-in-the-bargain-bin-70260416) | WSJ Markets A.M. | 2026-12-14 |
 
 文章版權屬於原出版者。網路版只引用出題用的少量短句（每篇最多 15 句），不放全文；**全文請看原文**（多數需訂閱）。
 

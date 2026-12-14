@@ -28,6 +28,7 @@
 | 11 | [Mark Cuban: Shark Tank, DEI & Wokeism Debate, Elon Musk, Politics & Drugs ｜ Lex Fridman Podcast #422](https://www.youtube.com/watch?v=0cn3VBjfN8g) | [Lex Fridman](https://www.youtube.com/@lexfridman) |
 | 12 | [The Bitcoin Bottom: What Cathie Wood Is Watching ｜ In The Know](https://www.youtube.com/watch?v=6qamBMfMLTA) | [ARK Invest](https://www.youtube.com/@ARKInvest2015) |
 | 13 | [Bernie Declares a National Emergency on AI](https://www.youtube.com/watch?v=XPXtmzaR1BA) | [Senator Bernie Sanders](https://www.youtube.com/@SenatorSanders) |
+| 14 | [The Singularity is Here with Elon Musk](https://www.youtube.com/watch?v=JtqP8AufO64) | [Tim Pool Show](https://www.youtube.com/@timpool) |
 
 影片與字幕的版權屬於原頻道；遊戲直接嵌入 YouTube 原影片播放，題目句子取自影片字幕，用來練習英文。請到原頻道支持創作者。
 

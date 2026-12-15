@@ -82,6 +82,8 @@
 | [Wall Street’s Feared Investor Fights to Save His Crumbling Empire](https://www.wsj.com/tech/ai/wall-streets-feared-investor-fights-to-save-his-crumbling-empire-5c4c75a4) | WSJ The 10-Point | 2026-12-13 |
 | [A Market Downturn Could Change the Math for New Retirees](https://www.wsj.com/finance/investing/a-market-downturn-could-change-the-math-for-new-retirees-4e458975) | WSJ The 10-Point | 2026-12-14 |
 | [Your Hot Growth Stocks Are Officially in the Bargain Bin](https://www.wsj.com/finance/stocks/your-hot-growth-stocks-are-officially-in-the-bargain-bin-70260416) | WSJ Markets A.M. | 2026-12-14 |
+| [More Americans Are Raiding 401(k) Piggy Banks](https://www.wsj.com/finance/investing/more-americans-are-raiding-401-k-piggy-banks-95061655) | WSJ Markets A.M. | 2026-12-15 |
+| An R&D Explosion Is Driving Fundamental AI Breakthroughs | ARK Invest Newsletter | 2026-12-14 |
 
 文章版權屬於原出版者。網路版只引用出題用的少量短句（每篇最多 15 句），不放全文；**全文請看原文**（多數需訂閱）。
 

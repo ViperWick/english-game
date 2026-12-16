@@ -85,6 +85,8 @@
 | [Your Hot Growth Stocks Are Officially in the Bargain Bin](https://www.wsj.com/finance/stocks/your-hot-growth-stocks-are-officially-in-the-bargain-bin-70260416) | WSJ Markets A.M. | 2026-12-14 |
 | [More Americans Are Raiding 401(k) Piggy Banks](https://www.wsj.com/finance/investing/more-americans-are-raiding-401-k-piggy-banks-95061655) | WSJ Markets A.M. | 2026-12-15 |
 | An R&D Explosion Is Driving Fundamental AI Breakthroughs | ARK Invest Newsletter | 2026-12-14 |
+| [Trillion Dollar Companies Will be Mediocre Investments](https://www.wsj.com/finance/stocks/trillion-dollar-companies-will-be-mediocre-investments-a6925abd) | WSJ Markets A.M. | 2026-12-16 |
+| [China’s Military Won’t Stop Seeking Nvidia Chips](https://www.wsj.com/world/chinas-military-orders-nvidia-ai-chips-for-robots-and-drones-despite-u-s-bans-96a692e6) | WSJ The 10-Point | 2026-12-16 |
 
 文章版權屬於原出版者。網路版只引用出題用的少量短句（每篇最多 15 句），不放全文；**全文請看原文**（多數需訂閱）。
 

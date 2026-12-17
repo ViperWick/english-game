@@ -30,6 +30,7 @@
 | 13 | [Bernie Declares a National Emergency on AI](https://www.youtube.com/watch?v=XPXtmzaR1BA) | [Senator Bernie Sanders](https://www.youtube.com/@SenatorSanders) |
 | 14 | [The Singularity is Here with Elon Musk](https://www.youtube.com/watch?v=JtqP8AufO64) | [Tim Pool Show](https://www.youtube.com/@timpool) |
 | 15 | [Chop, Bear, or Fast Recovery? Tom Lee on 2027](https://www.youtube.com/watch?v=htMyeux73iY) | [Fundstrat](https://www.youtube.com/@Fundstrat_Direct) |
+| 16 | [The C-Suite Vs. The Employees ｜ The Brainstorm 162](https://www.youtube.com/watch?v=x76YDSGtDhk) | [ARK Invest](https://www.youtube.com/@ARKInvest2015) |
 
 影片與字幕的版權屬於原頻道；遊戲直接嵌入 YouTube 原影片播放，題目句子取自影片字幕，用來練習英文。請到原頻道支持創作者。
 

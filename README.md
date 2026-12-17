@@ -88,6 +88,8 @@
 | An R&D Explosion Is Driving Fundamental AI Breakthroughs | ARK Invest Newsletter | 2026-12-14 |
 | [Trillion Dollar Companies Will be Mediocre Investments](https://www.wsj.com/finance/stocks/trillion-dollar-companies-will-be-mediocre-investments-a6925abd) | WSJ Markets A.M. | 2026-12-16 |
 | [China’s Military Won’t Stop Seeking Nvidia Chips](https://www.wsj.com/world/chinas-military-orders-nvidia-ai-chips-for-robots-and-drones-despite-u-s-bans-96a692e6) | WSJ The 10-Point | 2026-12-16 |
+| [We’re Watching the Wrong Stock Market Target](https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59) | WSJ Markets A.M. | 2026-12-17 |
+| [Chief Financial Officers Are Ready to Raise Prices in the New Year](https://www.wsj.com/finance/investing/chief-financial-officers-are-ready-to-raise-prices-in-the-new-year-8f550268) | WSJ Wealth Adviser Briefing | 2026-12-17 |
 
 文章版權屬於原出版者。網路版只引用出題用的少量短句（每篇最多 15 句），不放全文；**全文請看原文**（多數需訂閱）。
 

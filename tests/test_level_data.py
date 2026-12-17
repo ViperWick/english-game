@@ -80,6 +80,12 @@ class LevelDataTest(unittest.TestCase):
                 "stock futures",
                 "AI-financing",
             ],
+            "wsj-10point-20261216": [
+                "hiring freeze",
+                "American Express",
+                "Centurion Card",
+                "lofty status",
+            ],
         }
 
         for level_id, fragments in banned.items():

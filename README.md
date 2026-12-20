@@ -92,6 +92,8 @@
 | [Chief Financial Officers Are Ready to Raise Prices in the New Year](https://www.wsj.com/finance/investing/chief-financial-officers-are-ready-to-raise-prices-in-the-new-year-8f550268) | WSJ Wealth Adviser Briefing | 2026-12-17 |
 | [Corporate America Scrambles as Cyberattacks Disrupt Businesses Worldwide](https://www.wsj.com/business/corporate-america-scrambles-as-cyberattacks-disrupt-businesses-worldwide-7311e099) | WSJ The 10-Point | 2026-12-19 |
 | [Cheap Stocks Are Now More Expensive Than Expensive Stocks](https://www.wsj.com/finance/investing/cheap-stocks-are-now-more-expensive-than-expensive-stocks-b3da40c6) | WSJ Wealth Adviser Briefing | 2026-12-18 |
+| The 10-Point: AI Trading Agents, Europe on Edge & Beef Squeeze | WSJ The 10-Point | 2026-12-20 |
+| Elad Gil Warns AI Investors Are Repeating 2021 | Tenten | AI for Business | 2026-12-19 |
 
 文章版權屬於原出版者。網路版只引用出題用的少量短句（每篇最多 15 句），不放全文；**全文請看原文**（多數需訂閱）。
 

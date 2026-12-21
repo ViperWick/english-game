@@ -94,6 +94,8 @@
 | [Cheap Stocks Are Now More Expensive Than Expensive Stocks](https://www.wsj.com/finance/investing/cheap-stocks-are-now-more-expensive-than-expensive-stocks-b3da40c6) | WSJ Wealth Adviser Briefing | 2026-12-18 |
 | The 10-Point: AI Trading Agents, Europe on Edge & Beef Squeeze | WSJ The 10-Point | 2026-12-20 |
 | Elad Gil Warns AI Investors Are Repeating 2021 | Tenten | AI for Business | 2026-12-19 |
+| [The Mighty Dollar Will Dent Corporate Profits](https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9) | WSJ Markets A.M. | 2026-12-21 |
+| The 10-Point: Nvidia in Southeast Asia, OpenAI’s IPO Tightrope & AI Chess | WSJ The 10-Point | 2026-12-21 |
 
 文章版權屬於原出版者。網路版只引用出題用的少量短句（每篇最多 15 句），不放全文；**全文請看原文**（多數需訂閱）。
 

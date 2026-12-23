@@ -98,6 +98,8 @@
 | The 10-Point: Nvidia in Southeast Asia, OpenAI’s IPO Tightrope & AI Chess | WSJ The 10-Point | 2026-12-21 |
 | [Analysts Expect a 2027 Oil Glut. Not So Fast.](https://www.wsj.com/finance/stocks/analysts-expect-a-2027-oil-glut-not-so-fast-1c57381e) | WSJ Markets A.M. | 2026-12-22 |
 | The 10-Point: U.S. Sanctions, $1 Trillion Startups & AI Agents’ Pleas | WSJ The 10-Point | 2026-12-22 |
+| [Great Investing Expectations Are Boosting America’s Economy](https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c) | WSJ Markets A.M. | 2026-12-23 |
+| [The 10-Point: Trump’s Crypto Venture, Chip Export Curbs & Semiconductor Selloff](https://www.wsj.com/world/u-a-e-royal-cuts-ties-with-trump-crypto-firm-as-democrats-scrutinize-investment-f5a4606a) | WSJ The 10-Point | 2026-12-23 |
 
 文章版權屬於原出版者。網路版只引用出題用的少量短句（每篇最多 15 句），不放全文；**全文請看原文**（多數需訂閱）。
 

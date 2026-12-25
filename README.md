@@ -102,6 +102,8 @@
 | [The 10-Point: Trump’s Crypto Venture, Chip Export Curbs & Semiconductor Selloff](https://www.wsj.com/world/u-a-e-royal-cuts-ties-with-trump-crypto-firm-as-democrats-scrutinize-investment-f5a4606a) | WSJ The 10-Point | 2026-12-23 |
 | [Four Charts That Defined Investing This Year](https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3) | WSJ Markets A.M. | 2026-12-24 |
 | [Anthropic Workers Can’t Keep Up With the AI They Are Building](https://www.wsj.com/pro/cybersecurity/anthropic-workers-cant-keep-up-with-the-ai-they-are-building-9cf8a48d) | WSJ Pro Cybersecurity | 2026-12-24 |
+| [This Coming Year in AI, Cash Will Be King](https://www.wsj.com/cio-journal/this-coming-year-in-ai-cash-will-be-king-afe245e1) | WSJ CIO Journal | 2026-12-24 |
+| [The Dead Internet Theory Is Now a Business Model](https://www.linkedin.com/pulse/dead-internet-theory-now-business-model-bots-drive-53-web-traffic-awigc) | Tenten | AI for Business | 2026-12-25 |
 
 文章版權屬於原出版者。網路版只引用出題用的少量短句（每篇最多 15 句），不放全文；**全文請看原文**（多數需訂閱）。
 

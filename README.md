@@ -104,6 +104,8 @@
 | [Anthropic Workers Can’t Keep Up With the AI They Are Building](https://www.wsj.com/pro/cybersecurity/anthropic-workers-cant-keep-up-with-the-ai-they-are-building-9cf8a48d) | WSJ Pro Cybersecurity | 2026-12-24 |
 | [This Coming Year in AI, Cash Will Be King](https://www.wsj.com/cio-journal/this-coming-year-in-ai-cash-will-be-king-afe245e1) | WSJ CIO Journal | 2026-12-24 |
 | [The Dead Internet Theory Is Now a Business Model](https://www.linkedin.com/pulse/dead-internet-theory-now-business-model-bots-drive-53-web-traffic-awigc) | Tenten | AI for Business | 2026-12-25 |
+| [The 10-Point: Why Companies Keep Raising Prices](https://www.wsj.com/tech/personal-tech/corporate-americas-pricing-habits-pose-a-challenge-for-the-fed-d9c520a2) | WSJ The 10-Point | 2026-12-26 |
+| [Coinbase Christmas Deposit Bug: $85.6M On-Chain Outflows vs. Bank Breaches](https://www.linkedin.com/pulse/coinbase-says-christmas-deposit-bug-took-small-amount-corporate-inb5c) | Tenten | AI for Business | 2026-12-26 |
 
 文章版權屬於原出版者。網路版只引用出題用的少量短句（每篇最多 15 句），不放全文；**全文請看原文**（多數需訂閱）。
 

@@ -318,3 +318,31 @@ main{max-width:1180px;margin:0 auto;padding:22px}
 }
 
 .shareLink{margin-top:6px}
+
+/* ✏️ 填空：選擇題模式 */
+.fopts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.fopts .opt{font-size:19px;padding:14px 14px;display:flex;align-items:center}
+.fModeRow{display:flex;justify-content:flex-end;margin-top:8px}
+.fMode{font-size:13px!important;min-height:34px!important;padding:4px 10px!important;opacity:.8}
+@media(max-width:600px){.fopts{grid-template-columns:1fr}.fopts .opt{font-size:17px;padding:12px 14px}}
+/* 答題後：文法詳解卡、單字詳解卡 */
+.fbSent{font-size:17px}
+.gcard,.vcard{margin-top:12px;padding:12px 14px;border-radius:14px;background:#101433;border:1px solid #3b4270;text-align:left}
+.vcard{border-color:#3f6b5a;background:#0e1f22}
+.gcTitle{font-weight:800;color:var(--gold);margin-bottom:8px;font-size:16px}
+.vcard .gcTitle{color:#6ee7b7}
+.gcNote{display:flex;flex-direction:column;gap:6px;margin-bottom:8px}
+.gcPill{background:#ffffff10;border-left:3px solid var(--gold);border-radius:8px;padding:6px 10px;font-size:14.5px;line-height:1.5;color:#fef3c7}
+.gcItem{padding:8px 0;border-top:1px dashed #3b4270}
+.gcItem:first-of-type{border-top:0}
+.gcName{font-weight:800;color:#c7d2fe;font-size:15.5px;margin-bottom:4px}
+.gcRow,.vcRow{display:grid;grid-template-columns:92px 1fr;gap:8px;font-size:14.5px;line-height:1.55;margin:3px 0}
+.gcLab{color:var(--pri2);font-weight:700;font-size:13px;white-space:nowrap}
+.vcHead{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:6px}
+.vcWord{border:0;background:#ffffff18;color:#fff;border-radius:10px;padding:4px 10px;font-size:20px;font-weight:800;cursor:pointer;font-family:inherit}
+.vcPos{font-size:13px;color:var(--sub);background:#ffffff12;border-radius:6px;padding:1px 7px}
+.vcZh{font-size:17px;font-weight:700}
+.vcSyn .synbox{margin:4px 0}
+.vcEx{margin-top:6px;font-size:14.5px;line-height:1.5}
+.vcExZh{color:var(--sub);font-size:14px}
+@media(max-width:600px){.gcRow,.vcRow{grid-template-columns:1fr;gap:0}.gcLab{margin-top:3px}}

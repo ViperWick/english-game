@@ -475,6 +475,167 @@ function zhLine(s) {
   const g = sentGrammar(s);
   return (zh ? `<div class="zh">🇹🇼 ${esc(zh)}</div>` : "") + (g ? `<div class="exgram">📝 ${esc(g)}</div>` : "");
 }
+/* ---------- 📝 字幕與文法詳解（答題後的詳解卡） ---------- */
+const GRAMMAR_RULES = [
+  { re: /\b(i|you|we|they|he|she|it)\s+(do|does|did)\s+(not\s+)?(believe|think|know|want|need|like|love|hope|agree|feel|see|have|say|mean|understand|expect|remember)\b/i,
+    name: "do / does / did + 動詞原形（強調）", feel: "語氣是「確實、真的」，像在強調自己的看法或反駁別人的懷疑。",
+    diff: "一般說法不加 do：I believe… 只是陳述；加上 do 變成 I do believe…，重音落在 do，表示「我確實相信」。否定句和疑問句的 do 不算強調。",
+    ex: "I do believe it. ＝ 我確實相信。　↔　I believe it. ＝ 我相信。" },
+  { re: /\b(will|shall|['’]ll)\s+(not\s+)?be\s+\w+ing\b/i,
+    name: "will be + V-ing（未來進行式）", feel: "畫面是「到了未來某個時候，事情正在進行或一路發展下去」，語氣比 will + 原形動詞柔和、自然。",
+    diff: "will + V 像是宣布一個結果或決定；will be + V-ing 描述過程正在展開。口語和財經訪談裡常用來說「照趨勢會一路持續下去」，例如通膨會慢慢降下來。",
+    ex: "Inflation will be coming down. ＝ 通膨將會（一路）下降。　結構：will be + coming" },
+  { re: /\bthe\s+(more|less|better|worse|bigger|smaller|higher|lower|faster|harder|greater|\w+er)\b[^,.?!]{0,40},\s*the\s+(more|less|better|worse|bigger|smaller|higher|lower|faster|harder|greater|\w+er)\b/i,
+    name: "the + 比較級…, the + 比較級…", feel: "「越……，就越……」，兩邊一起變動，像蹺蹺板一樣連動。",
+    diff: "和一般比較級 + than 不同：這裡沒有 than，而是兩個變化互相牽動。",
+    ex: "The more you practice, the better you get. ＝ 練習越多，就變得越好。" },
+  { re: /\b(have|has)\s+been\s+\w+ing\b/i,
+    name: "have / has been + V-ing（現在完成進行式）", feel: "動作從過去開始，一直持續到現在，強調「一直在做」。",
+    diff: "現在完成式 have + 過去分詞著重結果；加上 been + V-ing 則著重過程持續了多久。",
+    ex: "We have been waiting for an hour. ＝ 我們已經等了一個小時。" },
+  { re: /\b(have|has)\s+(also\s+|already\s+|just\s+|never\s+|not\s+)?(\w+ed|been|done|made|seen|gone|taken|given|found|come|become|built|written|shown|known|left|felt|put|said|thought|gotten|got|had)\b/i,
+    name: "have / has + 過去分詞（現在完成式）", feel: "把過去發生的事和「現在」連起來：到目前為止的結果、經驗或變化。",
+    diff: "過去式只說過去某時發生的事；現在完成式強調這件事對現在仍有影響。常搭配 already、just、since、for、ever、never。",
+    ex: "Prices have risen since March. ＝ 從三月以來價格已經上漲。" },
+  { re: /\bhad\s+(already\s+|just\s+|never\s+)?(\w+ed|been|done|made|seen|gone|taken|given|found|come|become)\b/i,
+    name: "had + 過去分詞（過去完成式）", feel: "「過去的過去」：在過去某個時間點之前，事情已經完成了。",
+    diff: "常用來交代兩件過去的事哪一件先發生。",
+    ex: "The market had fallen before the news came out. ＝ 消息出來之前，市場已經下跌了。" },
+  { re: /\b(will|can|could|should|must|may|might|would|to)\s+(not\s+)?be\s+(\w+ed|done|made|seen|given|taken|built|known|shown|found|held|paid|sold|told|written)\b|\b(is|are|was|were|been|being|am)\s+(not\s+|also\s+)?(\w+ed|done|made|seen|given|taken|built|known|shown|found|held|paid|sold|told|written|born)\b/i,
+    name: "be + 過去分詞（被動語態）", feel: "主詞是「被做」的一方，重點放在承受動作的人或事物，而不是誰做的。",
+    diff: "主動：The company built the factory. 被動：The factory was built (by the company). 不知道或不想說出動作者時很常用。",
+    ex: "The office will be renovated. ＝ 辦公室將會被整修。　結構：be 動詞 + 過去分詞" },
+  { re: /\bif\b[^.?!]*\b(would|could|might)\b/i,
+    name: "if 條件句（假設語氣）", feel: "談「如果……就會……」的假設情況，常用 would / could，語氣比較委婉或不太可能發生。",
+    diff: "和真實條件不同：if + 過去式，主要子句用 would + 原形動詞，表示與現在事實相反或只是想像。",
+    ex: "If I had more time, I would travel. ＝ 如果我有更多時間，我就會去旅行。" },
+  { re: /\bif\b/i,
+    name: "if 條件句", feel: "提出條件：「如果……」。",
+    diff: "談未來時，if 子句用現在式，主要子句用 will：If it rains, we will stay home.（if 子句不用 will）。",
+    ex: "If the Fed cuts rates, markets will react. ＝ 如果聯準會降息，市場將會有反應。" },
+  { re: /\b(going to|gonna)\s+\w+/i,
+    name: "be going to + 原形動詞", feel: "表示已經有的計畫，或從眼前跡象看得出「即將發生」。",
+    diff: "will 常用於當場決定或一般預測；be going to 比較像「早就打算好」或「跡象顯示」。",
+    ex: "Look at those clouds! It's going to rain. ＝ 看那些雲！快要下雨了。" },
+  { re: /\b(will|shall)\s+(not\s+)?[a-z]+\b|['’]ll\s+(not\s+)?[a-z]+\b/i,
+    name: "will / 'll + 原形動詞（未來式）", feel: "談未來、做預測，或當場做出的決定。",
+    diff: "will 後面一律接原形動詞。想描述「未來某時正在進行的過程」時，可以改用 will be + V-ing。",
+    ex: "We will announce the results tomorrow. ＝ 我們明天會公布結果。" },
+  { re: /\b(should|must|might|may|could|would|can)\s+have\s+\w+/i,
+    name: "情態動詞 + have + 過去分詞", feel: "回頭評論或推測過去的事：「本來應該／可能已經……」。",
+    diff: "should have + 過去分詞常帶有「其實沒做到」的遺憾或責備。",
+    ex: "You should have told me. ＝ 你早該告訴我的。" },
+  { re: /\b(should|must|might|may|could|would|can|cannot|can't)\s+(not\s+)?[a-z]+\b/i,
+    name: "情態動詞 + 原形動詞", feel: "表達能力、可能、建議、義務或推測，替動詞加上說話者的態度。",
+    diff: "情態動詞後面一律接原形動詞，不加 to，也不加 -s。",
+    ex: "It could happen again. ＝ 這可能會再次發生。" },
+  { re: /\b(am|is|are|was|were|['’]m|['’]re)\s+(not\s+|still\s+|also\s+)?\w+ing\b/i,
+    name: "be + V-ing（進行式）", feel: "動作正在進行，或目前正在發展中的情況。",
+    diff: "現在簡單式談習慣或事實；進行式強調「此刻正在」。",
+    ex: "The economy is growing. ＝ 經濟正在成長。" },
+  { re: /\b(which|who|whom|whose)\b/i,
+    name: "關係子句（which / who）", feel: "用一個子句補充或限定前面的名詞，把兩個句子合成一句。",
+    diff: "有逗號的關係子句是補充說明；沒有逗號的是限定「哪一個」。",
+    ex: "The model, which was never released, … ＝ 那個從未發布的模型……" },
+  { re: /\bso that\b/i, name: "so that + 子句（目的）", feel: "說明做某件事的目的：「以便、好讓……」。",
+    diff: "so that 後面接受詞 + 動詞的完整子句；in order to 後面則接原形動詞。", ex: "Speak slowly so that everyone can follow. ＝ 說慢一點，好讓大家都能跟上。" },
+  { re: /\bin order to\b/i, name: "in order to + 原形動詞（目的）", feel: "「為了要……」，比單用 to 更正式。", diff: "後面一定接原形動詞。", ex: "We cut costs in order to survive. ＝ 我們削減成本以求生存。" },
+  { re: /\b(although|even though|even if)\b/i, name: "although / even though + 子句（讓步）", feel: "「雖然／即使……」，先承認一件事，再提出相反的情況。",
+    diff: "although 後面是完整子句；despite 後面則接名詞或 V-ing。", ex: "Although it rained, we went out. ＝ 雖然下雨，我們還是出門了。" },
+  { re: /\b(despite|in spite of)\b/i, name: "despite / in spite of + 名詞或 V-ing", feel: "「儘管……」，表示情況和預期相反。", diff: "後面不加完整子句；要用子句時改用 although。", ex: "Despite the rain, we went out. ＝ 儘管下雨，我們還是出門了。" },
+  { re: /\bunless\b/i, name: "unless + 子句", feel: "「除非……」，相當於 if … not。", diff: "unless 本身已有否定意思，子句裡不再加 not。", ex: "Unless you hurry, you'll be late. ＝ 除非你快一點，否則會遲到。" },
+  { re: /\bkeep(s|ing|t)?\s+(on\s+)?\w+ing\b/i, name: "keep + V-ing", feel: "「持續做……、一直……」。", diff: "後面用 V-ing，不用原形動詞。", ex: "Keep practicing every day. ＝ 每天持續練習。" },
+  { re: /\bused to\s+\w+/i, name: "used to + 原形動詞", feel: "過去的習慣或狀態，暗示現在已經不同了。", diff: "be used to + V-ing 則是「習慣於……」，意思不同。", ex: "I used to live in Taipei. ＝ 我以前住在台北。" },
+  { re: /\b(have|has|had)\s+to\s+\w+/i, name: "have to + 原形動詞", feel: "「必須、不得不」，常指外在要求。", diff: "must 比較像說話者自己的判斷；have to 比較像規定或情勢所迫。", ex: "We have to submit the report today. ＝ 我們今天必須交報告。" },
+  { re: /\bthere\s+(is|are|was|were|will be|['’]s)\b/i, name: "there is / there are", feel: "表示「有……存在」。", diff: "單數用 there is，複數用 there are；口語裡 there's 也常接複數。", ex: "There are many reasons. ＝ 有很多原因。" },
+  { re: /\b(more\s+\w+\s+than|\w+er\s+than|less\s+\w+\s+than)\b/i, name: "比較級 + than", feel: "比較兩者的程度或數量：「比……更……」。", diff: "短的形容詞加 -er，長的形容詞前面加 more。", ex: "This model is faster than the old one. ＝ 這個模型比舊的快。" },
+  { re: /\b(the\s+)?(best|worst|most|least|biggest|highest|lowest)\b/i, name: "最高級", feel: "「最……」，在一群之中排第一。", diff: "最高級前面通常加 the，並常用 in / of 說明比較的範圍。", ex: "This is the most important indicator. ＝ 這是最重要的指標。" },
+  { re: /\bnot only\b/i, name: "not only … but (also) …", feel: "「不但……而且……」，加強語氣地把兩件事並列。", diff: "not only 放句首時，後面的子句要倒裝。", ex: "It is not only cheap but also fast. ＝ 它不但便宜而且快。" },
+  { re: /\btoo\s+\w+\s+to\b/i, name: "too + 形容詞 + to + 原形動詞", feel: "「太……以致於不能……」。", diff: "和 enough to（足夠……可以……）意思相反。", ex: "It's too late to change. ＝ 太遲了，無法改變。" },
+];
+function grammarPoints(s) {
+  const en = (s && s.en) || "", out = [];
+  for (const r of GRAMMAR_RULES) {
+    if (!r.re.test(en)) continue;
+    // will + V 與 will be + V-ing 同時出現時，只留比較精確的未來進行式
+    if (r.name.startsWith("will / 'll") && out.some(x => x.name.startsWith("will be"))) continue;
+    if (r.name === "if 條件句" && out.some(x => x.name.startsWith("if 條件句（"))) continue;
+    if (r.name.startsWith("情態動詞 + 原形") && out.some(x => x.name.startsWith("情態動詞 + have"))) continue;
+    if (r.name.startsWith("will / 'll") && out.some(x => x.name.startsWith("be + 過去分詞"))) continue;
+    if (r.name.startsWith("have / has + 過去分詞") && out.some(x => x.name.startsWith("have / has been"))) continue;
+    if (r.name.startsWith("情態動詞 + 原形") && out.some(x => x.name.startsWith("if 條件句"))) continue;
+    if (r.name.startsWith("be + V-ing") && out.some(x => x.name.startsWith("will be"))) continue;
+    out.push(r);
+    if (out.length >= 3) break;
+  }
+  return out;
+}
+function grammarCardHTML(s) {
+  const note = sentGrammar(s);
+  const pts = grammarPoints(s);
+  if (!note && !pts.length) return "";
+  const pills = note ? note.split(/[；;]\s*/).map(x => x.trim()).filter(Boolean) : [];
+  return `<div class="gcard"><div class="gcTitle">📝 字幕與文法詳解</div>
+    ${pills.length ? `<div class="gcNote">${pills.map(p => `<div class="gcPill">${esc(p)}</div>`).join("")}</div>` : ""}
+    ${pts.map(p => `<div class="gcItem"><div class="gcName">${esc(p.name)}</div>
+      <div class="gcRow"><span class="gcLab">💬 感覺</span><span>${esc(p.feel)}</span></div>
+      <div class="gcRow"><span class="gcLab">🔍 差別／時機</span><span>${esc(p.diff)}</span></div>
+      <div class="gcRow"><span class="gcLab">✏️ 例句／結構</span><span>${esc(p.ex)}</span></div></div>`).join("")}
+  </div>`;
+}
+
+/* ---------- 🔤 重點單字詳解 ---------- */
+function stemForms(w) {
+  w = String(w || "").toLowerCase().replace(/[^a-z'\- ]/g, "").trim();
+  const out = new Set([w]);
+  const add = x => { if (x && x.length >= 2) out.add(x); };
+  if (w.endsWith("ies")) add(w.slice(0, -3) + "y");
+  if (w.endsWith("es")) { add(w.slice(0, -2)); add(w.slice(0, -1)); }
+  if (w.endsWith("s") && !w.endsWith("ss")) add(w.slice(0, -1));
+  if (w.endsWith("ied")) add(w.slice(0, -3) + "y");
+  if (w.endsWith("ed")) { const b = w.slice(0, -2); add(b); add(w.slice(0, -1)); if (b.length > 2 && b[b.length - 1] === b[b.length - 2]) add(b.slice(0, -1)); }
+  if (w.endsWith("ing")) { const b = w.slice(0, -3); add(b); add(b + "e"); if (b.length > 2 && b[b.length - 1] === b[b.length - 2]) add(b.slice(0, -1)); }
+  if (w.endsWith("ly")) add(w.slice(0, -2));
+  return out;
+}
+function findVocabFor(lv, ans, sid) {
+  const vocab = (lv && lv.vocab) || [];
+  const a = String(ans || "").toLowerCase().trim();
+  if (!a) return null;
+  let hit = vocab.find(v => String(v.word).toLowerCase() === a);
+  if (hit) return hit;
+  const af = stemForms(a);
+  const cands = vocab.filter(v => { const wf = stemForms(v.word); for (const x of stemForms(v.word)) if (af.has(x)) return true; for (const x of af) if (wf.has(x)) return true; return false; });
+  if (cands.length) return cands.find(v => v.sid === sid) || cands[0];
+  // 片語：答案是片語的一部分，或單字出現在答案裡
+  hit = vocab.find(v => { const w = String(v.word).toLowerCase(); return w.includes(" ") && (w.split(" ").includes(a) || a.includes(w)); });
+  return hit || null;
+}
+function vocabCardHTML(lv, v) {
+  if (!v) return "";
+  const syn = typeof wordSynHTML === "function" ? wordSynHTML(v.word, v) : "";
+  return `<div class="vcard"><div class="gcTitle">🔤 重點單字詳解</div>
+    <div class="vcHead"><button type="button" class="vcWord" data-sayw="${esc(v.word)}">🔊 ${esc(v.word)}</button>${v.pos ? `<span class="vcPos">${esc(v.pos)}</span>` : ""}${v.zh ? `<span class="vcZh">${esc(v.zh)}</span>` : ""}</div>
+    ${v.usage ? `<div class="vcRow"><span class="gcLab">💡 用法</span><span>${esc(v.usage)}</span></div>` : ""}
+    ${syn ? `<div class="vcSyn">${syn}</div>` : ""}
+    ${v.example ? `<div class="vcEx"><span class="gcLab">✍️ 例句</span><div>${highlight(v.example, v.word)}</div>${v.example_zh ? `<div class="vcExZh">${esc(v.example_zh)}</div>` : ""}</div>` : ""}
+  </div>`;
+}
+function bindFeedbackExtras(root) {
+  if (!root) return;
+  root.querySelectorAll("[data-sayw]").forEach(b => b.onclick = ev => { ev.stopPropagation(); speak(b.dataset.sayw); });
+  if (typeof bindSynChips === "function") bindSynChips(root);
+}
+function studyHTML(s, info) {
+  const lv = G && G.lv;
+  let v = null;
+  if (lv) {
+    if (info && info.kind === "fill" && info.correct) v = findVocabFor(lv, info.correct, s && s.id);
+    if (!v && s) { const vs = (lv.vocab || []).filter(x => x.sid === s.id); v = vs[0] || null; }
+  }
+  return grammarCardHTML(s) + vocabCardHTML(lv, v);
+}
+
 function showFeedback(ok, s, extra, info) {
   info = info || {};
   let detail = "";
@@ -493,7 +654,7 @@ function showFeedback(ok, s, extra, info) {
       if (!typed) whyWrong = "你沒有填對這個空格。";
       else {
         const d = lev(norm(typed), norm(info.correct || ""));
-        whyWrong = `你填的是「${esc(typed)}」，不是正確答案「${esc(info.correct || "")}」。` + (d <= 2 ? "拼法很接近，再記一次正確的寫法。" : "請再聽一次空格附近的發音。");
+        whyWrong = `你的答案是「${esc(typed)}」，不是正確答案「${esc(info.correct || "")}」。` + (d <= 2 ? "拼法很接近，再記一次正確的寫法。" : "請再聽一次空格附近的發音。");
       }
     } else if (info.chosen) {
       const c = info.chosen;
@@ -501,14 +662,18 @@ function showFeedback(ok, s, extra, info) {
     }
     detail = `<div class="explain"><div class="exTitle">📘 詳解</div>
       ${canned ? `<div class="row">${esc(canned)}</div>` : ""}
-      <div class="row"><span class="lab">正確答案</span><div>${esc(correctTxt)}</div>${info.kind === "fill" && s ? `<div class="orig">${esc(s.en)}</div>` : ""}${zhLine(s)}</div>
+      <div class="row"><span class="lab">正確答案</span><div>${esc(correctTxt)}</div>${info.kind === "fill" && s ? `<div class="orig">${esc(s.en)}</div>` : ""}${s && s.zh ? `<div class="zh">🇹🇼 ${esc(s.zh)}</div>` : ""}</div>
       <div class="row rightwhy"><span class="lab">為什麼對</span><div>${whyRight}</div></div>
       ${whyWrong ? `<div class="row wrongwhy"><span class="lab">為什麼這題選錯</span><div>${whyWrong}</div></div>` : ""}
     </div>`;
   }
+  const study = studyHTML(s, info);
+  const okBody = `<div class="fbSent">${info.kind === "fill" && info.correct ? highlight(s.en, info.correct) : esc(s.en)}</div>${s.zh ? `<div class="zh">🇹🇼 ${esc(s.zh)}</div>` : ""}`;
   $("#fb").innerHTML = `<div class="feedback"><div class="head">${ok ? "✅ 答對！" : "❌ 答錯了"}</div>
-    ${extra || ""}${ok ? `<div>${esc(s.en)}</div>${zhLine(s)}` : detail}</div>
+    ${extra || ""}${ok ? okBody : detail}</div>
+    ${study}
     <button class="btn primary next" id="bNext">下一題 →</button>`;
+  bindFeedbackExtras($("#fb"));
   $("#bNext").onclick = () => { G.i++; nextQ(); };
   $("#bNext").focus();
   if (!ok) setTimeout(replay, 400);
@@ -517,39 +682,64 @@ function showFeedback(ok, s, extra, info) {
 /* ---------- ✏️ 填空 ---------- */
 function lev(a, b) { const d = Array.from({ length: a.length + 1 }, (_, i) => [i]); for (let j = 1; j <= b.length; j++) d[0][j] = j;
   for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[a.length][b.length]; }
+const FILL_BANK = ["market", "growth", "policy", "demand", "report", "company", "increase", "expect", "change", "risk", "price", "future", "result", "support", "develop", "provide"];
+let FILL_SPELL = false;   // 預設是選擇題模式；拼字模式要自己切換
+function fillChoices(lv, ans) {
+  const a = norm(ans), seen = new Set([a]), pool = [];
+  const add = w => { const k = norm(w); if (!w || !k || seen.has(k)) return; seen.add(k); pool.push(String(w).trim()); };
+  shuffle((lv.fill || []).map(f => f.answer)).forEach(add);
+  shuffle((lv.vocab || []).map(v => v.word)).forEach(add);
+  // 長度接近的優先，選項看起來比較像
+  pool.sort((x, y) => Math.abs(x.length - ans.length) - Math.abs(y.length - ans.length));
+  const pick = pool.slice(0, 3);
+  for (const w of FILL_BANK) { if (pick.length >= 3) break; const k = norm(w); if (seen.has(k)) continue; seen.add(k); pick.push(w); }
+  return shuffle([ans, ...pick]);
+}
 function qFill() {
   const it = G.items[G.i], s = it.s, ans = it.answer;
   const re = new RegExp("\\b" + ans.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b");
   const parts = s.en.split(re);
-  const blankHTML = `<span class="blank" id="blank">${"_ ".repeat(ans.length).trim()}</span>`;
+  const blankHTML = `<span class="blank" id="blank">${"_ ".repeat(Math.min(ans.length, 14)).trim()}</span>`;
   const html = parts.length > 1 ? esc(parts[0]) + blankHTML + esc(parts.slice(1).join(ans)) : esc(s.en) + " " + blankHTML;
   $("#qCol").innerHTML = `<div class="qLabel">第 ${G.i + 1} / ${G.items.length} 題　✏️ 聽聽看，空格是哪個字？</div>
     <div class="sentence">${html}</div>
-    <div class="hint">💡 ${ans[0]}${"＿".repeat(ans.length - 1)}（${ans.length} 個字母）</div>
-    <div class="fillRow"><input id="fIn" autocomplete="off" spellcheck="false" placeholder="打字…"><button class="btn primary" id="fGo">確定</button></div>
-    <div class="chips" id="chips"><button class="btn sm ghost" id="fHelp">🆘 給我選項（XP 減半）</button></div><div id="fb"></div>`;
-  let done = false, helped = false;
-  const submit = (val, ev) => {
+    <div id="fArea"></div>
+    <div class="fModeRow"><button type="button" class="btn sm ghost fMode" id="fMode"></button></div><div id="fb"></div>`;
+  let done = false;
+  const finish = (val, ev, btn) => {
     if (done) return;
     const v = norm(val), a = norm(ans);
     if (!v) return;
     done = true;
     const dist = lev(v, a);
-    const ok = dist === 0 || (a.length >= 6 && dist === 1);
+    const ok = dist === 0 || (FILL_SPELL && a.length >= 6 && dist === 1);
     $("#blank").textContent = ans; $("#blank").style.color = ok ? "var(--ok)" : "var(--bad)";
-    answer(ok, ev, helped ? 5 : 15);
+    $("#qCol").querySelectorAll(".fopt").forEach(b => { b.disabled = true; if (norm(b.dataset.w) === a) b.classList.add("ok"); });
+    if (btn && !ok) btn.classList.add("bad");
+    const fi = $("#fIn"); if (fi) fi.disabled = true;
+    answer(ok, ev, 15);
     if (ok) S.totals.fill++; save();
     showFeedback(ok, s, ok && dist === 1 ? `<div>✍️ 小拼錯：正確是 <b>${esc(ans)}</b>（你打 ${esc(val)}）</div>` : "", { kind: "fill", chosen: val, correct: ans, item: it });
   };
-  $("#fIn").onkeydown = e => { if (e.key === "Enter") submit(e.target.value, e); };
-  $("#fGo").onclick = e => submit($("#fIn").value, e);
-  $("#fHelp").onclick = () => {
-    helped = true;
-    const others = shuffle(G.lv.fill.map(f => f.answer).filter(w => norm(w) !== norm(ans))).slice(0, 3);
-    $("#chips").innerHTML = shuffle([ans, ...others]).map(w => `<button class="btn" data-w="${esc(w)}">${esc(w)}</button>`).join("");
-    $("#chips").querySelectorAll("button").forEach(b => b.onclick = e => submit(b.dataset.w, e));
+  const renderArea = () => {
+    const area = $("#fArea"), mb = $("#fMode");
+    if (FILL_SPELL) {
+      mb.textContent = "👆 切換選擇模式";
+      area.innerHTML = `<div class="hint">💡 ${esc(ans[0])}${"＿".repeat(ans.length - 1)}（${ans.length} 個字母）</div>
+        <div class="fillRow"><input id="fIn" autocomplete="off" spellcheck="false" placeholder="打字…"><button class="btn primary" id="fGo">確定</button></div>`;
+      $("#fIn").onkeydown = e => { if (e.key === "Enter") finish(e.target.value, e); };
+      $("#fGo").onclick = e => finish($("#fIn").value, e);
+      setTimeout(() => $("#fIn") && !done && $("#fIn").focus(), 50);
+    } else {
+      mb.textContent = "⌨️ 切換拼字模式";
+      const opts = fillChoices(G.lv, ans);
+      area.innerHTML = `<div class="opts fopts">${opts.map((w, k) => `<button class="btn opt fopt" data-w="${esc(w)}"><span class="k">${"ABCD"[k]}</span>${esc(w)}</button>`).join("")}</div>`;
+      area.querySelectorAll(".fopt").forEach(b => b.onclick = e => finish(b.dataset.w, e, b));
+    }
+    mb.style.visibility = done ? "hidden" : "visible";
   };
-  setTimeout(() => $("#fIn") && $("#fIn").focus(), 50);
+  $("#fMode").onclick = () => { if (done) return; FILL_SPELL = !FILL_SPELL; renderArea(); };
+  renderArea();
   playSent(s);
 }
 

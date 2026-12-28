@@ -72,6 +72,10 @@ table.gfx td:first-child{font-weight:650}
 @media (max-width:640px){.flow{grid-template-columns:1fr 1fr}}
 .nav{display:flex;justify-content:space-between;gap:10px;margin-top:16px}
 .small{font-size:.9rem;color:var(--muted)}
+.ansBar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 0;padding-top:12px;border-top:1px dashed var(--line)}
+.ansBar .hint{margin:0}
+.ansHead{margin:18px 0 0;font-size:1.15rem}
+.locked{font-size:.9rem;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -88,8 +92,8 @@ const au = document.getElementById("au");
 const SECTIONS = DATA.sections;           // [{id, kind, ...}]
 const NQ = DATA.questions.length;
 let S = load();
-function load(){ try{ const s = JSON.parse(localStorage.getItem(KEY)); if(s && s.v===1) return s; }catch(e){} return fresh(); }
-function fresh(){ return {v:1, screen:"home", ans:{}, played:{}, replays:{}, submitted:false, started:null, finished:null}; }
+function load(){ try{ const s = JSON.parse(localStorage.getItem(KEY)); if(s && s.v===1){ if(!s.revealed || typeof s.revealed !== "object") s.revealed = {}; return s; } }catch(e){} return fresh(); }
+function fresh(){ return {v:1, screen:"home", ans:{}, played:{}, replays:{}, submitted:false, started:null, finished:null, revealed:{}}; }
 function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
 function esc(s){ return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
 function answered(){ return DATA.questions.filter(q => S.ans[q.n] !== undefined).length; }
@@ -125,25 +129,45 @@ function bindPlayer(sec){
   replayBtn.onclick = () => start(true);
 }
 
-function qHTML(q, review){
+function qHTML(q, review, locked){
   const sel = S.ans[q.n];
   let h = '<div class="q" id="q' + q.n + '"><p class="qs"><span class="qn">' + q.n + '.</span>' + (q.stem ? esc(q.stem) : '<span class="small">（題目只在錄音中，請選出最合適的回應）</span>') + '</p><div class="opts' + (q.stem ? '' : ' inline') + '">';
   q.opts.forEach((o, i) => {
     let cls = 'opt';
-    if(review){ if(i === q.a) cls += ' right'; else if(i === sel) cls += ' wrong'; }
+    if(review || locked){ if(i === q.a) cls += ' right'; else if(i === sel) cls += ' wrong'; }
     else if(i === sel) cls += ' sel';
-    h += '<button class="' + cls + '" data-q="' + q.n + '" data-i="' + i + '"' + (review ? ' disabled' : '') + '><span class="L">(' + LET[i] + ')</span>' + (q.stem ? '<span>' + esc(o) + '</span>' : '') + '</button>';
+    h += '<button class="' + cls + '" data-q="' + q.n + '" data-i="' + i + '"' + ((review || locked) ? ' disabled' : '') + '><span class="L">(' + LET[i] + ')</span>' + (q.stem ? '<span>' + esc(o) + '</span>' : '') +
+      (locked && !q.stem ? '<span>' + (i === q.a ? '✔' : (i === sel ? '✘' : '')) + '</span>' : '') + '</button>';
   });
   return h + '</div></div>';
 }
+function secQs(sec){ return sec.kind === 'p2' ? [sec.q] : sec.qs; }
+function secOfQ(n){ return SECTIONS.find(s => secQs(s).some(q => q.n === Number(n))); }
+function secDone(sec){ return secQs(sec).every(q => S.ans[q.n] !== undefined); }
+function isRevealed(sec){ return !!(S.revealed && S.revealed[sec.id]); }
+function ansBarHTML(sec){
+  if(isRevealed(sec)) return '<div class="ansBar"><span class="locked">🔒 已看解答，這段的答案不能再更改。</span></div>';
+  const done = secDone(sec);
+  return '<div class="ansBar"><button id="showAns"' + (done ? '' : ' disabled') + '>👀 看解答</button>' +
+    (done ? '' : '<span class="hint" id="ansHint">這段都答完就能看解答</span>') + '</div>';
+}
+function bindAnsBar(sec){
+  const b = document.getElementById('showAns');
+  if(b) b.onclick = () => { if(!secDone(sec)) return; S.revealed[sec.id] = true; save(); renderSection(sec, SECTIONS.indexOf(sec));
+    const el = document.getElementById('secAns'); if(el) el.scrollIntoView({behavior:'smooth', block:'start'}); };
+}
 function bindAnswers(){
   app.querySelectorAll('.opt[data-q]').forEach(b => b.onclick = () => {
+    const sec = secOfQ(b.dataset.q);
+    if(sec && isRevealed(sec)) return;
     S.ans[b.dataset.q] = Number(b.dataset.i); save();
     const box = b.parentElement;
     box.querySelectorAll('.opt').forEach(x => x.classList.remove('sel'));
     b.classList.add('sel');
     document.querySelector('.bar .small').textContent = '已答 ' + answered() + ' / ' + NQ;
     document.querySelector('.prog i').style.width = Math.round(answered()/NQ*100) + '%';
+    const sb = document.getElementById('showAns');
+    if(sb && sec){ const done = secDone(sec); sb.disabled = !done; const hint = document.getElementById('ansHint'); if(hint && done) hint.remove(); }
   });
 }
 
@@ -199,15 +223,18 @@ function renderSection(sec, i){
   let h = header(sec.kind === 'p2' ? '暖身 Part 2' : sec.title);
   if(sec.kind === 'p2'){
     h += '<div class="card"><span class="tag">暖身 ' + (i+1) + ' / 4 · Part 2 應答問題</span><span class="tag acc">口音：' + esc(sec.acc) + '</span>' +
-      '<p class="hint">聽一個問句或直述句，再聽三個回應，選出最合適的一個。畫面不顯示文字。</p>' + playerHTML(sec) + qHTML(sec.q, false) + '</div>';
+      '<p class="hint">聽一個問句或直述句，再聽三個回應，選出最合適的一個。畫面不顯示文字。</p>' + playerHTML(sec) + qHTML(sec.q, false, isRevealed(sec)) + ansBarHTML(sec) + '</div>' +
+      (isRevealed(sec) ? '<h2 class="ansHead" id="secAns">解答</h2>' + secReviewHTML(sec) : '');
   } else {
     h += '<div class="card"><span class="tag">' + (sec.part === 3 ? 'Part 3 簡短對話' : 'Part 4 簡短獨白') + '</span><span class="tag acc">口音：' + esc(sec.acc) + '</span>' +
       '<p class="hint">先快速看題目，聽的時候留意轉折詞，並在腦中記「誰／發生什麼事／接下來怎樣」。</p>' +
-      gfxHTML(sec.graphic) + playerHTML(sec) + sec.qs.map(q => qHTML(q, false)).join('') + '</div>';
+      gfxHTML(sec.graphic) + playerHTML(sec) + sec.qs.map(q => qHTML(q, false, isRevealed(sec))).join('') + ansBarHTML(sec) + '</div>' +
+      (isRevealed(sec) ? '<h2 class="ansHead" id="secAns">解答</h2>' + secReviewHTML(sec) : '');
   }
   h += navHTML(i);
   app.innerHTML = h;
-  bindPlayer(sec); bindAnswers(); bindNav();
+  bindPlayer(sec); bindAnswers(); bindAnsBar(sec); bindNav();
+  if(isRevealed(sec)) app.querySelectorAll('[data-play]').forEach(b => b.onclick = () => { stopAudio(); au.src = b.dataset.play; au.play(); });
 }
 
 function score(){ return DATA.questions.filter(q => S.ans[q.n] === q.a).length; }
@@ -252,7 +279,17 @@ function renderReview(){
   stopAudio();
   let h = header('檢討') + '<h1>檢討</h1><p class="meta">得分 ' + score() + ' / ' + NQ + '。每段都可以重播，邊聽邊對照逐字稿。</p>' +
     '<p class="legend"><span class="f">灰色＝寒暄、背景、重複（可以放過）</span><span class="k">黃色＝關鍵句（答案所在）</span><span>轉折詞會用粗體標出</span></p>';
-  SECTIONS.forEach(sec => {
+  SECTIONS.forEach(sec => { h += secReviewHTML(sec); });
+  h += '<div class="nav"><button data-go="result">← 回成績</button><button id="restart">重新練習</button></div>';
+  app.innerHTML = h;
+  bindNav();
+  app.querySelectorAll('[data-play]').forEach(b => b.onclick = () => { stopAudio(); au.src = b.dataset.play; au.play(); });
+  document.getElementById("restart").onclick = () => { if(confirm('要清除這次的作答，從頭開始嗎？')){ S = fresh(); S.started = Date.now(); S.screen = SECTIONS[0].id; save(); render(); window.scrollTo(0,0);} };
+}
+
+function secReviewHTML(sec){
+  let h = '';
+  {
     if(sec.kind === 'p2'){
       const q = sec.q;
       h += '<div class="card"><span class="tag">暖身 Part 2 · 第 ' + q.n + ' 題</span><span class="tag acc">口音：' + esc(sec.acc) + '</span>' +
@@ -268,12 +305,8 @@ function renderReview(){
         '<h3>逐字稿</h3><div class="tr">' + sec.lines.map(l => '<p class="' + l[2] + '">' + (sec.part === 3 ? '<span class="sp">' + (l[0] === 'W' ? 'Woman' : 'Man') + ':</span>' : '') + markSign(esc(l[1])) + '</p>').join('') + '</div>' +
         sec.qs.map(qReviewHTML).join('') + vocabHTML(sec.vocab) + '</div>';
     }
-  });
-  h += '<div class="nav"><button data-go="result">← 回成績</button><button id="restart">重新練習</button></div>';
-  app.innerHTML = h;
-  bindNav();
-  app.querySelectorAll('[data-play]').forEach(b => b.onclick = () => { stopAudio(); au.src = b.dataset.play; au.play(); });
-  document.getElementById("restart").onclick = () => { if(confirm('要清除這次的作答，從頭開始嗎？')){ S = fresh(); S.started = Date.now(); S.screen = SECTIONS[0].id; save(); render(); window.scrollTo(0,0);} };
+  }
+  return h;
 }
 function vocabHTML(v){ return '<h3>重點字彙</h3><div class="vocab">' + v.map(x => '<span><b>' + esc(x[0]) + '</b>　' + esc(x[1]) + '</span>').join('') + '</div>'; }
 function markSign(s){ return s.replace(/\b(But|but|However|however|Actually|actually|So|so)\b/g, '<b style="text-decoration:underline">$1</b>'); }

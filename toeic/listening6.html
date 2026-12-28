@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>仿多益聽力練習 6：週五 1/1（商務活動、招募與辦公室）</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1c1917;--muted:#57534e;--line:#d6d3d1;--accent:#0f4c81;--accent-soft:#e8f0f7;
+--ok:#166534;--ok-bg:#dcfce7;--bad:#b91c1c;--bad-bg:#fee2e2;--warn:#92400e;--warn-bg:#fef3c7;--focus:#1d4ed8;--key:#fef08a}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font:18px/1.55 "Segoe UI","Microsoft JhengHei","Noto Sans TC","PingFang TC",sans-serif}
+body{max-width:880px;margin:0 auto;padding:12px 14px 80px}
+h1{font-size:1.45rem;line-height:1.3;margin:0 0 6px} h2{font-size:1.2rem;margin:14px 0 8px} h3{font-size:1.05rem;margin:0 0 8px}
+a{color:var(--accent);font-weight:650;text-decoration:none} a:hover{text-decoration:underline}
+button{font:inherit;color:inherit;border:1.5px solid var(--line);border-radius:10px;background:#fff;padding:8px 14px;min-height:46px;cursor:pointer}
+button.primary{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.meta,.hint{color:var(--muted);font-size:.95rem;margin:0 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.bar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);margin:0 -14px 10px;padding:8px 14px}
+.bar .row{justify-content:space-between}
+.prog{height:8px;background:#e7e5e4;border-radius:99px;overflow:hidden;margin:6px 0 2px}.prog i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+.tag{display:inline-block;background:var(--accent-soft);color:var(--accent);font-size:.82rem;font-weight:700;border-radius:999px;padding:2px 10px;margin:0 4px 6px 0}
+.tag.acc{background:#f5f5f4;color:#44403c}
+.player{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--accent-soft);border-radius:12px;padding:10px 12px;margin:8px 0 12px}
+.player .st{font-weight:700;color:var(--accent)}
+.player .pb{flex:1 1 120px;height:8px;background:#fff;border-radius:99px;overflow:hidden}.player .pb i{display:block;height:100%;width:0;background:var(--accent)}
+.q{margin:14px 0 4px}
+.qs{font-weight:650;margin:0 0 6px}
+.qn{display:inline-block;min-width:2.2em;font-weight:800;color:var(--accent)}
+.opts{display:flex;flex-direction:column;gap:6px}
+.opts.inline{flex-direction:row}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;min-height:48px;padding:8px 12px}
+.opts.inline .opt{width:auto;min-width:84px;justify-content:center;font-weight:800;font-size:1.2rem}
+.opt .L{font-weight:800;color:var(--muted);min-width:1.6em}
+.opt.sel{border-color:var(--focus);background:var(--accent-soft)}.opt.sel .L{color:var(--focus)}
+.opt.right{border-color:var(--ok);background:var(--ok-bg)}.opt.wrong{border-color:var(--bad);background:var(--bad-bg)}
+table.gfx{border-collapse:collapse;margin:6px 0 10px;font-size:1rem;background:#fff;width:100%;max-width:520px}
+table.gfx caption{font-weight:700;text-align:left;padding:0 0 4px}
+table.gfx th,table.gfx td{border:1px solid #a8a29e;padding:6px 10px;text-align:left}table.gfx th{background:#e0e7ff}
+table.gfx td:first-child{font-weight:650}
+.metrics{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.metric{flex:1 1 130px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.metric b{display:block;font-size:1.7rem;line-height:1.2;font-variant-numeric:tabular-nums}
+.metric span{color:var(--muted);font-size:.85rem}
+.three{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:6px;align-items:stretch;margin:8px 0 12px}
+.three .bx{border-radius:12px;padding:10px;border:2px solid}
+.three .bx b{display:block;margin-bottom:4px}
+.three .ar{align-self:center;font-size:1.4rem;color:var(--muted)}
+.three .b1{background:#e0f2fe;border-color:#38bdf8}.three .b2{background:#fef3c7;border-color:#f59e0b}.three .b3{background:#dcfce7;border-color:#22c55e}
+@media (max-width:640px){.three{grid-template-columns:1fr}.three .ar{transform:rotate(90deg);justify-self:center}}
+.tr{background:#fafaf9;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;line-height:1.8}
+.tr p{margin:4px 0}
+.tr .sp{font-weight:800;color:var(--accent);margin-right:6px}
+.tr .f{color:#a8a29e}
+.tr .k{background:var(--key);border-radius:4px;padding:1px 3px}
+.legend span{display:inline-block;margin-right:12px;font-size:.9rem}
+.legend .f{color:#a8a29e}.legend .k{background:var(--key);border-radius:4px;padding:1px 4px}
+.why{border-radius:10px;padding:10px 12px;margin:8px 0;font-size:.97rem}
+.why.bad{background:var(--bad-bg)}.why.ok{background:var(--ok-bg)}.why.none{background:#f5f5f4}
+.why .verdict{font-weight:800}
+.ev{border-left:4px solid #eab308;background:#fffbeb;padding:6px 10px;margin:6px 0;border-radius:0 8px 8px 0}
+.para{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0}
+.para .s{background:#fff;border:1px solid var(--line);border-radius:8px;padding:2px 8px}
+.para .t{background:var(--ok-bg);border:1px solid #86efac;border-radius:8px;padding:2px 8px;font-weight:650}
+.vocab{display:flex;flex-wrap:wrap;gap:6px}.vocab span{background:#f5f5f4;border-radius:8px;padding:3px 8px;font-size:.95rem}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}
+.flow div{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:8px;text-align:center;font-size:.95rem}
+.flow b{display:block;color:var(--accent)}
+@media (max-width:640px){.flow{grid-template-columns:1fr 1fr}}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:16px}
+.small{font-size:.9rem;color:var(--muted)}
+.ansBar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 0;padding-top:12px;border-top:1px dashed var(--line)}
+.ansBar .hint{margin:0}
+.ansHead{margin:18px 0 0;font-size:1.15rem}
+.locked{font-size:.9rem;color:var(--muted)}
+.spd{display:inline-flex;align-items:center;gap:4px;font-size:.9rem;color:var(--muted);margin-left:4px}
+.spd button{min-height:38px;padding:4px 10px;border-radius:8px;font-weight:700}
+.spd button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.linkbox{border:2px solid #c4b5fd;background:#f5f3ff;border-radius:12px;padding:10px 12px;margin:10px 0}
+.linkbox h3{color:#5b21b6}
+.linkbox table{border-collapse:collapse;width:100%;font-size:.97rem}
+.linkbox td{border-top:1px solid #ddd6fe;padding:6px 6px;vertical-align:top}
+.linkbox td.ph{font-weight:750}
+.linkbox td.sd{color:#5b21b6;white-space:nowrap}
+@media (max-width:640px){.linkbox td.sd{white-space:normal}.linkbox table,.linkbox tbody,.linkbox tr,.linkbox td{display:block}.linkbox td{border-top:none;padding:2px 0}.linkbox tr{border-top:1px solid #ddd6fe;padding:6px 0;display:block}}
+</style>
+</head>
+<body>
+<div id="eg-nav" style="background:#1b1f3b;padding:8px 14px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;font:700 15px/1.4 system-ui,'Microsoft JhengHei',sans-serif"><a href="../index.html" style="color:#fbbf24;text-decoration:none">🎮 英文闖關</a><a href="../index.html#toeic" style="color:#93c5fd;text-decoration:none">📝 多益首頁</a></div>
+
+<div id="app"></div>
+<audio id="au" preload="auto"></audio>
+<script>
+const DATA = {"sections": [{"id": "p2_1", "kind": "p2", "audio": "listening6_assets/audio/p2_1.mp3", "dur": 21.85, "acc": "提問 加拿大／回應 美式", "q": {"n": 1, "part": 2, "stem": "", "qtext": "Would you like me to reserve a booth for our company at the job fair?", "spoken": ["Yes, please. The sooner, the better.", "The fair was very crowded.", "It's next to the entrance."], "opts": ["Yes, please. The sooner, the better.", "The fair was very crowded.", "It's next to the entrance."], "a": 0, "type": "應答", "ex": "Would you like me to …? 是提議幫忙。Yes, please. The sooner, the better.（好，越快越好）表示接受。The fair was very crowded 是評論；It's next to the entrance 回答 Where。"}, "vocab": [["job fair", "就業博覽會"], ["the sooner, the better", "越快越好"]], "link": [["Would you like me to reserve", "「伍-就-賴-咪-特-瑞澤」", "Would you 連成 wouldja，to 弱讀。"], ["at the job fair", "「阿-澤-佳-費」", "at 的 t 很輕，the 弱讀。"]]}, {"id": "p2_2", "kind": "p2", "audio": "listening6_assets/audio/p2_2.mp3", "dur": 21.25, "acc": "提問 美式／回應 澳洲", "q": {"n": 2, "part": 2, "stem": "", "qtext": "Could you tell me where the registration desk is?", "spoken": ["Registration closes at noon.", "It's just past the elevators, on your left.", "I registered online."], "opts": ["Registration closes at noon.", "It's just past the elevators, on your left.", "I registered online."], "a": 1, "type": "應答", "ex": "where 問地點 → It's just past the elevators, on your left.（就在電梯過去，左手邊）。Registration closes at noon 回答時間；registered 是同字陷阱。"}, "vocab": [["registration desk", "報到櫃檯"], ["elevator", "電梯"]], "link": [["Could you tell me", "「庫-就-特-咪」", "Could you 連成 couldja。"], ["where the registration desk is", "「威爾-澤-瑞吉-斯垂-慎」", "where the 連在一起，the 弱讀。"]]}, {"id": "p2_3", "kind": "p2", "audio": "listening6_assets/audio/p2_3.mp3", "dur": 22.52, "acc": "提問 英式／回應 加拿大", "q": {"n": 3, "part": 2, "stem": "", "qtext": "Why don't we invite the interns to the team lunch on Friday?", "spoken": ["The lunch menu looks delicious.", "They started their internship in June.", "That's a great idea. I'll ask them."], "opts": ["The lunch menu looks delicious.", "They started their internship in June.", "That's a great idea. I'll ask them."], "a": 2, "type": "應答", "ex": "Why don't we …? 是提議。That's a great idea. I'll ask them. 表示同意並願意去問他們。The lunch menu looks delicious 是評論；internship 是 interns 的同字陷阱。"}, "vocab": [["intern", "實習生"], ["invite", "邀請"]], "link": [["Why don't we invite", "「歪-東-威-因外」", "don't 的 t 幾乎聽不到。"], ["to the team lunch", "「特-澤-提姆-蘭區」", "to 弱讀，the 弱讀。"]]}, {"id": "p2_4", "kind": "p2", "audio": "listening6_assets/audio/p2_4.mp3", "dur": 19.78, "acc": "提問 澳洲／回應 英式", "q": {"n": 4, "part": 2, "stem": "", "qtext": "Has anyone picked up the name badges for the workshop?", "spoken": ["The workshop is on the fifth floor.", "Yes, Maria brought them in this morning.", "My name is on the list."], "opts": ["The workshop is on the fifth floor.", "Yes, Maria brought them in this morning.", "My name is on the list."], "a": 1, "type": "應答", "ex": "Has anyone …? 問是否有人做了某事 → Yes, Maria brought them in this morning.（有，Maria 今天早上拿來了）。The workshop is on the fifth floor 回答 Where；name 是同字陷阱。"}, "vocab": [["name badge", "名牌"], ["pick up", "領取"]], "link": [["Has anyone picked up", "「哈-賊-尼-萬-皮-克-搭」", "Has anyone 連音，picked up 連音。"], ["badges for the workshop", "「貝-吉-佛-澤」", "for 弱讀，the 弱讀。"]]}, {"id": "p2_5", "kind": "p2", "audio": "listening6_assets/audio/p2_5.mp3", "dur": 21.15, "acc": "提問 美式／回應 英式", "q": {"n": 5, "part": 2, "stem": "", "qtext": "Do you mind if I leave the job interviews a little early today?", "spoken": ["The interview went very well.", "I left my notes at home.", "No, that's fine. We've almost finished."], "opts": ["The interview went very well.", "I left my notes at home.", "No, that's fine. We've almost finished."], "a": 2, "type": "應答", "ex": "Do you mind if …? 是請求許可。No, that's fine.（不介意，沒問題）表示同意。The interview went very well 是評論；left 是 leave 的同字陷阱。"}, "vocab": [["interview", "面試"], ["leave early", "提早離開"]], "link": [["Do you mind if I leave", "「就-邁-滴-伐-離」", "Do you 連成 d'you，mind if I 連在一起。"], ["a little early", "「額-利-豆-額-立」", "little 的 t 在美式英語中常變成輕彈音，和 early 連在一起。"]]}, {"id": "p2_6", "kind": "p2", "audio": "listening6_assets/audio/p2_6.mp3", "dur": 18.97, "acc": "提問 英式／回應 美式", "q": {"n": 6, "part": 2, "stem": "", "qtext": "The new office chairs haven't arrived yet, have they?", "spoken": ["No, the supplier said they'll come next week.", "They're very comfortable.", "In the storage room."], "opts": ["No, the supplier said they'll come next week.", "They're very comfortable.", "In the storage room."], "a": 0, "type": "應答", "ex": "否定附加問句 haven't arrived yet, have they? 看事實回答：還沒到就答 No。No, the supplier said they'll come next week. 表示還沒到。They're very comfortable 是評論；In the storage room 回答 Where。"}, "vocab": [["supplier", "供應商"], ["storage room", "儲藏室"]], "link": [["haven't arrived yet", "「哈-問-特-額-賴-滴-葉」", "haven't 的 t 很輕，arrived 和 yet 連在一起。"], ["have they", "「哈-賊」", "have 弱讀，they 的 th 很輕。"]]}, {"id": "c1", "kind": "long", "part": 3, "title": "對話 1：展覽攤位布置延遲", "audio": "listening6_assets/audio/c1.mp3", "dur": 68.36, "acc": "女子 加拿大、男子 美式", "lines": [["W", "Hi, Peter. I just got back from the exhibition hall. Do you have a minute to talk?", "f"], ["M", "Sure, Anna. How is the setup for our booth going?", "f"], ["W", "Well, it's going slowly. The company that builds the booths is behind schedule.", "k"], ["M", "Oh, no. The exhibition opens tomorrow morning, doesn't it?", "n"], ["W", "Yes. They said the walls of our booth won't be finished until tonight, so we can't put up our posters yet.", "k"], ["M", "That's a problem. The posters are an important part of our display.", "n"], ["W", "I know. But the good news is that our product samples were delivered safely this morning.", "f"], ["M", "That's a relief. So, what can we do about the posters?", "n"], ["W", "Actually, I spoke with the organizer, and they said we can come in early tomorrow, at six thirty, to finish setting up.", "k"], ["M", "Okay. Then I'll meet you there at six thirty, and I'll bring the posters and the tape.", "k"]], "three": {"who": "負責展覽攤位的 Anna 和 Peter", "what": "搭建攤位的公司進度落後，攤位牆要到今晚才完成，海報還不能貼", "next": "主辦單位允許明天早上 6:30 提早進場布置；Peter 會帶海報和膠帶過去"}, "qs": [{"n": 7, "part": 3, "stem": "What problem are the speakers discussing?", "opts": ["A missing box of product samples", "A change in the exhibition dates", "A delay in setting up a booth", "A mistake on some posters"], "a": 2, "type": "主旨", "ex": "女子說搭建攤位的公司 behind schedule（進度落後），所以問題是攤位布置延遲。產品樣品已經安全送到（arrived safely）。", "ev": ["Well, it's going slowly. The company that builds the booths is behind schedule."], "para": [["behind schedule", "A delay in setting up a booth"]]}, {"n": 8, "part": 3, "stem": "Why can't the speakers put up their posters yet?", "opts": ["The booth walls are not finished.", "The posters have not been printed.", "The exhibition hall is closed.", "They forgot to bring tape."], "a": 0, "type": "細節", "ex": "the walls of our booth won't be finished until tonight（攤位的牆要到今晚才完成），所以還不能貼海報。", "ev": ["They said the walls of our booth won't be finished until tonight, so we can't put up our posters yet."], "para": [["the walls of our booth won't be finished", "The booth walls are not finished"]]}, {"n": 9, "part": 3, "stem": "What will the man bring tomorrow morning?", "opts": ["The product samples", "A new booth design", "The exhibition tickets", "The posters and the tape"], "a": 3, "type": "下一步", "ex": "男子說 I'll bring the posters and the tape（我會帶海報和膠帶）。", "ev": ["Okay. Then I'll meet you there at six thirty, and I'll bring the posters and the tape."], "para": [["I'll bring the posters and the tape", "The posters and the tape"]]}], "vocab": [["exhibition", "展覽"], ["booth", "攤位"], ["behind schedule", "進度落後"], ["poster", "海報"], ["set up", "布置、架設"]], "link": [["Do you have a minute to talk?", "「度-由-海-伐-咪尼-特-套」", "have a 連音，minute to 連音。"], ["behind schedule", "「比-孩-斯給久」", "behind 的 d 很輕。"], ["come in early", "「卡-咪-呢-立」", "come in 連音，in early 連音。"]]}, {"id": "c2", "kind": "long", "part": 3, "title": "對話 2：公司年度晚宴（搭配菜單）", "audio": "listening6_assets/audio/c2.mp3", "dur": 65.81, "acc": "男子 澳洲、女子 英式", "lines": [["M", "Hi, Laura. Have you finished planning the menu for the company dinner next month?", "f"], ["W", "Almost, David. I visited the Riverside Hotel yesterday and talked with their event manager.", "f"], ["M", "Oh, good. What did you decide?", "n"], ["W", "Well, I wanted to choose the salmon, because it's very popular. However, it's a bit over our budget.", "k"], ["M", "I see. And what about the roast beef?", "n"], ["W", "That's even more expensive. So, I decided on the grilled chicken. It's within our budget, and most people like it.", "k"], ["M", "That sounds good. Did you ask about vegetarian guests?", "n"], ["W", "Yes. The hotel said guests can choose the vegetable pasta instead, at no extra cost.", "k"], ["M", "Perfect. Would you like me to send the menu choices to all employees, so they can tell us if they need the vegetarian option?", "k"], ["W", "Yes, please. That would be very helpful.", "f"]], "three": {"who": "負責規劃公司晚宴的 Laura 和 David", "what": "鮭魚和烤牛肉超過預算，所以選了烤雞", "next": "素食者可以改選蔬菜義大利麵，不加價；David 會把菜單選擇寄給所有員工"}, "qs": [{"n": 10, "part": 3, "stem": "Why did the woman decide not to choose the salmon?", "opts": ["It is not popular with employees.", "It costs more than the budget allows.", "The hotel no longer offers it.", "It takes too long to prepare."], "a": 1, "type": "細節", "ex": "However 之後是重點：it's a bit over our budget（有點超出預算）。鮭魚其實很受歡迎（very popular），所以不是不受歡迎。", "ev": ["Well, I wanted to choose the salmon, because it's very popular. However, it's a bit over our budget."], "para": [["it's a bit over our budget", "costs more than the budget allows"]]}, {"n": 11, "part": 3, "stem": "Look at the menu options. Which menu did the woman choose for most guests?", "opts": ["Menu B", "Menu C", "Menu D", "Menu A"], "a": 3, "type": "圖表", "ex": "女子說 I decided on the grilled chicken（烤雞），菜單上 Menu A 是 Grilled Chicken。Menu C 蔬菜義大利麵是給素食者的選擇。", "ev": ["So, I decided on the grilled chicken. It's within our budget, and most people like it."], "para": [["grilled chicken", "Menu A"]]}, {"n": 12, "part": 3, "stem": "What does the hotel say about vegetarian guests?", "opts": ["They can choose a different dish at no extra cost.", "They must bring their own food.", "They will pay a higher price.", "They need to order a week in advance."], "a": 0, "type": "細節", "ex": "guests can choose the vegetable pasta instead, at no extra cost（可以改選蔬菜義大利麵，不加價）。", "ev": ["Yes. The hotel said guests can choose the vegetable pasta instead, at no extra cost."], "para": [["at no extra cost", "at no extra cost"]]}], "vocab": [["annual dinner", "年度晚宴"], ["budget", "預算"], ["vegetarian", "素食者"], ["at no extra cost", "不另收費"], ["decide on", "選定"]], "link": [["Have you finished", "「哈-由-非尼許」", "Have 弱讀，和 you 連在一起。"], ["a bit over our budget", "「額-比-豆-佛-阿-巴吉」", "bit over 連音，over our 連音。"], ["Would you like me to send", "「伍-就-賴-咪-特-森」", "Would you 連成 wouldja。"]], "graphic": {"caption": "Riverside Hotel — Annual Dinner Menu Options", "head": ["Menu", "Main Dish", "Price per Person"], "rows": [["A", "Grilled Chicken", "$35"], ["B", "Baked Salmon", "$42"], ["C", "Vegetable Pasta", "$30"], ["D", "Roast Beef", "$48"]]}}, {"id": "t1", "kind": "long", "part": 4, "title": "獨白 1：活動開場（求職工作坊）", "audio": "listening6_assets/audio/t1.mp3", "dur": 53.7, "acc": "澳洲", "lines": [["S", "Good morning, everyone, and welcome to our job search workshop. My name is Karen, and I'll be leading today's session.", "f"], ["S", "I know many of you are looking for your first job, or hoping to change careers, so I'm glad you could join us.", "f"], ["S", "Today, we'll focus on how to write a strong résumé and how to prepare for interviews.", "k"], ["S", "First, I'll give a short presentation, which should take about thirty minutes.", "k"], ["S", "After that, you'll work in pairs to practice answering common interview questions.", "k"], ["S", "Before we start, please make sure your mobile phones are turned off or set to silent.", "k"], ["S", "Also, there are copies of a sample résumé on the table by the door, so please take one as you leave.", "n"], ["S", "All right, let's begin.", "f"]], "three": {"who": "工作坊講師 Karen，對象是求職者", "what": "今天的主題是如何寫好履歷和準備面試", "next": "先做約 30 分鐘的簡報，然後兩人一組練習面試問題；離開時可以拿一份履歷範例"}, "qs": [{"n": 13, "part": 4, "stem": "What is the workshop mainly about?", "opts": ["Starting a new business", "Learning computer skills", "Preparing for a job search", "Planning a career fair"], "a": 2, "type": "主旨", "ex": "Today, we'll focus on how to write a strong résumé and how to prepare for interviews，也就是求職準備。", "ev": ["Today, we'll focus on how to write a strong résumé and how to prepare for interviews."], "para": [["write a strong résumé … prepare for interviews", "Preparing for a job search"]]}, {"n": 14, "part": 4, "stem": "What will participants do after the presentation?", "opts": ["Write a résumé on a computer", "Practice interview questions in pairs", "Meet with company managers", "Watch a video about careers"], "a": 1, "type": "細節", "ex": "After that, you'll work in pairs to practice answering common interview questions（兩人一組練習面試問題）。", "ev": ["After that, you'll work in pairs to practice answering common interview questions."], "para": [["work in pairs to practice answering common interview questions", "Practice interview questions in pairs"]]}, {"n": 15, "part": 4, "stem": "What are listeners asked to do before the session starts?", "opts": ["Silence their mobile phones", "Pick up a sample résumé", "Sign an attendance sheet", "Move to another room"], "a": 0, "type": "細節", "ex": "Before we start, please make sure your mobile phones are turned off or set to silent。履歷範例是離開時才拿（as you leave）。", "ev": ["Before we start, please make sure your mobile phones are turned off or set to silent."], "para": [["turned off or set to silent", "Silence their mobile phones"]]}], "vocab": [["résumé", "履歷"], ["career", "職業生涯"], ["in pairs", "兩人一組"], ["silent", "靜音"], ["participant", "參加者"]], "link": [["glad you could join us", "「格-賴-就-庫-揪」", "glad you 連音，could 的 d 很輕。"], ["work in pairs", "「沃-欽-佩茲」", "work in 連音。"], ["turned off or set to silent", "「特-嗯-多-佛-塞-特-特」", "turned off 連音，or 弱讀。"]]}, {"id": "t2", "kind": "long", "part": 4, "title": "獨白 2：辦公室廣播（停車場施工）", "audio": "listening6_assets/audio/t2.mp3", "dur": 52.94, "acc": "美式", "lines": [["S", "Attention, all staff. This is a reminder from the facilities department about the parking garage.", "f"], ["S", "As we mentioned in last week's e-mail, repairs to the garage will begin this Monday.", "k"], ["S", "During the repairs, the lower level of the garage will be closed for about two weeks.", "k"], ["S", "That means there will be fewer parking spaces than usual.", "n"], ["S", "However, the city has agreed to let our employees use the public parking lot across the street during this time.", "k"], ["S", "Please bring your employee ID card, because you'll need to show it to park there for free.", "k"], ["S", "I know this may be inconvenient for those of you who drive to work, and we appreciate your patience while the repairs are done.", "f"], ["S", "If you have any questions, please contact the facilities department. Thank you for your cooperation.", "f"]], "three": {"who": "設施部門，對象是全體員工", "what": "停車場從週一開始維修，下層關閉約兩週，車位變少", "next": "員工可以免費使用對街的公共停車場，但要出示員工識別證"}, "qs": [{"n": 16, "part": 4, "stem": "What is the announcement mainly about?", "opts": ["A new employee ID card", "Changes to office hours", "A street construction project", "Repairs to a parking garage"], "a": 3, "type": "主旨", "ex": "開頭說這是關於 parking garage 的提醒，接著說 repairs to the garage will begin this Monday。", "ev": ["This is a reminder from the facilities department about the parking garage.", "repairs to the garage will begin this Monday."], "para": [["repairs to the garage", "Repairs to a parking garage"]]}, {"n": 17, "part": 4, "stem": "Where can employees park during the repairs?", "opts": ["On the lower level of the garage", "In a public lot across the street", "In the company parking area behind the building", "At the train station"], "a": 1, "type": "細節", "ex": "However 之後：use the public parking lot across the street（對街的公共停車場）。下層關閉，所以不能停在 lower level。", "ev": ["However, the city has agreed to let our employees use the public parking lot across the street during this time."], "para": [["the public parking lot across the street", "a public lot across the street"]]}, {"n": 18, "part": 4, "stem": "What must employees show to park for free?", "opts": ["A parking ticket", "A copy of the e-mail", "An employee ID card", "A driver's license"], "a": 2, "type": "細節", "ex": "you'll need to show it（employee ID card）to park there for free。", "ev": ["Please bring your employee ID card, because you'll need to show it to park there for free."], "para": [["show it to park there for free", "An employee ID card"]]}], "vocab": [["facilities", "設施"], ["parking garage", "停車場（室內）"], ["repair", "維修"], ["cooperation", "合作"], ["reminder", "提醒"]], "link": [["mentioned in last week's e-mail", "「門-慎-丁-拉斯」", "mentioned in 連音。"], ["will be closed", "「威-比-克漏茲」", "will 弱讀，和 be 連在一起。"], ["need to show it", "「尼-特-秀-威」", "need to 連音，show it 連音。"]]}], "questions": [{"n": 1, "part": 2, "stem": "", "qtext": "Would you like me to reserve a booth for our company at the job fair?", "spoken": ["Yes, please. The sooner, the better.", "The fair was very crowded.", "It's next to the entrance."], "opts": ["Yes, please. The sooner, the better.", "The fair was very crowded.", "It's next to the entrance."], "a": 0, "type": "應答", "ex": "Would you like me to …? 是提議幫忙。Yes, please. The sooner, the better.（好，越快越好）表示接受。The fair was very crowded 是評論；It's next to the entrance 回答 Where。"}, {"n": 2, "part": 2, "stem": "", "qtext": "Could you tell me where the registration desk is?", "spoken": ["Registration closes at noon.", "It's just past the elevators, on your left.", "I registered online."], "opts": ["Registration closes at noon.", "It's just past the elevators, on your left.", "I registered online."], "a": 1, "type": "應答", "ex": "where 問地點 → It's just past the elevators, on your left.（就在電梯過去，左手邊）。Registration closes at noon 回答時間；registered 是同字陷阱。"}, {"n": 3, "part": 2, "stem": "", "qtext": "Why don't we invite the interns to the team lunch on Friday?", "spoken": ["The lunch menu looks delicious.", "They started their internship in June.", "That's a great idea. I'll ask them."], "opts": ["The lunch menu looks delicious.", "They started their internship in June.", "That's a great idea. I'll ask them."], "a": 2, "type": "應答", "ex": "Why don't we …? 是提議。That's a great idea. I'll ask them. 表示同意並願意去問他們。The lunch menu looks delicious 是評論；internship 是 interns 的同字陷阱。"}, {"n": 4, "part": 2, "stem": "", "qtext": "Has anyone picked up the name badges for the workshop?", "spoken": ["The workshop is on the fifth floor.", "Yes, Maria brought them in this morning.", "My name is on the list."], "opts": ["The workshop is on the fifth floor.", "Yes, Maria brought them in this morning.", "My name is on the list."], "a": 1, "type": "應答", "ex": "Has anyone …? 問是否有人做了某事 → Yes, Maria brought them in this morning.（有，Maria 今天早上拿來了）。The workshop is on the fifth floor 回答 Where；name 是同字陷阱。"}, {"n": 5, "part": 2, "stem": "", "qtext": "Do you mind if I leave the job interviews a little early today?", "spoken": ["The interview went very well.", "I left my notes at home.", "No, that's fine. We've almost finished."], "opts": ["The interview went very well.", "I left my notes at home.", "No, that's fine. We've almost finished."], "a": 2, "type": "應答", "ex": "Do you mind if …? 是請求許可。No, that's fine.（不介意，沒問題）表示同意。The interview went very well 是評論；left 是 leave 的同字陷阱。"}, {"n": 6, "part": 2, "stem": "", "qtext": "The new office chairs haven't arrived yet, have they?", "spoken": ["No, the supplier said they'll come next week.", "They're very comfortable.", "In the storage room."], "opts": ["No, the supplier said they'll come next week.", "They're very comfortable.", "In the storage room."], "a": 0, "type": "應答", "ex": "否定附加問句 haven't arrived yet, have they? 看事實回答：還沒到就答 No。No, the supplier said they'll come next week. 表示還沒到。They're very comfortable 是評論；In the storage room 回答 Where。"}, {"n": 7, "part": 3, "stem": "What problem are the speakers discussing?", "opts": ["A missing box of product samples", "A change in the exhibition dates", "A delay in setting up a booth", "A mistake on some posters"], "a": 2, "type": "主旨", "ex": "女子說搭建攤位的公司 behind schedule（進度落後），所以問題是攤位布置延遲。產品樣品已經安全送到（arrived safely）。", "ev": ["Well, it's going slowly. The company that builds the booths is behind schedule."], "para": [["behind schedule", "A delay in setting up a booth"]]}, {"n": 8, "part": 3, "stem": "Why can't the speakers put up their posters yet?", "opts": ["The booth walls are not finished.", "The posters have not been printed.", "The exhibition hall is closed.", "They forgot to bring tape."], "a": 0, "type": "細節", "ex": "the walls of our booth won't be finished until tonight（攤位的牆要到今晚才完成），所以還不能貼海報。", "ev": ["They said the walls of our booth won't be finished until tonight, so we can't put up our posters yet."], "para": [["the walls of our booth won't be finished", "The booth walls are not finished"]]}, {"n": 9, "part": 3, "stem": "What will the man bring tomorrow morning?", "opts": ["The product samples", "A new booth design", "The exhibition tickets", "The posters and the tape"], "a": 3, "type": "下一步", "ex": "男子說 I'll bring the posters and the tape（我會帶海報和膠帶）。", "ev": ["Okay. Then I'll meet you there at six thirty, and I'll bring the posters and the tape."], "para": [["I'll bring the posters and the tape", "The posters and the tape"]]}, {"n": 10, "part": 3, "stem": "Why did the woman decide not to choose the salmon?", "opts": ["It is not popular with employees.", "It costs more than the budget allows.", "The hotel no longer offers it.", "It takes too long to prepare."], "a": 1, "type": "細節", "ex": "However 之後是重點：it's a bit over our budget（有點超出預算）。鮭魚其實很受歡迎（very popular），所以不是不受歡迎。", "ev": ["Well, I wanted to choose the salmon, because it's very popular. However, it's a bit over our budget."], "para": [["it's a bit over our budget", "costs more than the budget allows"]]}, {"n": 11, "part": 3, "stem": "Look at the menu options. Which menu did the woman choose for most guests?", "opts": ["Menu B", "Menu C", "Menu D", "Menu A"], "a": 3, "type": "圖表", "ex": "女子說 I decided on the grilled chicken（烤雞），菜單上 Menu A 是 Grilled Chicken。Menu C 蔬菜義大利麵是給素食者的選擇。", "ev": ["So, I decided on the grilled chicken. It's within our budget, and most people like it."], "para": [["grilled chicken", "Menu A"]]}, {"n": 12, "part": 3, "stem": "What does the hotel say about vegetarian guests?", "opts": ["They can choose a different dish at no extra cost.", "They must bring their own food.", "They will pay a higher price.", "They need to order a week in advance."], "a": 0, "type": "細節", "ex": "guests can choose the vegetable pasta instead, at no extra cost（可以改選蔬菜義大利麵，不加價）。", "ev": ["Yes. The hotel said guests can choose the vegetable pasta instead, at no extra cost."], "para": [["at no extra cost", "at no extra cost"]]}, {"n": 13, "part": 4, "stem": "What is the workshop mainly about?", "opts": ["Starting a new business", "Learning computer skills", "Preparing for a job search", "Planning a career fair"], "a": 2, "type": "主旨", "ex": "Today, we'll focus on how to write a strong résumé and how to prepare for interviews，也就是求職準備。", "ev": ["Today, we'll focus on how to write a strong résumé and how to prepare for interviews."], "para": [["write a strong résumé … prepare for interviews", "Preparing for a job search"]]}, {"n": 14, "part": 4, "stem": "What will participants do after the presentation?", "opts": ["Write a résumé on a computer", "Practice interview questions in pairs", "Meet with company managers", "Watch a video about careers"], "a": 1, "type": "細節", "ex": "After that, you'll work in pairs to practice answering common interview questions（兩人一組練習面試問題）。", "ev": ["After that, you'll work in pairs to practice answering common interview questions."], "para": [["work in pairs to practice answering common interview questions", "Practice interview questions in pairs"]]}, {"n": 15, "part": 4, "stem": "What are listeners asked to do before the session starts?", "opts": ["Silence their mobile phones", "Pick up a sample résumé", "Sign an attendance sheet", "Move to another room"], "a": 0, "type": "細節", "ex": "Before we start, please make sure your mobile phones are turned off or set to silent。履歷範例是離開時才拿（as you leave）。", "ev": ["Before we start, please make sure your mobile phones are turned off or set to silent."], "para": [["turned off or set to silent", "Silence their mobile phones"]]}, {"n": 16, "part": 4, "stem": "What is the announcement mainly about?", "opts": ["A new employee ID card", "Changes to office hours", "A street construction project", "Repairs to a parking garage"], "a": 3, "type": "主旨", "ex": "開頭說這是關於 parking garage 的提醒，接著說 repairs to the garage will begin this Monday。", "ev": ["This is a reminder from the facilities department about the parking garage.", "repairs to the garage will begin this Monday."], "para": [["repairs to the garage", "Repairs to a parking garage"]]}, {"n": 17, "part": 4, "stem": "Where can employees park during the repairs?", "opts": ["On the lower level of the garage", "In a public lot across the street", "In the company parking area behind the building", "At the train station"], "a": 1, "type": "細節", "ex": "However 之後：use the public parking lot across the street（對街的公共停車場）。下層關閉，所以不能停在 lower level。", "ev": ["However, the city has agreed to let our employees use the public parking lot across the street during this time."], "para": [["the public parking lot across the street", "a public lot across the street"]]}, {"n": 18, "part": 4, "stem": "What must employees show to park for free?", "opts": ["A parking ticket", "A copy of the e-mail", "An employee ID card", "A driver's license"], "a": 2, "type": "細節", "ex": "you'll need to show it（employee ID card）to park there for free。", "ev": ["Please bring your employee ID card, because you'll need to show it to park there for free."], "para": [["show it to park there for free", "An employee ID card"]]}], "totalAudio": 366.3, "durations": {"p2_1.mp3": 21.85, "p2_2.mp3": 21.25, "p2_3.mp3": 22.52, "p2_4.mp3": 19.78, "p2_5.mp3": 21.15, "p2_6.mp3": 18.97, "c1.mp3": 68.36, "c2.mp3": 65.81, "t1.mp3": 53.7, "t2.mp3": 52.94}, "set": {"n": 6, "day": "週五 1/1", "title": "商務活動、招募與辦公室", "key": "toeic_listening6_v1"}};
+const KEY = "toeic_listening6_v1";
+const LET = ["A","B","C","D"];
+const app = document.getElementById("app");
+const au = document.getElementById("au");
+const SECTIONS = DATA.sections;           // [{id, kind, ...}]
+const NQ = DATA.questions.length;
+let S = load();
+function load(){ try{ const s = JSON.parse(localStorage.getItem(KEY)); if(s && s.v===1){ if(!s.revealed || typeof s.revealed !== "object") s.revealed = {}; return s; } }catch(e){} return fresh(); }
+function fresh(){ return {v:1, screen:"home", ans:{}, played:{}, replays:{}, submitted:false, started:null, finished:null, revealed:{}}; }
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
+function esc(s){ return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function answered(){ return DATA.questions.filter(q => S.ans[q.n] !== undefined).length; }
+function stopAudio(){ au.pause(); au.onended = null; au.ontimeupdate = null; }
+let RATE = 1;   // 練習用速度（重播、解答、檢討）；第一次播放固定 1x
+function speedHTML(){ return '<span class="spd">速度 <button type="button" data-rate="0.75"' + (RATE === 0.75 ? ' class="on"' : '') + '>0.75x</button><button type="button" data-rate="1"' + (RATE === 1 ? ' class="on"' : '') + '>1x</button></span>'; }
+function bindSpeed(){ app.querySelectorAll('.spd button[data-rate]').forEach(b => b.onclick = () => { RATE = Number(b.dataset.rate); au.playbackRate = RATE;
+  app.querySelectorAll('.spd button[data-rate]').forEach(x => x.classList.toggle('on', Number(x.dataset.rate) === RATE)); }); }
+function playAt(src, rate){ stopAudio(); au.src = src; au.playbackRate = rate; au.play(); }
+
+function header(title){
+  const idx = SECTIONS.findIndex(s => s.id === S.screen);
+  const pct = S.submitted ? 100 : Math.round(answered()/NQ*100);
+  return '<div class="bar"><div class="row"><a href="listening.html">← 回聽力練習列表</a><b>' + esc(title) + '</b><span class="small">已答 ' + answered() + ' / ' + NQ + '</span></div><div class="prog"><i style="width:' + pct + '%"></i></div></div>';
+}
+
+function playerHTML(sec){
+  const played = !!S.played[sec.id];
+  return '<div class="player" id="player"><button class="primary" id="playBtn"' + (played ? ' disabled' : '') + '>▶ 播放</button>' +
+    '<button id="replayBtn"' + (played ? '' : ' disabled') + '>🔁 再聽一次（練習用）</button>' + speedHTML() +
+    '<div class="pb"><i id="pb"></i></div><span class="st" id="pst">' + (played ? '已播放' : '只播一次，和考試一樣') + '</span></div>';
+}
+function bindPlayer(sec){
+  const playBtn = document.getElementById("playBtn"), replayBtn = document.getElementById("replayBtn");
+  const st = document.getElementById("pst"), pb = document.getElementById("pb");
+  function start(isReplay){
+    stopAudio();
+    au.src = sec.audio; au.currentTime = 0;
+    au.playbackRate = isReplay ? RATE : 1;
+    playBtn.disabled = true; replayBtn.disabled = true;
+    st.textContent = isReplay ? '重播中…' : '播放中…';
+    au.ontimeupdate = () => { if(au.duration) pb.style.width = (au.currentTime/au.duration*100) + '%'; };
+    au.onended = () => { S.played[sec.id] = true; if(isReplay) S.replays[sec.id] = (S.replays[sec.id]||0)+1; save();
+      pb.style.width = '100%'; st.textContent = '播放完畢' + (S.replays[sec.id] ? '（重播 ' + S.replays[sec.id] + ' 次）' : ''); replayBtn.disabled = false; };
+    const p = au.play();
+    if(p && p.catch) p.catch(() => { st.textContent = '無法播放，請再按一次'; if(!S.played[sec.id]) playBtn.disabled = false; else replayBtn.disabled = false; });
+  }
+  playBtn.onclick = () => start(false);
+  replayBtn.onclick = () => start(true);
+  bindSpeed();
+}
+
+function qHTML(q, review, locked){
+  const sel = S.ans[q.n];
+  let h = '<div class="q" id="q' + q.n + '"><p class="qs"><span class="qn">' + q.n + '.</span>' + (q.stem ? esc(q.stem) : '<span class="small">（題目只在錄音中，請選出最合適的回應）</span>') + '</p><div class="opts' + (q.stem ? '' : ' inline') + '">';
+  q.opts.forEach((o, i) => {
+    let cls = 'opt';
+    if(review || locked){ if(i === q.a) cls += ' right'; else if(i === sel) cls += ' wrong'; }
+    else if(i === sel) cls += ' sel';
+    h += '<button class="' + cls + '" data-q="' + q.n + '" data-i="' + i + '"' + ((review || locked) ? ' disabled' : '') + '><span class="L">(' + LET[i] + ')</span>' + (q.stem ? '<span>' + esc(o) + '</span>' : '') +
+      (locked && !q.stem ? '<span>' + (i === q.a ? '✔' : (i === sel ? '✘' : '')) + '</span>' : '') + '</button>';
+  });
+  return h + '</div></div>';
+}
+function secQs(sec){ return sec.kind === 'p2' ? [sec.q] : sec.qs; }
+function secOfQ(n){ return SECTIONS.find(s => secQs(s).some(q => q.n === Number(n))); }
+function secDone(sec){ return secQs(sec).every(q => S.ans[q.n] !== undefined); }
+function isRevealed(sec){ return !!(S.revealed && S.revealed[sec.id]); }
+function ansBarHTML(sec){
+  if(isRevealed(sec)) return '<div class="ansBar"><span class="locked">🔒 已看解答，這段的答案不能再更改。</span></div>';
+  const done = secDone(sec);
+  return '<div class="ansBar"><button id="showAns"' + (done ? '' : ' disabled') + '>👀 看解答</button>' +
+    (done ? '' : '<span class="hint" id="ansHint">這段都答完就能看解答</span>') + '</div>';
+}
+function bindAnsBar(sec){
+  const b = document.getElementById('showAns');
+  if(b) b.onclick = () => { if(!secDone(sec)) return; S.revealed[sec.id] = true; save(); renderSection(sec, SECTIONS.indexOf(sec));
+    const el = document.getElementById('secAns'); if(el) el.scrollIntoView({behavior:'smooth', block:'start'}); };
+}
+function bindAnswers(){
+  app.querySelectorAll('.opt[data-q]').forEach(b => b.onclick = () => {
+    const sec = secOfQ(b.dataset.q);
+    if(sec && isRevealed(sec)) return;
+    S.ans[b.dataset.q] = Number(b.dataset.i); save();
+    const box = b.parentElement;
+    box.querySelectorAll('.opt').forEach(x => x.classList.remove('sel'));
+    b.classList.add('sel');
+    document.querySelector('.bar .small').textContent = '已答 ' + answered() + ' / ' + NQ;
+    document.querySelector('.prog i').style.width = Math.round(answered()/NQ*100) + '%';
+    const sb = document.getElementById('showAns');
+    if(sb && sec){ const done = secDone(sec); sb.disabled = !done; const hint = document.getElementById('ansHint'); if(hint && done) hint.remove(); }
+  });
+}
+
+function gfxHTML(g){
+  if(!g) return '';
+  return '<table class="gfx"><caption>📊 ' + esc(g.caption) + '</caption><tr>' + g.head.map(h => '<th>' + esc(h) + '</th>').join('') + '</tr>' +
+    g.rows.map(r => '<tr>' + r.map(c => '<td>' + esc(c) + '</td>').join('') + '</tr>').join('') + '</table>';
+}
+
+function renderHome(){
+  stopAudio();
+  const has = S.started && !S.submitted;
+  let h = '<p><a href="listening.html">← 回聽力練習列表</a></p><h1>🎧 仿多益聽力練習 6：週五 1/1（商務活動、招募與辦公室）</h1>' +
+    '<p class="meta">約 15–20 分鐘 · 18 題 · 難度約 550–650 · 錄音共約 ' + Math.round(DATA.totalAudio/60*10)/10 + ' 分鐘</p>' +
+    '<div class="card"><h3>這次練習的重點：長段落不用每句都記</h3>' +
+    '<div class="flow"><div><b>① 開頭</b>誰在講、要講什麼</div><div><b>② 轉折詞</b>but / however / so / actually</div><div><b>③ 轉折後</b>真正的重點</div><div><b>④ 結尾</b>接下來要做什麼</div></div>' +
+    '<p>聽的時候在腦中只記三格：<b>誰</b>、<b>發生什麼事</b>、<b>接下來怎樣</b>。寒暄、重複和背景說明可以放過。</p></div>' +
+    '<div class="card"><h3>內容</h3><ul>' +
+    '<li>暖身：Part 2 應答問題 6 題（題目和選項都只在錄音中，畫面只有 A、B、C）</li>' +
+    '<li>Part 3 簡短對話 2 段，每段 3 題（第二段對話搭配課表）</li><li>Part 4 簡短獨白 2 段，每段 3 題</li></ul>' +
+    '<p class="small">口音：美式、英式、澳洲、加拿大。每段錄音預設只播一次，另有「再聽一次」按鈕可選擇使用。作答後會顯示逐字稿，灰色是廢話、黃色是關鍵句。</p></div>';
+  if(S.submitted) h += '<div class="card"><p>上次成績：<b>' + score() + ' / ' + NQ + '</b></p><div class="row"><button class="primary" id="goReview">看上次的檢討</button><button id="restart">重新練習</button></div></div>';
+  else if(has) h += '<div class="row"><button class="primary" id="cont">繼續上次的進度（已答 ' + answered() + ' 題）</button><button id="restart">從頭開始</button></div>';
+  else h += '<div class="row"><button class="primary" id="start">開始練習</button></div>';
+  app.innerHTML = h;
+  const go = id => { S.screen = id; save(); render(); window.scrollTo(0,0); };
+  const st = document.getElementById("start"); if(st) st.onclick = () => { S.started = Date.now(); go(SECTIONS[0].id); };
+  const ct = document.getElementById("cont"); if(ct) ct.onclick = () => go(S.lastSection || SECTIONS[0].id);
+  const gr = document.getElementById("goReview"); if(gr) gr.onclick = () => go("review");
+  const rs = document.getElementById("restart"); if(rs) rs.onclick = () => { if(confirm('要清除這次的作答，從頭開始嗎？')){ S = fresh(); S.started = Date.now(); save(); go(SECTIONS[0].id); } };
+}
+
+function navHTML(i){
+  const prev = i > 0 ? SECTIONS[i-1].id : 'home';
+  const last = i === SECTIONS.length - 1;
+  return '<div class="nav"><button data-go="' + prev + '">← 上一段</button>' +
+    (last ? '<button class="primary" data-go="submit">交卷看成績 →</button>' : '<button class="primary" data-go="' + SECTIONS[i+1].id + '">下一段 →</button>') + '</div>';
+}
+function bindNav(){
+  app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => {
+    const t = b.dataset.go; stopAudio();
+    if(t === 'submit'){
+      const un = NQ - answered();
+      if(un && !confirm('還有 ' + un + ' 題沒作答，確定要交卷嗎？')) return;
+      S.submitted = true; S.finished = Date.now(); S.screen = 'result';
+    } else S.screen = t;
+    save(); render(); window.scrollTo(0,0);
+  });
+}
+
+function renderSection(sec, i){
+  S.lastSection = sec.id; save();
+  let h = header(sec.kind === 'p2' ? '暖身 Part 2' : sec.title);
+  if(sec.kind === 'p2'){
+    h += '<div class="card"><span class="tag">暖身 ' + (i+1) + ' / ' + SECTIONS.filter(s => s.kind === 'p2').length + ' · Part 2 應答問題</span><span class="tag acc">口音：' + esc(sec.acc) + '</span>' +
+      '<p class="hint">聽一個問句或直述句，再聽三個回應，選出最合適的一個。畫面不顯示文字。</p>' + playerHTML(sec) + qHTML(sec.q, false, isRevealed(sec)) + ansBarHTML(sec) + '</div>' +
+      (isRevealed(sec) ? '<h2 class="ansHead" id="secAns">解答</h2>' + secReviewHTML(sec) : '');
+  } else {
+    h += '<div class="card"><span class="tag">' + (sec.part === 3 ? 'Part 3 簡短對話' : 'Part 4 簡短獨白') + '</span><span class="tag acc">口音：' + esc(sec.acc) + '</span>' +
+      '<p class="hint">先快速看題目，聽的時候留意轉折詞，並在腦中記「誰／發生什麼事／接下來怎樣」。</p>' +
+      gfxHTML(sec.graphic) + playerHTML(sec) + sec.qs.map(q => qHTML(q, false, isRevealed(sec))).join('') + ansBarHTML(sec) + '</div>' +
+      (isRevealed(sec) ? '<h2 class="ansHead" id="secAns">解答</h2>' + secReviewHTML(sec) : '');
+  }
+  h += navHTML(i);
+  app.innerHTML = h;
+  bindPlayer(sec); bindAnswers(); bindAnsBar(sec); bindNav();
+  if(isRevealed(sec)) app.querySelectorAll('[data-play]').forEach(b => b.onclick = () => playAt(b.dataset.play, RATE));
+  bindSpeed();
+}
+
+function score(){ return DATA.questions.filter(q => S.ans[q.n] === q.a).length; }
+function renderResult(){
+  stopAudio();
+  const sc = score();
+  const grp = (f) => { const qs = DATA.questions.filter(f); return qs.filter(q => S.ans[q.n] === q.a).length + ' / ' + qs.length; };
+  const types = {};
+  DATA.questions.forEach(q => { const t = q.type; types[t] = types[t] || [0,0]; types[t][1]++; if(S.ans[q.n] === q.a) types[t][0]++; });
+  const mins = S.started && S.finished ? Math.max(1, Math.round((S.finished - S.started)/60000)) : null;
+  let h = header('成績') + '<h1>成績</h1><div class="metrics"><div class="metric"><b>' + sc + ' / ' + NQ + '</b><span>總分</span></div>' +
+    '<div class="metric"><b>' + grp(q => q.part === 2) + '</b><span>Part 2 暖身</span></div>' +
+    '<div class="metric"><b>' + grp(q => q.part === 3) + '</b><span>Part 3 對話</span></div>' +
+    '<div class="metric"><b>' + grp(q => q.part === 4) + '</b><span>Part 4 獨白</span></div>' +
+    (mins ? '<div class="metric"><b>' + mins + ' 分</b><span>花費時間</span></div>' : '') + '</div>';
+  h += '<div class="card"><h3>依題型</h3><div class="row">' + Object.keys(types).map(t => '<span class="tag">' + esc(t) + '：' + types[t][0] + ' / ' + types[t][1] + '</span>').join('') + '</div>' +
+    '<p>' + (sc >= 14 ? '很棒！長段落的重點抓得很好。' : sc >= 10 ? '不錯，接下來看看錯的題目是漏了哪個轉折後的重點。' : '沒關係，重點是練習「過濾廢話」。到檢討頁看看灰色和黃色的句子差在哪裡。') + '</p>' +
+    '<div class="row"><button class="primary" data-go="review">看檢討（逐字稿＋三格整理）</button><button id="restart">重新練習</button></div></div>';
+  app.innerHTML = h;
+  bindNav();
+  document.getElementById("restart").onclick = () => { if(confirm('要清除這次的作答，從頭開始嗎？')){ S = fresh(); S.started = Date.now(); S.screen = SECTIONS[0].id; save(); render(); window.scrollTo(0,0);} };
+}
+
+function qReviewHTML(q){
+  const sel = S.ans[q.n];
+  const ok = sel === q.a;
+  let h = '<div class="q"><p class="qs"><span class="qn">' + q.n + '.</span>' + esc(q.stem || q.qtext) + ' <span class="tag">' + esc(q.type) + '</span></p>';
+  h += '<div class="opts' + (q.stem ? '' : '') + '">';
+  q.opts.forEach((o, i) => {
+    let cls = 'opt'; if(i === q.a) cls += ' right'; else if(i === sel) cls += ' wrong';
+    h += '<button class="' + cls + '" disabled><span class="L">(' + LET[i] + ')</span><span>' + esc(o) + (i === q.a ? ' ✔' : '') + (i === sel && i !== q.a ? ' ✘ 你的答案' : '') + '</span></button>';
+  });
+  h += '</div>';
+  h += '<div class="why ' + (sel === undefined ? 'none' : ok ? 'ok' : 'bad') + '"><span class="verdict">' + (sel === undefined ? '未作答' : ok ? '答對了' : '答錯了') + '</span>　正確答案：(' + LET[q.a] + ') ' + esc(q.opts[q.a]);
+  if(q.ev && q.ev.length) h += '<div style="margin-top:6px"><b>答案出自：</b>' + q.ev.map(e => '<div class="ev">“' + esc(e) + '”</div>').join('') + '</div>';
+  if(q.para && q.para.length) h += '<div><b>換句話說：</b>' + q.para.map(p => '<div class="para"><span class="s">🎧 ' + esc(p[0]) + '</span><span>→</span><span class="t">' + esc(p[1]) + '</span></div>').join('') + '</div>';
+  h += '<div>' + esc(q.ex) + '</div></div></div>';
+  return h;
+}
+
+function renderReview(){
+  stopAudio();
+  let h = header('檢討') + '<h1>檢討</h1><p class="meta">得分 ' + score() + ' / ' + NQ + '。每段都可以重播，邊聽邊對照逐字稿；重播可以切換 0.75x／1x。</p>' +
+    '<p class="legend"><span class="f">灰色＝寒暄、背景、重複（可以放過）</span><span class="k">黃色＝關鍵句（答案所在）</span><span>轉折詞會用粗體標出</span></p>';
+  SECTIONS.forEach(sec => { h += secReviewHTML(sec); });
+  h += '<div class="nav"><button data-go="result">← 回成績</button><button id="restart">重新練習</button></div>';
+  app.innerHTML = h;
+  bindNav();
+  app.querySelectorAll('[data-play]').forEach(b => b.onclick = () => playAt(b.dataset.play, RATE));
+  bindSpeed();
+  document.getElementById("restart").onclick = () => { if(confirm('要清除這次的作答，從頭開始嗎？')){ S = fresh(); S.started = Date.now(); S.screen = SECTIONS[0].id; save(); render(); window.scrollTo(0,0);} };
+}
+
+function secReviewHTML(sec){
+  let h = '';
+  {
+    if(sec.kind === 'p2'){
+      const q = sec.q;
+      h += '<div class="card"><span class="tag">暖身 Part 2 · 第 ' + q.n + ' 題</span><span class="tag acc">口音：' + esc(sec.acc) + '</span>' +
+        '<div class="row"><button data-play="' + esc(sec.audio) + '">▶ 重播錄音</button>' + speedHTML() + '</div>' +
+        '<div class="tr"><p><b>Q:</b> ' + esc(q.qtext) + '</p>' + q.spoken.map((t,i) => '<p>(' + LET[i] + ') ' + esc(t) + '</p>').join('') + '</div>' +
+        qReviewHTML(q) + vocabHTML(sec.vocab) + linkHTML(sec) + '</div>';
+    } else {
+      h += '<div class="card"><span class="tag">' + esc(sec.title) + '</span><span class="tag acc">口音：' + esc(sec.acc) + '</span>' +
+        '<div class="row"><button data-play="' + esc(sec.audio) + '">▶ 重播錄音</button>' + speedHTML() + '</div>' + gfxHTML(sec.graphic) +
+        '<h3>三格整理</h3><div class="three"><div class="bx b1"><b>👤 誰</b>' + esc(sec.three.who) + '</div><div class="ar">➜</div>' +
+        '<div class="bx b2"><b>⚡ 發生什麼事</b>' + esc(sec.three.what) + '</div><div class="ar">➜</div>' +
+        '<div class="bx b3"><b>➡ 接下來怎樣</b>' + esc(sec.three.next) + '</div></div>' +
+        '<h3>逐字稿</h3><div class="tr">' + sec.lines.map(l => '<p class="' + l[2] + '">' + (sec.part === 3 ? '<span class="sp">' + (l[0] === 'W' ? 'Woman' : 'Man') + ':</span>' : '') + markSign(esc(l[1])) + '</p>').join('') + '</div>' +
+        sec.qs.map(qReviewHTML).join('') + vocabHTML(sec.vocab) + linkHTML(sec) + '</div>';
+    }
+  }
+  return h;
+}
+function linkHTML(sec){ if(!sec.link || !sec.link.length) return '';
+  return '<div class="linkbox"><h3>🔗 連音重點</h3><table>' + sec.link.map(x => '<tr><td class="ph">' + esc(x[0]) + '</td><td class="sd">' + esc(x[1]) + '</td><td>' + esc(x[2]) + '</td></tr>').join('') + '</table>' +
+    '<p class="small" style="margin:6px 0 0">括號裡是接近的中文擬音，只用來抓感覺；可以按「▶ 重播錄音」並切到 0.75x 對照。</p></div>'; }
+function vocabHTML(v){ return '<h3>重點字彙</h3><div class="vocab">' + v.map(x => '<span><b>' + esc(x[0]) + '</b>　' + esc(x[1]) + '</span>').join('') + '</div>'; }
+function markSign(s){ return s.replace(/\b(But|but|However|however|Actually|actually|So|so)\b/g, '<b style="text-decoration:underline">$1</b>'); }
+
+function render(){
+  if(S.submitted && !['result','review','home'].includes(S.screen)) S.screen = 'result';
+  if(S.screen === 'home') return renderHome();
+  if(S.screen === 'result') return renderResult();
+  if(S.screen === 'review') return renderReview();
+  const i = SECTIONS.findIndex(s => s.id === S.screen);
+  if(i < 0){ S.screen = 'home'; return renderHome(); }
+  renderSection(SECTIONS[i], i);
+}
+render();
+</script>
+</body>
+</html>

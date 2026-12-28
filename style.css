@@ -291,6 +291,15 @@ main{max-width:1180px;margin:0 auto;padding:22px}
 .tcard.c5{background:linear-gradient(135deg,#0f766e,#22c55e)}
 .tbig{font-size:46px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.35))}
 .tcard b{display:block;font-size:19px}.tcard small{display:block;opacity:.9;margin-top:3px;font-size:13px;line-height:1.35}
+.tgroup{grid-column:1/-1;border-radius:20px;padding:16px;background:linear-gradient(135deg,#0f766e,#22c55e);color:#fff;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.tgHead{display:flex;align-items:center;gap:14px;margin-bottom:12px}.tgHead b{display:block;font-size:19px}.tgHead small{display:block;opacity:.9;margin-top:3px;font-size:13px;line-height:1.35}
+.tgList{display:grid;gap:8px}
+.tgl{position:relative;display:flex;align-items:center;gap:10px;padding:11px 14px;border-radius:14px;background:rgba(255,255,255,.16);color:#fff;text-decoration:none}
+.tgl:hover{background:rgba(255,255,255,.28)}.tgl span{font-size:22px}.tgl b{flex:1;font-size:16px;line-height:1.35}
+.tgl u{text-decoration:none;display:inline-block;background:rgba(0,0,0,.25);border-radius:99px;padding:1px 9px;font-size:12px;margin-right:7px;vertical-align:1px}
+.tgl i{font-style:normal;font-size:12px;opacity:.85}
+.tgl .tdot{position:static;margin-left:4px}
+.tgl.has .tdot{display:inline-block}
 .tdot{display:none;position:absolute;right:12px;top:10px;font-style:normal;font-size:12px;font-weight:800;background:rgba(0,0,0,.35);border-radius:99px;padding:2px 10px}
 .tcard.has .tdot{display:block}
 #homeFilters{margin:0 0 6px}

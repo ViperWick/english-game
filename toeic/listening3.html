@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>仿多益聽力練習 3：週二 12/29（商務旅行與辦公室）</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1c1917;--muted:#57534e;--line:#d6d3d1;--accent:#0f4c81;--accent-soft:#e8f0f7;
+--ok:#166534;--ok-bg:#dcfce7;--bad:#b91c1c;--bad-bg:#fee2e2;--warn:#92400e;--warn-bg:#fef3c7;--focus:#1d4ed8;--key:#fef08a}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font:18px/1.55 "Segoe UI","Microsoft JhengHei","Noto Sans TC","PingFang TC",sans-serif}
+body{max-width:880px;margin:0 auto;padding:12px 14px 80px}
+h1{font-size:1.45rem;line-height:1.3;margin:0 0 6px} h2{font-size:1.2rem;margin:14px 0 8px} h3{font-size:1.05rem;margin:0 0 8px}
+a{color:var(--accent);font-weight:650;text-decoration:none} a:hover{text-decoration:underline}
+button{font:inherit;color:inherit;border:1.5px solid var(--line);border-radius:10px;background:#fff;padding:8px 14px;min-height:46px;cursor:pointer}
+button.primary{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.meta,.hint{color:var(--muted);font-size:.95rem;margin:0 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.bar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);margin:0 -14px 10px;padding:8px 14px}
+.bar .row{justify-content:space-between}
+.prog{height:8px;background:#e7e5e4;border-radius:99px;overflow:hidden;margin:6px 0 2px}.prog i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+.tag{display:inline-block;background:var(--accent-soft);color:var(--accent);font-size:.82rem;font-weight:700;border-radius:999px;padding:2px 10px;margin:0 4px 6px 0}
+.tag.acc{background:#f5f5f4;color:#44403c}
+.player{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--accent-soft);border-radius:12px;padding:10px 12px;margin:8px 0 12px}
+.player .st{font-weight:700;color:var(--accent)}
+.player .pb{flex:1 1 120px;height:8px;background:#fff;border-radius:99px;overflow:hidden}.player .pb i{display:block;height:100%;width:0;background:var(--accent)}
+.q{margin:14px 0 4px}
+.qs{font-weight:650;margin:0 0 6px}
+.qn{display:inline-block;min-width:2.2em;font-weight:800;color:var(--accent)}
+.opts{display:flex;flex-direction:column;gap:6px}
+.opts.inline{flex-direction:row}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;min-height:48px;padding:8px 12px}
+.opts.inline .opt{width:auto;min-width:84px;justify-content:center;font-weight:800;font-size:1.2rem}
+.opt .L{font-weight:800;color:var(--muted);min-width:1.6em}
+.opt.sel{border-color:var(--focus);background:var(--accent-soft)}.opt.sel .L{color:var(--focus)}
+.opt.right{border-color:var(--ok);background:var(--ok-bg)}.opt.wrong{border-color:var(--bad);background:var(--bad-bg)}
+table.gfx{border-collapse:collapse;margin:6px 0 10px;font-size:1rem;background:#fff;width:100%;max-width:520px}
+table.gfx caption{font-weight:700;text-align:left;padding:0 0 4px}
+table.gfx th,table.gfx td{border:1px solid #a8a29e;padding:6px 10px;text-align:left}table.gfx th{background:#e0e7ff}
+table.gfx td:first-child{font-weight:650}
+.metrics{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.metric{flex:1 1 130px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.metric b{display:block;font-size:1.7rem;line-height:1.2;font-variant-numeric:tabular-nums}
+.metric span{color:var(--muted);font-size:.85rem}
+.three{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:6px;align-items:stretch;margin:8px 0 12px}
+.three .bx{border-radius:12px;padding:10px;border:2px solid}
+.three .bx b{display:block;margin-bottom:4px}
+.three .ar{align-self:center;font-size:1.4rem;color:var(--muted)}
+.three .b1{background:#e0f2fe;border-color:#38bdf8}.three .b2{background:#fef3c7;border-color:#f59e0b}.three .b3{background:#dcfce7;border-color:#22c55e}
+@media (max-width:640px){.three{grid-template-columns:1fr}.three .ar{transform:rotate(90deg);justify-self:center}}
+.tr{background:#fafaf9;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;line-height:1.8}
+.tr p{margin:4px 0}
+.tr .sp{font-weight:800;color:var(--accent);margin-right:6px}
+.tr .f{color:#a8a29e}
+.tr .k{background:var(--key);border-radius:4px;padding:1px 3px}
+.legend span{display:inline-block;margin-right:12px;font-size:.9rem}
+.legend .f{color:#a8a29e}.legend .k{background:var(--key);border-radius:4px;padding:1px 4px}
+.why{border-radius:10px;padding:10px 12px;margin:8px 0;font-size:.97rem}
+.why.bad{background:var(--bad-bg)}.why.ok{background:var(--ok-bg)}.why.none{background:#f5f5f4}
+.why .verdict{font-weight:800}
+.ev{border-left:4px solid #eab308;background:#fffbeb;padding:6px 10px;margin:6px 0;border-radius:0 8px 8px 0}
+.para{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0}
+.para .s{background:#fff;border:1px solid var(--line);border-radius:8px;padding:2px 8px}
+.para .t{background:var(--ok-bg);border:1px solid #86efac;border-radius:8px;padding:2px 8px;font-weight:650}
+.vocab{display:flex;flex-wrap:wrap;gap:6px}.vocab span{background:#f5f5f4;border-radius:8px;padding:3px 8px;font-size:.95rem}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}
+.flow div{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:8px;text-align:center;font-size:.95rem}
+.flow b{display:block;color:var(--accent)}
+@media (max-width:640px){.flow{grid-template-columns:1fr 1fr}}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:16px}
+.small{font-size:.9rem;color:var(--muted)}
+.ansBar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 0;padding-top:12px;border-top:1px dashed var(--line)}
+.ansBar .hint{margin:0}
+.ansHead{margin:18px 0 0;font-size:1.15rem}
+.locked{font-size:.9rem;color:var(--muted)}
+.spd{display:inline-flex;align-items:center;gap:4px;font-size:.9rem;color:var(--muted);margin-left:4px}
+.spd button{min-height:38px;padding:4px 10px;border-radius:8px;font-weight:700}
+.spd button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.linkbox{border:2px solid #c4b5fd;background:#f5f3ff;border-radius:12px;padding:10px 12px;margin:10px 0}
+.linkbox h3{color:#5b21b6}
+.linkbox table{border-collapse:collapse;width:100%;font-size:.97rem}
+.linkbox td{border-top:1px solid #ddd6fe;padding:6px 6px;vertical-align:top}
+.linkbox td.ph{font-weight:750}
+.linkbox td.sd{color:#5b21b6;white-space:nowrap}
+@media (max-width:640px){.linkbox td.sd{white-space:normal}.linkbox table,.linkbox tbody,.linkbox tr,.linkbox td{display:block}.linkbox td{border-top:none;padding:2px 0}.linkbox tr{border-top:1px solid #ddd6fe;padding:6px 0;display:block}}
+</style>
+</head>
+<body>
+<div id="eg-nav" style="background:#1b1f3b;padding:8px 14px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;font:700 15px/1.4 system-ui,'Microsoft JhengHei',sans-serif"><a href="../index.html" style="color:#fbbf24;text-decoration:none">🎮 英文闖關</a><a href="../index.html#toeic" style="color:#93c5fd;text-decoration:none">📝 多益首頁</a></div>
+
+<div id="app"></div>
+<audio id="au" preload="auto"></audio>
+<script>
+const DATA = {"sections": [{"id": "p2_1", "kind": "p2", "audio": "listening3_assets/audio/p2_1.mp3", "dur": 22.14, "acc": "提問 美式／回應 英式", "q": {"n": 1, "part": 2, "stem": "", "qtext": "Would you like me to print the boarding passes before we leave for the airport?", "spoken": ["Yes, please. That would save us some time.", "The printer is out of paper.", "At the boarding gate."], "opts": ["Yes, please. That would save us some time.", "The printer is out of paper.", "At the boarding gate."], "a": 0, "type": "應答", "ex": "Would you like me to …? 是提議幫忙。Yes, please 表示接受，並說這樣可以省時間。The printer is out of paper 只是在說印表機的狀況，沒有回答要不要；At the boarding gate 回答 Where。"}, "vocab": [["boarding pass", "登機證"], ["save time", "節省時間"]], "link": [["Would you like me to", "「伍就-賴-咪-特」", "Would you 常連成 wouldja，to 弱讀成 /tə/，整串聽起來很快。"], ["leave for the airport", "「離-佛-惹-艾爾波特」", "for 弱讀成 /fər/，the 弱讀，三個字黏在一起。"]]}, {"id": "p2_2", "kind": "p2", "audio": "listening3_assets/audio/p2_2.mp3", "dur": 21.51, "acc": "提問 澳洲／回應 加拿大", "q": {"n": 2, "part": 2, "stem": "", "qtext": "Could you forward me the hotel confirmation for next week's trip?", "spoken": ["The hotel is near the station.", "Sure, I'll send it to you right after this meeting.", "No, I haven't confirmed anything."], "opts": ["The hotel is near the station.", "Sure, I'll send it to you right after this meeting.", "No, I haven't confirmed anything."], "a": 1, "type": "應答", "ex": "Could you …? 是請求。Sure, I'll send it to you 表示答應轉寄。The hotel is near the station 只是描述飯店位置；confirm 的陷阱選項 No, I haven't confirmed anything 沒有回應請求。"}, "vocab": [["forward", "轉寄"], ["confirmation", "確認（信）"]], "link": [["Could you forward me", "「庫-就-佛沃-咪」", "Could you 連音成 couldja。"], ["send it to you", "「森-滴-特-由」", "send it 的 d 和 it 連在一起，to 弱讀。"]]}, {"id": "p2_3", "kind": "p2", "audio": "listening3_assets/audio/p2_3.mp3", "dur": 21.18, "acc": "提問 英式／回應 美式", "q": {"n": 3, "part": 2, "stem": "", "qtext": "Why don't we take the early train to Osaka instead of flying?", "spoken": ["The flight was delayed.", "I took the train last month.", "That's a good idea. It's cheaper, too."], "opts": ["The flight was delayed.", "I took the train last month.", "That's a good idea. It's cheaper, too."], "a": 2, "type": "應答", "ex": "Why don't we …? 是提議。That's a good idea 表示同意。The flight was delayed 和 I took the train last month 都沒有回應這個提議。"}, "vocab": [["instead of", "而不是"], ["delayed", "延誤的"]], "link": [["Why don't we", "「歪-東-威」", "don't 的 t 幾乎聽不到，三個字連成一串。"], ["instead of flying", "「因斯特-德-福萊映」", "instead of 的 d 和 of 連音，of 弱讀成 /ə/。"]]}, {"id": "p2_4", "kind": "p2", "audio": "listening3_assets/audio/p2_4.mp3", "dur": 22.28, "acc": "提問 加拿大／回應 澳洲", "q": {"n": 4, "part": 2, "stem": "", "qtext": "Shall I call a taxi to take us to the convention center?", "spoken": ["The convention starts on Monday.", "No, thanks. I've already booked one.", "It's about ten kilometers away."], "opts": ["The convention starts on Monday.", "No, thanks. I've already booked one.", "It's about ten kilometers away."], "a": 1, "type": "應答", "ex": "Shall I …? 是主動提議幫忙。No, thanks. I've already booked one. 表示不用了，因為已經訂好了。其他兩個選項分別在說會議日期和距離，沒有回答提議。"}, "vocab": [["convention center", "會議中心"], ["book", "預訂"]], "link": [["Shall I call", "「謝-賴-考」", "Shall I 連成 shall-I，聽起來像一個字。"], ["take us to", "「忒-克-瑟-特」", "take us 連音，to 弱讀。"]]}, {"id": "p2_5", "kind": "p2", "audio": "listening3_assets/audio/p2_5.mp3", "dur": 21.01, "acc": "提問 美式／回應 英式", "q": {"n": 5, "part": 2, "stem": "", "qtext": "Do you mind if I move our meeting to the afternoon?", "spoken": ["The meeting room is upstairs.", "Yes, I moved the files.", "Not at all. The afternoon is fine."], "opts": ["The meeting room is upstairs.", "Yes, I moved the files.", "Not at all. The afternoon is fine."], "a": 2, "type": "應答", "ex": "Do you mind if …? 是請求許可。Not at all（一點也不介意）表示同意。注意：回答 Do you mind 時，Yes 通常表示「介意」，所以要用 Not at all 或 No 表示同意。The meeting room is upstairs 答非所問；moved 是同字陷阱。"}, "vocab": [["Do you mind if", "你介意…嗎"], ["Not at all", "一點也不"]], "link": [["Do you mind if I", "「就-邁-滴-伐」", "Do you 連成 d'you，mind if 的 d 連到 if，if I 又連在一起。"], ["move our meeting", "「姆-伐-米-頂」", "move our 連音，our 弱讀。"]]}, {"id": "p2_6", "kind": "p2", "audio": "listening3_assets/audio/p2_6.mp3", "dur": 20.14, "acc": "提問 澳洲／回應 美式", "q": {"n": 6, "part": 2, "stem": "", "qtext": "Who's going to give the welcome speech at the sales conference?", "spoken": ["I think the regional director will.", "It was a very inspiring speech.", "In the main hall on the second floor."], "opts": ["I think the regional director will.", "It was a very inspiring speech.", "In the main hall on the second floor."], "a": 0, "type": "應答", "ex": "Who 問人 → the regional director（區域總監）。It was a very inspiring speech 是評論演講，沒有說誰；In the main hall 回答 Where。"}, "vocab": [["welcome speech", "歡迎致詞"], ["regional director", "區域總監"]], "link": [["Who's going to give", "「呼茲-告-呢-給」", "going to 常說成 gonna。"], ["at the sales conference", "「阿-特-瑟-塞歐茲」", "at 的 t 很輕，the 弱讀。"]]}, {"id": "c1", "kind": "long", "part": 3, "title": "對話 1：出差班機取消", "audio": "listening3_assets/audio/c1.mp3", "dur": 76.52, "acc": "女子 美式、男子 加拿大", "lines": [["W", "Hi, Marcus. Do you have a second? I just got an e-mail from the airline, and I wanted to talk to you about it.", "f"], ["M", "Sure, Linda. Is everything okay with our trip to the trade fair in Chicago?", "f"], ["W", "Well, not really. Our flight on Thursday morning has been canceled because of a problem with the plane.", "k"], ["M", "Oh, no. That's not good. The fair opens on Thursday afternoon, and we have to set up our booth before then.", "n"], ["W", "I know. So I called the airline, and they offered us seats on a flight Wednesday evening instead.", "k"], ["M", "Wednesday evening could work. But where would we stay? Our hotel reservation starts on Thursday.", "n"], ["W", "Actually, I already checked. The hotel has a room available on Wednesday night, at the same price.", "k"], ["M", "Great. Then let's take the earlier flight. Could you change the hotel reservation, too?", "k"], ["W", "Of course. I'll do that now, and then I'll send you the new flight details.", "k"], ["M", "Thanks, Linda. I'll let our sales manager know about the change.", "n"]], "three": {"who": "同事 Linda 和 Marcus", "what": "週四早上飛芝加哥的班機被取消，航空公司提供週三晚上的班機", "next": "改搭週三晚上的班機，飯店多住週三一晚；Linda 會改訂飯店並寄新的航班資料"}, "qs": [{"n": 7, "part": 3, "stem": "What problem are the speakers discussing?", "opts": ["A lost hotel reservation", "A missing trade fair ticket", "A canceled flight", "A delayed product shipment"], "a": 2, "type": "主旨", "ex": "女子開頭說 Our flight on Thursday morning has been canceled（週四早上的班機被取消了）。飯店訂房沒有遺失，只是要多訂一晚。", "ev": ["Our flight on Thursday morning has been canceled because of a problem with the plane."], "para": [["has been canceled", "a canceled flight"]]}, {"n": 8, "part": 3, "stem": "What does the airline offer the speakers?", "opts": ["Seats on an earlier flight", "A full refund for their tickets", "A free upgrade to business class", "A ride to the airport"], "a": 0, "type": "細節", "ex": "原本是週四早上，航空公司提供 Wednesday evening（週三晚上）的班機，也就是比較早的班機。", "ev": ["So I called the airline, and they offered us seats on a flight Wednesday evening instead."], "para": [["a flight Wednesday evening", "an earlier flight"]]}, {"n": 9, "part": 3, "stem": "What will the woman most likely do next?", "opts": ["Call the sales manager", "Pick up the new tickets at the airport", "Cancel the trip to the trade fair", "Change a hotel reservation"], "a": 3, "type": "下一步", "ex": "男子請女子改訂飯店，女子回答 Of course. I'll do that now。通知 sales manager 的是男子（I'll let our sales manager know）。", "ev": ["Great. Then let's take the earlier flight. Could you change the hotel reservation, too?", "Of course. I'll do that now, and then I'll send you the new flight details."], "para": [["I'll do that now", "change the hotel reservation"]]}], "vocab": [["trade fair", "商展"], ["canceled", "取消的"], ["instead", "作為替代"], ["reservation", "預約、訂位"], ["available", "有空的、可用的"]], "link": [["Do you have a second?", "「度-由-海-伐-塞肯」", "have a 連音，a 弱讀。"], ["talk to you about it", "「套-克-由-額-包-滴」", "talk to 的 k 很輕，about it 連音。"], ["Could you change", "「庫-就-千吉」", "Could you 連成 couldja。"]]}, {"id": "c2", "kind": "long", "part": 3, "title": "對話 2：飯店會議室設備（搭配價目表）", "audio": "listening3_assets/audio/c2.mp3", "dur": 73.06, "acc": "男子 英式、女子 澳洲", "lines": [["M", "Good afternoon. I'm calling from Brightwell Consulting. We booked your meeting room for a client workshop next Friday.", "f"], ["W", "Yes, I have your booking right here. How can I help you today?", "f"], ["M", "Well, we'd like to add some equipment. Our presenter wants to show slides, so we'll need a projector.", "k"], ["W", "Certainly. A projector is fifty dollars per day, as you can see on our price list.", "n"], ["M", "That's fine. Also, about thirty people will attend, and the room is quite large, so could we get a wireless microphone as well?", "k"], ["W", "Of course. That's thirty dollars per day. Would you like me to add anything else, such as the video conferencing kit?", "k"], ["M", "No, thank you. Everyone will be in the room, so we won't need that.", "n"], ["W", "All right. I'll add the projector and the microphone to your booking.", "k"], ["M", "Perfect. And could you e-mail me an updated invoice?", "k"], ["W", "Sure. You'll receive it within an hour.", "n"]], "three": {"who": "Brightwell Consulting 的男子和飯店人員", "what": "下週五的客戶工作坊需要加租設備：投影機和無線麥克風", "next": "飯店會把兩項設備加入訂房，並在一小時內寄更新後的發票"}, "qs": [{"n": 10, "part": 3, "stem": "Why is the man calling?", "opts": ["To book a hotel room for a client", "To reserve equipment for an event", "To ask about parking at the hotel", "To change the date of a workshop"], "a": 1, "type": "細節", "ex": "會議室已經訂好了（We booked your meeting room），男子打電話是要 add some equipment（加租設備）。", "ev": ["We booked your meeting room for a client workshop next Friday.", "Well, we'd like to add some equipment."], "para": [["add some equipment", "reserve equipment"]]}, {"n": 11, "part": 3, "stem": "Look at the price list. How much will the speakers pay in total for the equipment they choose?", "opts": ["$50", "$30", "$130", "$80"], "a": 3, "type": "圖表", "ex": "他們選了投影機（$50）和無線麥克風（$30），合計 $80。視訊會議設備（$80）被拒絕了（No, thank you），不要把它算進去，也不要選 $130。", "ev": ["Our presenter wants to show slides, so we'll need a projector.", "Also, about thirty people will attend, and the room is quite large, so could we get a wireless microphone as well?", "No, thank you. Everyone will be in the room, so we won't need that."], "para": [["projector $50 + wireless microphone $30", "$80"]]}, {"n": 12, "part": 3, "stem": "What does the woman say she will do within an hour?", "opts": ["Send an invoice", "Deliver the equipment", "Confirm the number of guests", "Call the presenter"], "a": 0, "type": "下一步", "ex": "男子請女子寄更新後的 invoice（發票），女子說 You'll receive it within an hour。", "ev": ["Perfect. And could you e-mail me an updated invoice?", "Sure. You'll receive it within an hour."], "para": [["You'll receive it within an hour", "send an invoice"]]}], "vocab": [["equipment", "設備"], ["projector", "投影機"], ["invoice", "發票"], ["attend", "出席"], ["price list", "價目表"]], "link": [["How can I help you", "「好-克-乃-侯-普-由」", "can I 連音，help you 聽起來像 helpya。"], ["Would you like me to add", "「伍-就-賴-咪-特-艾德」", "Would you 連成 wouldja，to 弱讀。"], ["could we get", "「庫-威-給」", "could 的 d 很輕，和 we 連在一起。"]], "graphic": {"caption": "Harbor View Hotel — Meeting Room Equipment", "head": ["Item", "Price per Day"], "rows": [["Projector", "$50"], ["Wireless Microphone", "$30"], ["Video Conferencing Kit", "$80"], ["Extra Chairs (each)", "$5"]]}}, {"id": "t1", "kind": "long", "part": 4, "title": "獨白 1：機場廣播（登機門變更）", "audio": "listening3_assets/audio/t1.mp3", "dur": 52.62, "acc": "美式", "lines": [["S", "Attention, passengers on Flight 218 to Vancouver, departing at four fifteen. This is an announcement about a change to your departure gate.", "k"], ["S", "We know many of you have been waiting here for a while, and we appreciate your patience.", "f"], ["S", "Your flight will now depart from Gate 32, not Gate 27.", "k"], ["S", "Gate 32 is in the north wing of the terminal, so please follow the signs toward the north wing.", "k"], ["S", "It takes about ten minutes to walk there, so please allow enough time.", "n"], ["S", "However, boarding will still begin at three forty-five, as printed on your boarding pass.", "k"], ["S", "If you need any help, our staff at the information desk near Gate 30 will be happy to assist you.", "n"], ["S", "Thank you for flying with us, and we wish you a pleasant journey.", "f"]], "three": {"who": "機場廣播員，對象是飛往溫哥華的 218 班機旅客", "what": "登機門從 27 號改到北翼的 32 號", "next": "跟著指標走到北翼（約 10 分鐘）；登機時間仍是 3:45"}, "qs": [{"n": 13, "part": 4, "stem": "What is the announcement mainly about?", "opts": ["A flight delay", "A lost boarding pass", "A change of departure gate", "A change of airline"], "a": 2, "type": "主旨", "ex": "開頭就說 This is an announcement about a change to your departure gate（登機門變更）。", "ev": ["This is an announcement about a change to your departure gate."], "para": [["a change to your departure gate", "a change of departure gate"]]}, {"n": 14, "part": 4, "stem": "Where is the new gate located?", "opts": ["Next to the information desk", "In the north wing", "On the second floor", "Near the baggage claim"], "a": 1, "type": "細節", "ex": "新的登機門是 Gate 32，位於 in the north wing of the terminal（航廈北翼）。", "ev": ["Gate 32 is in the north wing of the terminal, so please follow the signs toward the north wing."], "para": [["in the north wing of the terminal", "In the north wing"]]}, {"n": 15, "part": 4, "stem": "What does the speaker say about boarding?", "opts": ["It will start at the usual time.", "It will begin earlier than planned.", "It will be delayed by ten minutes.", "It has already finished."], "a": 0, "type": "細節", "ex": "However 之後是重點：boarding will still begin at three forty-five, as printed on your boarding pass，也就是照原本的時間開始。", "ev": ["However, boarding will still begin at three forty-five, as printed on your boarding pass."], "para": [["still begin at three forty-five, as printed", "start at the usual time"]]}], "vocab": [["departure gate", "登機門"], ["terminal", "航廈"], ["boarding", "登機"], ["patience", "耐心"], ["assist", "協助"]], "link": [["will now depart from", "「威-瑙-滴-趴-特-福潤」", "will 弱讀，from 弱讀成 /frəm/。"], ["follow the signs", "「法-漏-澤-賽茲」", "the 在子音前弱讀成 /ðə/。"], ["as printed on your boarding pass", "「額茲-普林-滴-當-約」", "printed on 連音，on 弱讀。"]]}, {"id": "t2", "kind": "long", "part": 4, "title": "獨白 2：語音留言（研討會資料）", "audio": "listening3_assets/audio/t2.mp3", "dur": 52.6, "acc": "英式", "lines": [["S", "Hello, Mr. Alvarez. This is Fiona from the marketing department. I hope you're doing well.", "f"], ["S", "I'm calling about the brochures for the business seminar you're organizing next month.", "k"], ["S", "The printing company just contacted us, and they said the brochures won't be ready until next Tuesday, because they ran out of the special paper we ordered.", "k"], ["S", "I know you wanted them by the end of this week, so I'm sorry about the delay.", "f"], ["S", "However, they promised to deliver them directly to your office on Tuesday afternoon.", "k"], ["S", "In the meantime, I can e-mail you a digital copy of the brochure, so you can share it with the speakers.", "k"], ["S", "Please call me back when you have a chance, and let me know if that works for you.", "n"], ["S", "Thanks, and have a nice day.", "f"]], "three": {"who": "行銷部的 Fiona 留言給 Alvarez 先生", "what": "研討會手冊因為印刷公司缺特殊紙張，要延到下週二才能完成", "next": "週二下午直接送到他的辦公室；Fiona 可以先寄電子檔給他"}, "qs": [{"n": 16, "part": 4, "stem": "Why are the brochures delayed?", "opts": ["The printing company is closed.", "The design was not approved.", "The delivery address was wrong.", "A type of paper is unavailable."], "a": 3, "type": "原因", "ex": "because 後面說明原因：they ran out of the special paper（特殊紙張用完了），也就是某種紙張沒有了。", "ev": ["they said the brochures won't be ready until next Tuesday, because they ran out of the special paper we ordered."], "para": [["ran out of the special paper", "A type of paper is unavailable"]]}, {"n": 17, "part": 4, "stem": "When will the brochures be delivered?", "opts": ["By the end of this week", "On Tuesday afternoon", "Next month", "Tomorrow morning"], "a": 1, "type": "細節", "ex": "However 之後：deliver them directly to your office on Tuesday afternoon。by the end of this week 是原本希望的時間。", "ev": ["However, they promised to deliver them directly to your office on Tuesday afternoon."], "para": [["on Tuesday afternoon", "On Tuesday afternoon"]]}, {"n": 18, "part": 4, "stem": "What does the speaker offer to do?", "opts": ["Pick up the brochures herself", "Call the printing company again", "E-mail a digital copy", "Change the seminar date"], "a": 2, "type": "細節", "ex": "In the meantime（在這段期間）I can e-mail you a digital copy of the brochure。", "ev": ["In the meantime, I can e-mail you a digital copy of the brochure, so you can share it with the speakers."], "para": [["e-mail you a digital copy", "E-mail a digital copy"]]}], "vocab": [["brochure", "手冊、小冊子"], ["seminar", "研討會"], ["delay", "延遲"], ["in the meantime", "在這段期間"], ["digital copy", "電子檔"]], "link": [["I'm calling about", "「安-考-林-額-包」", "calling about 連音，about 弱讀。"], ["ran out of the special paper", "「瑞-鬧-特-澤」", "ran out of 三個字連在一起，of 弱讀。"], ["let me know if", "「雷-咪-諾-威-夫」", "let me 聽起來像 lemme，know if 連音。"]]}], "questions": [{"n": 1, "part": 2, "stem": "", "qtext": "Would you like me to print the boarding passes before we leave for the airport?", "spoken": ["Yes, please. That would save us some time.", "The printer is out of paper.", "At the boarding gate."], "opts": ["Yes, please. That would save us some time.", "The printer is out of paper.", "At the boarding gate."], "a": 0, "type": "應答", "ex": "Would you like me to …? 是提議幫忙。Yes, please 表示接受，並說這樣可以省時間。The printer is out of paper 只是在說印表機的狀況，沒有回答要不要；At the boarding gate 回答 Where。"}, {"n": 2, "part": 2, "stem": "", "qtext": "Could you forward me the hotel confirmation for next week's trip?", "spoken": ["The hotel is near the station.", "Sure, I'll send it to you right after this meeting.", "No, I haven't confirmed anything."], "opts": ["The hotel is near the station.", "Sure, I'll send it to you right after this meeting.", "No, I haven't confirmed anything."], "a": 1, "type": "應答", "ex": "Could you …? 是請求。Sure, I'll send it to you 表示答應轉寄。The hotel is near the station 只是描述飯店位置；confirm 的陷阱選項 No, I haven't confirmed anything 沒有回應請求。"}, {"n": 3, "part": 2, "stem": "", "qtext": "Why don't we take the early train to Osaka instead of flying?", "spoken": ["The flight was delayed.", "I took the train last month.", "That's a good idea. It's cheaper, too."], "opts": ["The flight was delayed.", "I took the train last month.", "That's a good idea. It's cheaper, too."], "a": 2, "type": "應答", "ex": "Why don't we …? 是提議。That's a good idea 表示同意。The flight was delayed 和 I took the train last month 都沒有回應這個提議。"}, {"n": 4, "part": 2, "stem": "", "qtext": "Shall I call a taxi to take us to the convention center?", "spoken": ["The convention starts on Monday.", "No, thanks. I've already booked one.", "It's about ten kilometers away."], "opts": ["The convention starts on Monday.", "No, thanks. I've already booked one.", "It's about ten kilometers away."], "a": 1, "type": "應答", "ex": "Shall I …? 是主動提議幫忙。No, thanks. I've already booked one. 表示不用了，因為已經訂好了。其他兩個選項分別在說會議日期和距離，沒有回答提議。"}, {"n": 5, "part": 2, "stem": "", "qtext": "Do you mind if I move our meeting to the afternoon?", "spoken": ["The meeting room is upstairs.", "Yes, I moved the files.", "Not at all. The afternoon is fine."], "opts": ["The meeting room is upstairs.", "Yes, I moved the files.", "Not at all. The afternoon is fine."], "a": 2, "type": "應答", "ex": "Do you mind if …? 是請求許可。Not at all（一點也不介意）表示同意。注意：回答 Do you mind 時，Yes 通常表示「介意」，所以要用 Not at all 或 No 表示同意。The meeting room is upstairs 答非所問；moved 是同字陷阱。"}, {"n": 6, "part": 2, "stem": "", "qtext": "Who's going to give the welcome speech at the sales conference?", "spoken": ["I think the regional director will.", "It was a very inspiring speech.", "In the main hall on the second floor."], "opts": ["I think the regional director will.", "It was a very inspiring speech.", "In the main hall on the second floor."], "a": 0, "type": "應答", "ex": "Who 問人 → the regional director（區域總監）。It was a very inspiring speech 是評論演講，沒有說誰；In the main hall 回答 Where。"}, {"n": 7, "part": 3, "stem": "What problem are the speakers discussing?", "opts": ["A lost hotel reservation", "A missing trade fair ticket", "A canceled flight", "A delayed product shipment"], "a": 2, "type": "主旨", "ex": "女子開頭說 Our flight on Thursday morning has been canceled（週四早上的班機被取消了）。飯店訂房沒有遺失，只是要多訂一晚。", "ev": ["Our flight on Thursday morning has been canceled because of a problem with the plane."], "para": [["has been canceled", "a canceled flight"]]}, {"n": 8, "part": 3, "stem": "What does the airline offer the speakers?", "opts": ["Seats on an earlier flight", "A full refund for their tickets", "A free upgrade to business class", "A ride to the airport"], "a": 0, "type": "細節", "ex": "原本是週四早上，航空公司提供 Wednesday evening（週三晚上）的班機，也就是比較早的班機。", "ev": ["So I called the airline, and they offered us seats on a flight Wednesday evening instead."], "para": [["a flight Wednesday evening", "an earlier flight"]]}, {"n": 9, "part": 3, "stem": "What will the woman most likely do next?", "opts": ["Call the sales manager", "Pick up the new tickets at the airport", "Cancel the trip to the trade fair", "Change a hotel reservation"], "a": 3, "type": "下一步", "ex": "男子請女子改訂飯店，女子回答 Of course. I'll do that now。通知 sales manager 的是男子（I'll let our sales manager know）。", "ev": ["Great. Then let's take the earlier flight. Could you change the hotel reservation, too?", "Of course. I'll do that now, and then I'll send you the new flight details."], "para": [["I'll do that now", "change the hotel reservation"]]}, {"n": 10, "part": 3, "stem": "Why is the man calling?", "opts": ["To book a hotel room for a client", "To reserve equipment for an event", "To ask about parking at the hotel", "To change the date of a workshop"], "a": 1, "type": "細節", "ex": "會議室已經訂好了（We booked your meeting room），男子打電話是要 add some equipment（加租設備）。", "ev": ["We booked your meeting room for a client workshop next Friday.", "Well, we'd like to add some equipment."], "para": [["add some equipment", "reserve equipment"]]}, {"n": 11, "part": 3, "stem": "Look at the price list. How much will the speakers pay in total for the equipment they choose?", "opts": ["$50", "$30", "$130", "$80"], "a": 3, "type": "圖表", "ex": "他們選了投影機（$50）和無線麥克風（$30），合計 $80。視訊會議設備（$80）被拒絕了（No, thank you），不要把它算進去，也不要選 $130。", "ev": ["Our presenter wants to show slides, so we'll need a projector.", "Also, about thirty people will attend, and the room is quite large, so could we get a wireless microphone as well?", "No, thank you. Everyone will be in the room, so we won't need that."], "para": [["projector $50 + wireless microphone $30", "$80"]]}, {"n": 12, "part": 3, "stem": "What does the woman say she will do within an hour?", "opts": ["Send an invoice", "Deliver the equipment", "Confirm the number of guests", "Call the presenter"], "a": 0, "type": "下一步", "ex": "男子請女子寄更新後的 invoice（發票），女子說 You'll receive it within an hour。", "ev": ["Perfect. And could you e-mail me an updated invoice?", "Sure. You'll receive it within an hour."], "para": [["You'll receive it within an hour", "send an invoice"]]}, {"n": 13, "part": 4, "stem": "What is the announcement mainly about?", "opts": ["A flight delay", "A lost boarding pass", "A change of departure gate", "A change of airline"], "a": 2, "type": "主旨", "ex": "開頭就說 This is an announcement about a change to your departure gate（登機門變更）。", "ev": ["This is an announcement about a change to your departure gate."], "para": [["a change to your departure gate", "a change of departure gate"]]}, {"n": 14, "part": 4, "stem": "Where is the new gate located?", "opts": ["Next to the information desk", "In the north wing", "On the second floor", "Near the baggage claim"], "a": 1, "type": "細節", "ex": "新的登機門是 Gate 32，位於 in the north wing of the terminal（航廈北翼）。", "ev": ["Gate 32 is in the north wing of the terminal, so please follow the signs toward the north wing."], "para": [["in the north wing of the terminal", "In the north wing"]]}, {"n": 15, "part": 4, "stem": "What does the speaker say about boarding?", "opts": ["It will start at the usual time.", "It will begin earlier than planned.", "It will be delayed by ten minutes.", "It has already finished."], "a": 0, "type": "細節", "ex": "However 之後是重點：boarding will still begin at three forty-five, as printed on your boarding pass，也就是照原本的時間開始。", "ev": ["However, boarding will still begin at three forty-five, as printed on your boarding pass."], "para": [["still begin at three forty-five, as printed", "start at the usual time"]]}, {"n": 16, "part": 4, "stem": "Why are the brochures delayed?", "opts": ["The printing company is closed.", "The design was not approved.", "The delivery address was wrong.", "A type of paper is unavailable."], "a": 3, "type": "原因", "ex": "because 後面說明原因：they ran out of the special paper（特殊紙張用完了），也就是某種紙張沒有了。", "ev": ["they said the brochures won't be ready until next Tuesday, because they ran out of the special paper we ordered."], "para": [["ran out of the special paper", "A type of paper is unavailable"]]}, {"n": 17, "part": 4, "stem": "When will the brochures be delivered?", "opts": ["By the end of this week", "On Tuesday afternoon", "Next month", "Tomorrow morning"], "a": 1, "type": "細節", "ex": "However 之後：deliver them directly to your office on Tuesday afternoon。by the end of this week 是原本希望的時間。", "ev": ["However, they promised to deliver them directly to your office on Tuesday afternoon."], "para": [["on Tuesday afternoon", "On Tuesday afternoon"]]}, {"n": 18, "part": 4, "stem": "What does the speaker offer to do?", "opts": ["Pick up the brochures herself", "Call the printing company again", "E-mail a digital copy", "Change the seminar date"], "a": 2, "type": "細節", "ex": "In the meantime（在這段期間）I can e-mail you a digital copy of the brochure。", "ev": ["In the meantime, I can e-mail you a digital copy of the brochure, so you can share it with the speakers."], "para": [["e-mail you a digital copy", "E-mail a digital copy"]]}], "totalAudio": 383.1, "durations": {"p2_1.mp3": 22.14, "p2_2.mp3": 21.51, "p2_3.mp3": 21.18, "p2_4.mp3": 22.28, "p2_5.mp3": 21.01, "p2_6.mp3": 20.14, "c1.mp3": 76.52, "c2.mp3": 73.06, "t1.mp3": 52.62, "t2.mp3": 52.6}, "set": {"n": 3, "day": "週二 12/29", "title": "商務旅行與辦公室", "key": "toeic_listening3_v1"}};
+const KEY = "toeic_listening3_v1";
+const LET = ["A","B","C","D"];
+const app = document.getElementById("app");
+const au = document.getElementById("au");
+const SECTIONS = DATA.sections;           // [{id, kind, ...}]
+const NQ = DATA.questions.length;
+let S = load();
+function load(){ try{ const s = JSON.parse(localStorage.getItem(KEY)); if(s && s.v===1){ if(!s.revealed || typeof s.revealed !== "object") s.revealed = {}; return s; } }catch(e){} return fresh(); }
+function fresh(){ return {v:1, screen:"home", ans:{}, played:{}, replays:{}, submitted:false, started:null, finished:null, revealed:{}}; }
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
+function esc(s){ return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function answered(){ return DATA.questions.filter(q => S.ans[q.n] !== undefined).length; }
+function stopAudio(){ au.pause(); au.onended = null; au.ontimeupdate = null; }
+let RATE = 1;   // 練習用速度（重播、解答、檢討）；第一次播放固定 1x
+function speedHTML(){ return '<span class="spd">速度 <button type="button" data-rate="0.75"' + (RATE === 0.75 ? ' class="on"' : '') + '>0.75x</button><button type="button" data-rate="1"' + (RATE === 1 ? ' class="on"' : '') + '>1x</button></span>'; }
+function bindSpeed(){ app.querySelectorAll('.spd button[data-rate]').forEach(b => b.onclick = () => { RATE = Number(b.dataset.rate); au.playbackRate = RATE;
+  app.querySelectorAll('.spd button[data-rate]').forEach(x => x.classList.toggle('on', Number(x.dataset.rate) === RATE)); }); }
+function playAt(src, rate){ stopAudio(); au.src = src; au.playbackRate = rate; au.play(); }
+
+function header(title){
+  const idx = SECTIONS.findIndex(s => s.id === S.screen);
+  const pct = S.submitted ? 100 : Math.round(answered()/NQ*100);
+  return '<div class="bar"><div class="row"><a href="listening.html">← 回聽力練習列表</a><b>' + esc(title) + '</b><span class="small">已答 ' + answered() + ' / ' + NQ + '</span></div><div class="prog"><i style="width:' + pct + '%"></i></div></div>';
+}
+
+function playerHTML(sec){
+  const played = !!S.played[sec.id];
+  return '<div class="player" id="player"><button class="primary" id="playBtn"' + (played ? ' disabled' : '') + '>▶ 播放</button>' +
+    '<button id="replayBtn"' + (played ? '' : ' disabled') + '>🔁 再聽一次（練習用）</button>' + speedHTML() +
+    '<div class="pb"><i id="pb"></i></div><span class="st" id="pst">' + (played ? '已播放' : '只播一次，和考試一樣') + '</span></div>';
+}
+function bindPlayer(sec){
+  const playBtn = document.getElementById("playBtn"), replayBtn = document.getElementById("replayBtn");
+  const st = document.getElementById("pst"), pb = document.getElementById("pb");
+  function start(isReplay){
+    stopAudio();
+    au.src = sec.audio; au.currentTime = 0;
+    au.playbackRate = isReplay ? RATE : 1;
+    playBtn.disabled = true; replayBtn.disabled = true;
+    st.textContent = isReplay ? '重播中…' : '播放中…';
+    au.ontimeupdate = () => { if(au.duration) pb.style.width = (au.currentTime/au.duration*100) + '%'; };
+    au.onended = () => { S.played[sec.id] = true; if(isReplay) S.replays[sec.id] = (S.replays[sec.id]||0)+1; save();
+      pb.style.width = '100%'; st.textContent = '播放完畢' + (S.replays[sec.id] ? '（重播 ' + S.replays[sec.id] + ' 次）' : ''); replayBtn.disabled = false; };
+    const p = au.play();
+    if(p && p.catch) p.catch(() => { st.textContent = '無法播放，請再按一次'; if(!S.played[sec.id]) playBtn.disabled = false; else replayBtn.disabled = false; });
+  }
+  playBtn.onclick = () => start(false);
+  replayBtn.onclick = () => start(true);
+  bindSpeed();
+}
+
+function qHTML(q, review, locked){
+  const sel = S.ans[q.n];
+  let h = '<div class="q" id="q' + q.n + '"><p class="qs"><span class="qn">' + q.n + '.</span>' + (q.stem ? esc(q.stem) : '<span class="small">（題目只在錄音中，請選出最合適的回應）</span>') + '</p><div class="opts' + (q.stem ? '' : ' inline') + '">';
+  q.opts.forEach((o, i) => {
+    let cls = 'opt';
+    if(review || locked){ if(i === q.a) cls += ' right'; else if(i === sel) cls += ' wrong'; }
+    else if(i === sel) cls += ' sel';
+    h += '<button class="' + cls + '" data-q="' + q.n + '" data-i="' + i + '"' + ((review || locked) ? ' disabled' : '') + '><span class="L">(' + LET[i] + ')</span>' + (q.stem ? '<span>' + esc(o) + '</span>' : '') +
+      (locked && !q.stem ? '<span>' + (i === q.a ? '✔' : (i === sel ? '✘' : '')) + '</span>' : '') + '</button>';
+  });
+  return h + '</div></div>';
+}
+function secQs(sec){ return sec.kind === 'p2' ? [sec.q] : sec.qs; }
+function secOfQ(n){ return SECTIONS.find(s => secQs(s).some(q => q.n === Number(n))); }
+function secDone(sec){ return secQs(sec).every(q => S.ans[q.n] !== undefined); }
+function isRevealed(sec){ return !!(S.revealed && S.revealed[sec.id]); }
+function ansBarHTML(sec){
+  if(isRevealed(sec)) return '<div class="ansBar"><span class="locked">🔒 已看解答，這段的答案不能再更改。</span></div>';
+  const done = secDone(sec);
+  return '<div class="ansBar"><button id="showAns"' + (done ? '' : ' disabled') + '>👀 看解答</button>' +
+    (done ? '' : '<span class="hint" id="ansHint">這段都答完就能看解答</span>') + '</div>';
+}
+function bindAnsBar(sec){
+  const b = document.getElementById('showAns');
+  if(b) b.onclick = () => { if(!secDone(sec)) return; S.revealed[sec.id] = true; save(); renderSection(sec, SECTIONS.indexOf(sec));
+    const el = document.getElementById('secAns'); if(el) el.scrollIntoView({behavior:'smooth', block:'start'}); };
+}
+function bindAnswers(){
+  app.querySelectorAll('.opt[data-q]').forEach(b => b.onclick = () => {
+    const sec = secOfQ(b.dataset.q);
+    if(sec && isRevealed(sec)) return;
+    S.ans[b.dataset.q] = Number(b.dataset.i); save();
+    const box = b.parentElement;
+    box.querySelectorAll('.opt').forEach(x => x.classList.remove('sel'));
+    b.classList.add('sel');
+    document.querySelector('.bar .small').textContent = '已答 ' + answered() + ' / ' + NQ;
+    document.querySelector('.prog i').style.width = Math.round(answered()/NQ*100) + '%';
+    const sb = document.getElementById('showAns');
+    if(sb && sec){ const done = secDone(sec); sb.disabled = !done; const hint = document.getElementById('ansHint'); if(hint && done) hint.remove(); }
+  });
+}
+
+function gfxHTML(g){
+  if(!g) return '';
+  return '<table class="gfx"><caption>📊 ' + esc(g.caption) + '</caption><tr>' + g.head.map(h => '<th>' + esc(h) + '</th>').join('') + '</tr>' +
+    g.rows.map(r => '<tr>' + r.map(c => '<td>' + esc(c) + '</td>').join('') + '</tr>').join('') + '</table>';
+}
+
+function renderHome(){
+  stopAudio();
+  const has = S.started && !S.submitted;
+  let h = '<p><a href="listening.html">← 回聽力練習列表</a></p><h1>🎧 仿多益聽力練習 3：週二 12/29（商務旅行與辦公室）</h1>' +
+    '<p class="meta">約 15–20 分鐘 · 18 題 · 難度約 550–650 · 錄音共約 ' + Math.round(DATA.totalAudio/60*10)/10 + ' 分鐘</p>' +
+    '<div class="card"><h3>這次練習的重點：長段落不用每句都記</h3>' +
+    '<div class="flow"><div><b>① 開頭</b>誰在講、要講什麼</div><div><b>② 轉折詞</b>but / however / so / actually</div><div><b>③ 轉折後</b>真正的重點</div><div><b>④ 結尾</b>接下來要做什麼</div></div>' +
+    '<p>聽的時候在腦中只記三格：<b>誰</b>、<b>發生什麼事</b>、<b>接下來怎樣</b>。寒暄、重複和背景說明可以放過。</p></div>' +
+    '<div class="card"><h3>內容</h3><ul>' +
+    '<li>暖身：Part 2 應答問題 6 題（題目和選項都只在錄音中，畫面只有 A、B、C）</li>' +
+    '<li>Part 3 簡短對話 2 段，每段 3 題（第二段對話搭配課表）</li><li>Part 4 簡短獨白 2 段，每段 3 題</li></ul>' +
+    '<p class="small">口音：美式、英式、澳洲、加拿大。每段錄音預設只播一次，另有「再聽一次」按鈕可選擇使用。作答後會顯示逐字稿，灰色是廢話、黃色是關鍵句。</p></div>';
+  if(S.submitted) h += '<div class="card"><p>上次成績：<b>' + score() + ' / ' + NQ + '</b></p><div class="row"><button class="primary" id="goReview">看上次的檢討</button><button id="restart">重新練習</button></div></div>';
+  else if(has) h += '<div class="row"><button class="primary" id="cont">繼續上次的進度（已答 ' + answered() + ' 題）</button><button id="restart">從頭開始</button></div>';
+  else h += '<div class="row"><button class="primary" id="start">開始練習</button></div>';
+  app.innerHTML = h;
+  const go = id => { S.screen = id; save(); render(); window.scrollTo(0,0); };
+  const st = document.getElementById("start"); if(st) st.onclick = () => { S.started = Date.now(); go(SECTIONS[0].id); };
+  const ct = document.getElementById("cont"); if(ct) ct.onclick = () => go(S.lastSection || SECTIONS[0].id);
+  const gr = document.getElementById("goReview"); if(gr) gr.onclick = () => go("review");
+  const rs = document.getElementById("restart"); if(rs) rs.onclick = () => { if(confirm('要清除這次的作答，從頭開始嗎？')){ S = fresh(); S.started = Date.now(); save(); go(SECTIONS[0].id); } };
+}
+
+function navHTML(i){
+  const prev = i > 0 ? SECTIONS[i-1].id : 'home';
+  const last = i === SECTIONS.length - 1;
+  return '<div class="nav"><button data-go="' + prev + '">← 上一段</button>' +
+    (last ? '<button class="primary" data-go="submit">交卷看成績 →</button>' : '<button class="primary" data-go="' + SECTIONS[i+1].id + '">下一段 →</button>') + '</div>';
+}
+function bindNav(){
+  app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => {
+    const t = b.dataset.go; stopAudio();
+    if(t === 'submit'){
+      const un = NQ - answered();
+      if(un && !confirm('還有 ' + un + ' 題沒作答，確定要交卷嗎？')) return;
+      S.submitted = true; S.finished = Date.now(); S.screen = 'result';
+    } else S.screen = t;
+    save(); render(); window.scrollTo(0,0);
+  });
+}
+
+function renderSection(sec, i){
+  S.lastSection = sec.id; save();
+  let h = header(sec.kind === 'p2' ? '暖身 Part 2' : sec.title);
+  if(sec.kind === 'p2'){
+    h += '<div class="card"><span class="tag">暖身 ' + (i+1) + ' / ' + SECTIONS.filter(s => s.kind === 'p2').length + ' · Part 2 應答問題</span><span class="tag acc">口音：' + esc(sec.acc) + '</span>' +
+      '<p class="hint">聽一個問句或直述句，再聽三個回應，選出最合適的一個。畫面不顯示文字。</p>' + playerHTML(sec) + qHTML(sec.q, false, isRevealed(sec)) + ansBarHTML(sec) + '</div>' +
+      (isRevealed(sec) ? '<h2 class="ansHead" id="secAns">解答</h2>' + secReviewHTML(sec) : '');
+  } else {
+    h += '<div class="card"><span class="tag">' + (sec.part === 3 ? 'Part 3 簡短對話' : 'Part 4 簡短獨白') + '</span><span class="tag acc">口音：' + esc(sec.acc) + '</span>' +
+      '<p class="hint">先快速看題目，聽的時候留意轉折詞，並在腦中記「誰／發生什麼事／接下來怎樣」。</p>' +
+      gfxHTML(sec.graphic) + playerHTML(sec) + sec.qs.map(q => qHTML(q, false, isRevealed(sec))).join('') + ansBarHTML(sec) + '</div>' +
+      (isRevealed(sec) ? '<h2 class="ansHead" id="secAns">解答</h2>' + secReviewHTML(sec) : '');
+  }
+  h += navHTML(i);
+  app.innerHTML = h;
+  bindPlayer(sec); bindAnswers(); bindAnsBar(sec); bindNav();
+  if(isRevealed(sec)) app.querySelectorAll('[data-play]').forEach(b => b.onclick = () => playAt(b.dataset.play, RATE));
+  bindSpeed();
+}
+
+function score(){ return DATA.questions.filter(q => S.ans[q.n] === q.a).length; }
+function renderResult(){
+  stopAudio();
+  const sc = score();
+  const grp = (f) => { const qs = DATA.questions.filter(f); return qs.filter(q => S.ans[q.n] === q.a).length + ' / ' + qs.length; };
+  const types = {};
+  DATA.questions.forEach(q => { const t = q.type; types[t] = types[t] || [0,0]; types[t][1]++; if(S.ans[q.n] === q.a) types[t][0]++; });
+  const mins = S.started && S.finished ? Math.max(1, Math.round((S.finished - S.started)/60000)) : null;
+  let h = header('成績') + '<h1>成績</h1><div class="metrics"><div class="metric"><b>' + sc + ' / ' + NQ + '</b><span>總分</span></div>' +
+    '<div class="metric"><b>' + grp(q => q.part === 2) + '</b><span>Part 2 暖身</span></div>' +
+    '<div class="metric"><b>' + grp(q => q.part === 3) + '</b><span>Part 3 對話</span></div>' +
+    '<div class="metric"><b>' + grp(q => q.part === 4) + '</b><span>Part 4 獨白</span></div>' +
+    (mins ? '<div class="metric"><b>' + mins + ' 分</b><span>花費時間</span></div>' : '') + '</div>';
+  h += '<div class="card"><h3>依題型</h3><div class="row">' + Object.keys(types).map(t => '<span class="tag">' + esc(t) + '：' + types[t][0] + ' / ' + types[t][1] + '</span>').join('') + '</div>' +
+    '<p>' + (sc >= 14 ? '很棒！長段落的重點抓得很好。' : sc >= 10 ? '不錯，接下來看看錯的題目是漏了哪個轉折後的重點。' : '沒關係，重點是練習「過濾廢話」。到檢討頁看看灰色和黃色的句子差在哪裡。') + '</p>' +
+    '<div class="row"><button class="primary" data-go="review">看檢討（逐字稿＋三格整理）</button><button id="restart">重新練習</button></div></div>';
+  app.innerHTML = h;
+  bindNav();
+  document.getElementById("restart").onclick = () => { if(confirm('要清除這次的作答，從頭開始嗎？')){ S = fresh(); S.started = Date.now(); S.screen = SECTIONS[0].id; save(); render(); window.scrollTo(0,0);} };
+}
+
+function qReviewHTML(q){
+  const sel = S.ans[q.n];
+  const ok = sel === q.a;
+  let h = '<div class="q"><p class="qs"><span class="qn">' + q.n + '.</span>' + esc(q.stem || q.qtext) + ' <span class="tag">' + esc(q.type) + '</span></p>';
+  h += '<div class="opts' + (q.stem ? '' : '') + '">';
+  q.opts.forEach((o, i) => {
+    let cls = 'opt'; if(i === q.a) cls += ' right'; else if(i === sel) cls += ' wrong';
+    h += '<button class="' + cls + '" disabled><span class="L">(' + LET[i] + ')</span><span>' + esc(o) + (i === q.a ? ' ✔' : '') + (i === sel && i !== q.a ? ' ✘ 你的答案' : '') + '</span></button>';
+  });
+  h += '</div>';
+  h += '<div class="why ' + (sel === undefined ? 'none' : ok ? 'ok' : 'bad') + '"><span class="verdict">' + (sel === undefined ? '未作答' : ok ? '答對了' : '答錯了') + '</span>　正確答案：(' + LET[q.a] + ') ' + esc(q.opts[q.a]);
+  if(q.ev && q.ev.length) h += '<div style="margin-top:6px"><b>答案出自：</b>' + q.ev.map(e => '<div class="ev">“' + esc(e) + '”</div>').join('') + '</div>';
+  if(q.para && q.para.length) h += '<div><b>換句話說：</b>' + q.para.map(p => '<div class="para"><span class="s">🎧 ' + esc(p[0]) + '</span><span>→</span><span class="t">' + esc(p[1]) + '</span></div>').join('') + '</div>';
+  h += '<div>' + esc(q.ex) + '</div></div></div>';
+  return h;
+}
+
+function renderReview(){
+  stopAudio();
+  let h = header('檢討') + '<h1>檢討</h1><p class="meta">得分 ' + score() + ' / ' + NQ + '。每段都可以重播，邊聽邊對照逐字稿；重播可以切換 0.75x／1x。</p>' +
+    '<p class="legend"><span class="f">灰色＝寒暄、背景、重複（可以放過）</span><span class="k">黃色＝關鍵句（答案所在）</span><span>轉折詞會用粗體標出</span></p>';
+  SECTIONS.forEach(sec => { h += secReviewHTML(sec); });
+  h += '<div class="nav"><button data-go="result">← 回成績</button><button id="restart">重新練習</button></div>';
+  app.innerHTML = h;
+  bindNav();
+  app.querySelectorAll('[data-play]').forEach(b => b.onclick = () => playAt(b.dataset.play, RATE));
+  bindSpeed();
+  document.getElementById("restart").onclick = () => { if(confirm('要清除這次的作答，從頭開始嗎？')){ S = fresh(); S.started = Date.now(); S.screen = SECTIONS[0].id; save(); render(); window.scrollTo(0,0);} };
+}
+
+function secReviewHTML(sec){
+  let h = '';
+  {
+    if(sec.kind === 'p2'){
+      const q = sec.q;
+      h += '<div class="card"><span class="tag">暖身 Part 2 · 第 ' + q.n + ' 題</span><span class="tag acc">口音：' + esc(sec.acc) + '</span>' +
+        '<div class="row"><button data-play="' + esc(sec.audio) + '">▶ 重播錄音</button>' + speedHTML() + '</div>' +
+        '<div class="tr"><p><b>Q:</b> ' + esc(q.qtext) + '</p>' + q.spoken.map((t,i) => '<p>(' + LET[i] + ') ' + esc(t) + '</p>').join('') + '</div>' +
+        qReviewHTML(q) + vocabHTML(sec.vocab) + linkHTML(sec) + '</div>';
+    } else {
+      h += '<div class="card"><span class="tag">' + esc(sec.title) + '</span><span class="tag acc">口音：' + esc(sec.acc) + '</span>' +
+        '<div class="row"><button data-play="' + esc(sec.audio) + '">▶ 重播錄音</button>' + speedHTML() + '</div>' + gfxHTML(sec.graphic) +
+        '<h3>三格整理</h3><div class="three"><div class="bx b1"><b>👤 誰</b>' + esc(sec.three.who) + '</div><div class="ar">➜</div>' +
+        '<div class="bx b2"><b>⚡ 發生什麼事</b>' + esc(sec.three.what) + '</div><div class="ar">➜</div>' +
+        '<div class="bx b3"><b>➡ 接下來怎樣</b>' + esc(sec.three.next) + '</div></div>' +
+        '<h3>逐字稿</h3><div class="tr">' + sec.lines.map(l => '<p class="' + l[2] + '">' + (sec.part === 3 ? '<span class="sp">' + (l[0] === 'W' ? 'Woman' : 'Man') + ':</span>' : '') + markSign(esc(l[1])) + '</p>').join('') + '</div>' +
+        sec.qs.map(qReviewHTML).join('') + vocabHTML(sec.vocab) + linkHTML(sec) + '</div>';
+    }
+  }
+  return h;
+}
+function linkHTML(sec){ if(!sec.link || !sec.link.length) return '';
+  return '<div class="linkbox"><h3>🔗 連音重點</h3><table>' + sec.link.map(x => '<tr><td class="ph">' + esc(x[0]) + '</td><td class="sd">' + esc(x[1]) + '</td><td>' + esc(x[2]) + '</td></tr>').join('') + '</table>' +
+    '<p class="small" style="margin:6px 0 0">括號裡是接近的中文擬音，只用來抓感覺；可以按「▶ 重播錄音」並切到 0.75x 對照。</p></div>'; }
+function vocabHTML(v){ return '<h3>重點字彙</h3><div class="vocab">' + v.map(x => '<span><b>' + esc(x[0]) + '</b>　' + esc(x[1]) + '</span>').join('') + '</div>'; }
+function markSign(s){ return s.replace(/\b(But|but|However|however|Actually|actually|So|so)\b/g, '<b style="text-decoration:underline">$1</b>'); }
+
+function render(){
+  if(S.submitted && !['result','review','home'].includes(S.screen)) S.screen = 'result';
+  if(S.screen === 'home') return renderHome();
+  if(S.screen === 'result') return renderResult();
+  if(S.screen === 'review') return renderReview();
+  const i = SECTIONS.findIndex(s => s.id === S.screen);
+  if(i < 0){ S.screen = 'home'; return renderHome(); }
+  renderSection(SECTIONS[i], i);
+}
+render();
+</script>
+</body>
+</html>

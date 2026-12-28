@@ -191,11 +191,12 @@ function drawHome() {
 }
 
 /* 首頁「多益練習」快捷：有進度的頁面打一個點（同一個網址底下的 localStorage） */
-const TOEIC_KEYS = { "toeic/index.html": "toeic-practice-local-v1", "toeic/plan.html": "toeic-retake-plan-v1", "toeic/week1.html": "toeic-week1-v1", "toeic/mock1.html": "toeic-mock1-v1", "toeic/listening2.html": "toeic_listening2_v1" };
+const TOEIC_KEYS = { "toeic/index.html": "toeic-practice-local-v1", "toeic/plan.html": "toeic-retake-plan-v1", "toeic/week1.html": "toeic-week1-v1", "toeic/mock1.html": "toeic-mock1-v1", "toeic/listening2.html": "toeic_listening2_v1", "toeic/listening3.html": "toeic_listening3_v1", "toeic/listening4.html": "toeic_listening4_v1", "toeic/listening5.html": "toeic_listening5_v1", "toeic/listening6.html": "toeic_listening6_v1" };
+const LISTEN_KEYS = ["toeic_listening2_v1", "toeic_listening3_v1", "toeic_listening4_v1", "toeic_listening5_v1", "toeic_listening6_v1"];
 function quickToeicStatus() {
   document.querySelectorAll("[data-tk]").forEach(a => {
     let has = false;
-    try { has = !!localStorage.getItem(TOEIC_KEYS[a.dataset.tk]); } catch (e) {}
+    try { has = a.dataset.tk === "listening" ? LISTEN_KEYS.some(k => !!localStorage.getItem(k)) : !!localStorage.getItem(TOEIC_KEYS[a.dataset.tk]); } catch (e) {}
     a.classList.toggle("has", has);
   });
 }

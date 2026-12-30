@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-30-aristotle-finding-the-middle",
+ "title": "How Brave Is Brave Enough?",
+ "title_zh": "要多勇敢才算剛好？",
+ "topic": "哲學",
+ "voice": "en-US-GuyNeural",
+ "date": "2026-12-30",
+ "tags": [
+  "aristotle",
+  "virtue",
+  "courage"
+ ],
+ "paragraphs": [
+  {
+   "en": "Two friends are standing beside a river after a heavy storm. They hear someone in the water calling for help. One friend immediately jumps into the fast water without thinking. The other friend steps backward and says there is nothing they can do. A third person arrives, calls for emergency help, and throws the person in the water a rope. Which response is the best example of courage?",
+   "zh": "一場大暴風雨過後，兩個朋友站在河邊。他們聽到水裡有人呼救。一個朋友想也沒想就立刻跳進湍急的河水裡。另一個朋友往後退，說他們無能為力。第三個人到了，呼叫緊急救援，並把一條繩子拋給水中的人。哪一種反應最能代表勇敢？",
+   "start": 3.69
+  },
+  {
+   "en": "More than two thousand years ago, the ancient Greek philosopher Aristotle thought about questions like this. He believed that many good qualities of character lie between two extremes. This idea is often called the golden mean.",
+   "zh": "兩千多年前，古希臘哲學家亞里斯多德思考過這類問題。他認為，許多良好的品格特質位於兩個極端之間。這個概念常被稱為中庸。",
+   "start": 31.08
+  },
+  {
+   "en": "Consider courage again. At one extreme is cowardice, when fear stops a person from doing what is right. At the other extreme is recklessness, when a person ignores serious danger without a good reason. Courage is not the complete absence of fear. A courageous person may feel afraid and still choose a sensible action.",
+   "zh": "再想想勇敢。一個極端是懦弱，恐懼阻止一個人做正確的事。另一個極端是魯莽，一個人毫無充分理由地忽視嚴重危險。勇敢並不是完全沒有恐懼。勇敢的人可能會害怕，但仍選擇明智的行動。",
+   "start": 47.11
+  },
+  {
+   "en": "The same pattern can be seen in generosity. Someone who never shares anything may be considered selfish. Someone who gives away everything, including money needed for food and rent, may create problems for themselves and their family. Generosity means giving in a way that is appropriate to the situation.",
+   "zh": "慷慨也有同樣的模式。從不分享任何東西的人可能被認為很自私。把所有東西都送出去的人，包括需要用來買食物和付房租的錢，可能會給自己和家人帶來問題。慷慨是以適合當時情況的方式給予。",
+   "start": 70.61
+  },
+  {
+   "en": "Aristotle did not mean that every answer is an exact mathematical middle. The right point depends on the person and the circumstances. Food is a simple example. The amount that suits a growing child is different from the amount that suits an adult athlete. Finding the middle requires judgment.",
+   "zh": "亞里斯多德並不是說每個答案都剛好位於數學上的正中間。適當的位置取決於個人和當時的情況。食物是個簡單的例子。適合發育中孩童的份量，和適合成年運動員的份量不同。找到中間點需要判斷力。",
+   "start": 92.14
+  },
+  {
+   "en": "Everyday conversations offer many opportunities to practice this kind of judgment. Suppose a friend asks you about a song they wrote. If the song needs improvement, being completely silent may not help them, while laughing at it would be cruel. You could mention something you genuinely liked and then suggest one specific change. The kind and honest response lies somewhere between those extremes.",
+   "zh": "日常對話提供許多練習這種判斷力的機會。假設一位朋友問你對他們寫的歌有什麼看法。如果這首歌需要改進，完全沉默可能幫不上忙，而嘲笑它又太殘酷了。你可以提到一個你真心喜歡的地方，再建議一項具體的修改。親切又誠實的回應，就位於這兩個極端之間。",
+   "start": 114.18
+  },
+  {
+   "en": "He also believed that good character develops through practice. A musician becomes better by playing music, and people become more honest or more patient by acting honestly and patiently again and again. Over time, these actions become habits.",
+   "zh": "他也認為，良好的品格是透過練習養成的。音樂家藉由演奏音樂而進步，人們則藉由一次又一次誠實、耐心地行事，變得更誠實或更有耐心。隨著時間過去，這些行動會成為習慣。",
+   "start": 141.38
+  },
+  {
+   "en": "Of course, the idea has limits. Aristotle himself noted that some actions, such as stealing, are wrong by nature; there is no appropriate amount of stealing. Even so, his approach offers a useful way to examine everyday choices. When you face a decision, you can ask whether one extreme is pulling you too far, and what a thoughtful person would do in that moment.",
+   "zh": "當然，這個概念也有限制。亞里斯多德本人就指出，有些行為本質上就是錯的，例如偷東西；偷東西並沒有所謂適量的程度。即便如此，他的方法仍提供一個實用的角度來檢視日常選擇。面對決定時，你可以問自己，是否有某個極端把你拉得太遠，以及一個深思熟慮的人在那一刻會怎麼做。",
+   "start": 158.4
+  }
+ ],
+ "notes": [
+  {
+   "phrase": "courage",
+   "note": "勇氣。形容詞 courageous：勇敢的。"
+  },
+  {
+   "phrase": "reckless",
+   "note": "魯莽的。名詞 recklessness。"
+  },
+  {
+   "phrase": "generosity",
+   "note": "慷慨。形容詞 generous。"
+  },
+  {
+   "phrase": "extreme",
+   "note": "極端。"
+  },
+  {
+   "phrase": "call for help",
+   "note": "呼救。call for 會連在一起讀。"
+  }
+ ],
+ "sources": [
+  "https://plato.stanford.edu/entries/aristotle-ethics/"
+ ],
+ "words": 421,
+ "duration": 183.26,
+ "audio": "audio/2026-12-30-aristotle-finding-the-middle.mp3",
+ "audio_version": "e827da3043",
+ "voice_label": "美式英語 · 男聲"
+}

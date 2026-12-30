@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-30-how-gps-finds-location",
+ "title": "The Blue Dot and the Satellites Above",
+ "title_zh": "藍色圓點與頭頂的衛星",
+ "topic": "科技與 AI",
+ "voice": "en-CA-ClaraNeural",
+ "date": "2026-12-30",
+ "tags": [
+  "gps",
+  "satellites",
+  "navigation"
+ ],
+ "paragraphs": [
+  {
+   "en": "A small blue dot appears on the map in your hand. You turn left at a corner, and a moment later the dot turns too. Most of the time, we trust this dot without wondering how the phone knows where it is. One important part of the answer is a group of satellites high above the Earth, known as the Global Positioning System, or GPS.",
+   "zh": "你手上的地圖出現一個小小的藍色圓點。你在轉角左轉，片刻之後，那個點也跟著轉了。大多數時候，我們信任這個點，卻沒想過手機怎麼知道自己的位置。答案的一個重要部分，是地球高空中的一群衛星，稱為全球定位系統，也就是 GPS。",
+   "start": 4.31
+  },
+  {
+   "en": "Here is the surprising part: GPS is really a system for measuring time. Each GPS satellite carries extremely accurate atomic clocks. The satellites constantly send radio signals toward Earth. These signals tell a receiver where the satellite is and when the signal was sent.",
+   "zh": "令人驚訝的地方在這裡：GPS 實際上是一個測量時間的系統。每顆 GPS 衛星都搭載極為精準的原子鐘。衛星不斷向地球發送無線電訊號。這些訊號會告訴接收器衛星在哪裡，以及訊號是什麼時候發出的。",
+   "start": 28.22
+  },
+  {
+   "en": "Radio signals travel at the speed of light. Your phone records when a signal arrives and calculates how long the signal took to travel. By combining that travel time with the speed of light, the phone can estimate its distance from the satellite.",
+   "zh": "無線電訊號以光速傳播。你的手機記錄訊號抵達的時間，並計算訊號花了多久傳來。把這段傳播時間和光速結合起來，手機就能估計自己與衛星之間的距離。",
+   "start": 50.28
+  },
+  {
+   "en": "Knowing the distance from only one satellite is not enough. You could be anywhere on a huge imaginary sphere around it. A second satellite narrows down the possibilities, and a third narrows them further. In practice, a receiver usually needs signals from at least four satellites. The fourth helps correct for errors in the receiver's own clock, which is far less accurate than the clocks on the satellites.",
+   "zh": "只知道與一顆衛星的距離還不夠。你可能位於以那顆衛星為中心、一個巨大想像球面上的任何地方。第二顆衛星能縮小可能的範圍，第三顆則能進一步縮小範圍。實際上，接收器通常需要至少四顆衛星的訊號。第四顆有助於修正接收器本身時鐘的誤差，因為接收器的時鐘遠不如衛星上的時鐘準確。",
+   "start": 67.64
+  },
+  {
+   "en": "The phone does not need to send a message back to these satellites to find its position. It mainly listens. However, showing a detailed street map usually requires map data, which may be downloaded through the internet or saved on the phone beforehand. Phones can also use nearby wireless networks and other sensors to help estimate location.",
+   "zh": "手機能找到自己的位置，並不需要傳訊息回到這些衛星。它主要是接收訊號。不過，顯示詳細的街道地圖通常需要地圖資料，這些資料可以透過網際網路下載，或事先儲存在手機裡。手機也能利用附近的無線網路和其他感測器來協助估計位置。",
+   "start": 95.94
+  },
+  {
+   "en": "You can think of the process as being similar to hearing distant thunder. Light reaches you almost immediately, while sound takes longer, so the delay gives you a clue about how far away a storm is. GPS uses radio waves rather than sound, and it measures much shorter intervals, but both examples connect travel time with distance.",
+   "zh": "你可以把這個過程想成類似聆聽遠方的雷聲。光線幾乎立刻就到達你這裡，聲音則需要較長時間，所以這段時間差能讓你推測暴風雨有多遠。GPS 使用的是無線電波而不是聲音，測量的時間間隔也短得多，但這兩個例子都把傳播時間和距離聯繫起來。",
+   "start": 120.78
+  },
+  {
+   "en": "GPS does not work equally well everywhere. Tall buildings can block or reflect signals, making the blue dot jump from one side of a street to another. Signals are also weak inside many buildings and tunnels. If this happens, moving into a more open area often helps.",
+   "zh": "GPS 並不是在每個地方都能一樣正常運作。高樓可能阻擋或反射訊號，讓藍色圓點從街道的一邊跳到另一邊。在許多建築物和隧道裡，訊號也很弱。如果發生這種情況，移動到比較空曠的地方通常會有所改善。",
+   "start": 143.85
+  },
+  {
+   "en": "Beyond helping people find a restaurant, GPS supports airplanes, ships, farmers, and emergency services. Its precise time information is also used by communication networks. The next time you follow that little blue dot, remember that it depends on a careful calculation involving time, speed, and space.",
+   "zh": "除了幫助人們找餐廳，GPS 也支援飛機、船隻、農民和緊急服務。它提供的精準時間資訊也用於通訊網路。下次跟著那個藍色小圓點走時，記得它依靠的是結合了時間、速度和空間的精密計算。",
+   "start": 165.02
+  }
+ ],
+ "notes": [
+  {
+   "phrase": "satellite",
+   "note": "衛星。"
+  },
+  {
+   "phrase": "receiver",
+   "note": "接收器。動詞 receive：接收。"
+  },
+  {
+   "phrase": "narrow down",
+   "note": "縮小範圍。narrow down 連讀時很流暢。"
+  },
+  {
+   "phrase": "beforehand",
+   "note": "事先、預先。"
+  }
+ ],
+ "sources": [
+  "https://www.faa.gov/about/office_org/headquarters_offices/ato/service_units/techops/navservices/gnss/gps/howitworks",
+  "https://www.gps.gov/gps-and-telling-time"
+ ],
+ "words": 427,
+ "duration": 187.96,
+ "audio": "audio/2026-12-30-how-gps-finds-location.mp3",
+ "audio_version": "0705c86835",
+ "voice_label": "加拿大英語 · 女聲"
+}

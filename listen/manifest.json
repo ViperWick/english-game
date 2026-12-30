@@ -193,6 +193,122 @@
    "audio": "audio/2026-12-30-sleep-and-memory.mp3",
    "audio_version": "5b47f63f22",
    "data": "articles/2026-12-30-sleep-and-memory.json"
+  },
+  {
+   "id": "2026-12-30-aristotle-finding-the-middle",
+   "date": "2026-12-30",
+   "title": "How Brave Is Brave Enough?",
+   "title_zh": "要多勇敢才算剛好？",
+   "topic": "哲學",
+   "tags": [
+    "aristotle",
+    "virtue",
+    "courage"
+   ],
+   "voice": "en-US-GuyNeural",
+   "voice_label": "美式英語 · 男聲",
+   "words": 421,
+   "duration": 183.26,
+   "audio": "audio/2026-12-30-aristotle-finding-the-middle.mp3",
+   "audio_version": "e827da3043",
+   "data": "articles/2026-12-30-aristotle-finding-the-middle.json"
+  },
+  {
+   "id": "2026-12-30-how-gps-finds-location",
+   "date": "2026-12-30",
+   "title": "The Blue Dot and the Satellites Above",
+   "title_zh": "藍色圓點與頭頂的衛星",
+   "topic": "科技與 AI",
+   "tags": [
+    "gps",
+    "satellites",
+    "navigation"
+   ],
+   "voice": "en-CA-ClaraNeural",
+   "voice_label": "加拿大英語 · 女聲",
+   "words": 427,
+   "duration": 187.96,
+   "audio": "audio/2026-12-30-how-gps-finds-location.mp3",
+   "audio_version": "0705c86835",
+   "data": "articles/2026-12-30-how-gps-finds-location.json"
+  },
+  {
+   "id": "2026-12-30-how-insurance-shares-risk",
+   "date": "2026-12-30",
+   "title": "Sharing the Cost of Bad Luck",
+   "title_zh": "一起分擔不幸的代價",
+   "topic": "商業",
+   "tags": [
+    "insurance",
+    "risk sharing",
+    "finance"
+   ],
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "voice_label": "澳洲英語 · 男聲",
+   "words": 434,
+   "duration": 175.46,
+   "audio": "audio/2026-12-30-how-insurance-shares-risk.mp3",
+   "audio_version": "46dfba968e",
+   "data": "articles/2026-12-30-how-insurance-shares-risk.json"
+  },
+  {
+   "id": "2026-12-30-fictional-badminton-doubles",
+   "date": "2026-12-30",
+   "title": "The Quiet Player Behind the Net",
+   "title_zh": "球網後方安靜的球員",
+   "topic": "運動",
+   "tags": [
+    "badminton",
+    "doubles",
+    "teamwork",
+    "fictional"
+   ],
+   "voice": "en-US-EmmaNeural",
+   "voice_label": "美式英語 · 女聲",
+   "words": 447,
+   "duration": 160.38,
+   "audio": "audio/2026-12-30-fictional-badminton-doubles.mp3",
+   "audio_version": "1a27cb37b8",
+   "data": "articles/2026-12-30-fictional-badminton-doubles.json"
+  },
+  {
+   "id": "2026-12-30-discovering-a-city-through-markets",
+   "date": "2026-12-30",
+   "title": "Getting to Know a City at Its Market",
+   "title_zh": "從市場認識一座城市",
+   "topic": "旅遊",
+   "tags": [
+    "markets",
+    "local food",
+    "city walks"
+   ],
+   "voice": "en-GB-OliverNeural",
+   "voice_label": "英式英語 · 男聲",
+   "words": 423,
+   "duration": 167.68,
+   "audio": "audio/2026-12-30-discovering-a-city-through-markets.mp3",
+   "audio_version": "0faf79da25",
+   "data": "articles/2026-12-30-discovering-a-city-through-markets.json"
+  },
+  {
+   "id": "2026-12-30-fictional-feedback-design",
+   "date": "2026-12-30",
+   "title": "The Poster That Needed a Second Look",
+   "title_zh": "需要重新檢視的海報",
+   "topic": "日常工作",
+   "tags": [
+    "feedback",
+    "design",
+    "new employees",
+    "fictional"
+   ],
+   "voice": "en-CA-ClaraNeural",
+   "voice_label": "加拿大英語 · 女聲",
+   "words": 467,
+   "duration": 197.44,
+   "audio": "audio/2026-12-30-fictional-feedback-design.mp3",
+   "audio_version": "2044b36775",
+   "data": "articles/2026-12-30-fictional-feedback-design.json"
   }
  ]
 }

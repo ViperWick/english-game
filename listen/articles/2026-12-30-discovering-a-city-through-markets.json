@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-30-discovering-a-city-through-markets",
+ "title": "Getting to Know a City at Its Market",
+ "title_zh": "從市場認識一座城市",
+ "topic": "旅遊",
+ "voice": "en-GB-OliverNeural",
+ "date": "2026-12-30",
+ "tags": [
+  "markets",
+  "local food",
+  "city walks"
+ ],
+ "paragraphs": [
+  {
+   "en": "Fresh fish arranged on ice, piles of unfamiliar fruit, and the sound of sellers greeting regular customers: a local market can tell you a great deal about a place. If you are visiting a city and have a free morning, consider spending it at a market instead of going straight to another famous landmark.",
+   "zh": "擺在冰塊上的新鮮魚、一堆堆不熟悉的水果，還有攤販招呼熟客的聲音：當地市場能讓你了解一個地方的許多面向。如果你正在造訪一座城市，又有一個空閒的早上，可以考慮去逛市場，而不是直接前往另一個著名地標。",
+   "start": 4.07
+  },
+  {
+   "en": "Markets are places where daily life is easy to observe. People come to buy ingredients for dinner, meet neighbors, and exchange news. Unlike a museum, a market usually has no fixed route. You can walk slowly, look around, and decide what interests you.",
+   "zh": "市場是很容易觀察日常生活的地方。人們來這裡購買晚餐的食材、遇見鄰居，並交換消息。和博物館不同，市場通常沒有固定的路線。你可以慢慢走、四處看看，再決定自己對什麼有興趣。",
+   "start": 23.44
+  },
+  {
+   "en": "Before going, check the opening days and hours. Some markets operate only on certain days of the week, and fresh food sections may close earlier than other shops. Bringing a reusable bag is useful. It is also wise to carry a little cash, because not every small stall accepts cards.",
+   "zh": "出發前，先查好營業日期和時間。有些市場每週只營業特定幾天，生鮮食品區也可能比其他商店早收。帶一個可重複使用的袋子會很方便。最好也帶一點現金，因為不是每個小攤位都能刷卡。",
+   "start": 43.37
+  },
+  {
+   "en": "Once you arrive, take a quick walk through the market before buying anything. This gives you a sense of what is available and how prices compare. Pay attention to seasonal food. Fruit and vegetables that local people are buying can show you what grows in the region at that time of year.",
+   "zh": "抵達後，先快速走一圈再買東西。這樣你就能了解有哪些商品，以及價格如何比較。留意當季食物。當地人正在購買的水果和蔬菜，能讓你知道那個季節當地出產哪些作物。",
+   "start": 64.4
+  },
+  {
+   "en": "If you see something you do not recognize, ask the seller about it. A simple question such as how do you usually cook this can lead to a friendly conversation. Even if you share only a few words, pointing politely and listening can help. Learning the words for hello, thank you, and how much in the local language is another small way to show respect.",
+   "zh": "如果你看到不認識的東西，可以問問賣家。一個簡單的問題，例如「你們通常怎麼煮這個？」，就能開啟一段友善的對話。即使你們只懂對方幾個詞，禮貌地指出東西並用心聆聽也有幫助。學會當地語言的你好、謝謝和多少錢，是另一種表達尊重的小方法。",
+   "start": 84.22
+  },
+  {
+   "en": "Many markets also have places where you can sit and eat. Choosing a busy stall can be a good way to try a local dish, especially if you are unsure what to order. You might point to a popular item and ask for a small portion. Sharing several dishes with a travel companion lets you taste more variety.",
+   "zh": "許多市場也有可以坐下來吃東西的地方。選擇生意興隆的攤位，是嘗試當地料理的好方法，尤其是在你不確定該點什麼的時候。你可以指著一樣受歡迎的食物，請攤販給你一小份。和旅伴分享幾道菜，能讓你嘗到更多不同的味道。",
+   "start": 108.13
+  },
+  {
+   "en": "Remember that most customers are there to do their everyday shopping. Avoid blocking narrow passages with a large suitcase, and ask before taking a close photograph of a person. If a stall offers samples, wait until the seller invites you or check whether tasting is welcome.",
+   "zh": "記得大多數顧客是來買日常用品的。避免用大型行李箱堵住狹窄的通道，近距離拍攝別人之前也要先詢問。如果攤位提供試吃，等賣家邀請你，或先確認是否歡迎試吃。",
+   "start": 128.97
+  },
+  {
+   "en": "Bargaining is expected in some markets and unusual in others, so watch how local customers behave or ask your accommodation about it. You do not need to buy many souvenirs to enjoy the visit. Sometimes the best thing to bring home is the memory of a flavor, along with an idea for cooking it yourself.",
+   "zh": "有些市場可以議價，有些則不常見，所以觀察當地顧客的做法，或向你的住宿處詢問。你不需要買很多紀念品才能享受這趟造訪。有時帶回家最好的東西，是一種味道的記憶，以及自己動手煮它的想法。",
+   "start": 147.43
+  }
+ ],
+ "notes": [
+  {
+   "phrase": "landmark",
+   "note": "地標。"
+  },
+  {
+   "phrase": "stall",
+   "note": "攤位。"
+  },
+  {
+   "phrase": "take a quick walk",
+   "note": "快速走一圈。take a 連讀時會接在一起。"
+  },
+  {
+   "phrase": "bargain",
+   "note": "這裡的 bargaining 指討價還價。bargain 當名詞也可指便宜貨。"
+  }
+ ],
+ "words": 423,
+ "duration": 167.68,
+ "audio": "audio/2026-12-30-discovering-a-city-through-markets.mp3",
+ "audio_version": "0faf79da25",
+ "voice_label": "英式英語 · 男聲"
+}

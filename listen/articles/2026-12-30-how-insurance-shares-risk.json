@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-30-how-insurance-shares-risk",
+ "title": "Sharing the Cost of Bad Luck",
+ "title_zh": "一起分擔不幸的代價",
+ "topic": "商業",
+ "voice": "en-AU-WilliamMultilingualNeural",
+ "date": "2026-12-30",
+ "tags": [
+  "insurance",
+  "risk sharing",
+  "finance"
+ ],
+ "paragraphs": [
+  {
+   "en": "A storm damages the roof of a house. Repairing it costs thousands of dollars, far more than the owner expected to spend that year. Fortunately, the owner bought home insurance. After checking the damage, the insurance company pays for most of the repairs. How can a company make such a promise to millions of people?",
+   "zh": "一場暴風雨損壞了一棟房子的屋頂。修理費用高達數千美元，遠遠超過屋主那年預期的支出。幸運的是，屋主買了房屋保險。檢查損壞情況後，保險公司支付了大部分的修繕費用。一家公司怎麼能向數百萬人做出這樣的承諾？",
+   "start": 3.38
+  },
+  {
+   "en": "The basic idea is to share risk. Imagine, as a simple example, twenty neighbors who each agree to put a small amount of money into a common fund. If one neighbor suffers an accident, the group uses that fund to help. No single family has to carry the entire cost. Modern insurance companies work on a similar principle, although on a much larger scale.",
+   "zh": "基本概念是分擔風險。舉個簡單的例子，想像二十戶鄰居同意各自拿出一小筆錢，放進共同基金。如果其中一戶鄰居發生意外，大家就用這筆基金幫忙。沒有任何一個家庭需要承擔全部費用。現代保險公司的運作原則與此相似，只是規模大得多。",
+   "start": 24.31
+  },
+  {
+   "en": "The regular payment that a customer makes is called a premium. The company uses premiums from many customers to pay those who experience covered losses. It is difficult to know which particular person will have an accident. Looking at a large group, however, insurers can use past information to estimate how often certain events may happen.",
+   "zh": "客戶定期支付的費用稱為保費。公司用許多客戶支付的保費，賠償遭受承保損失的人。要知道哪一個人會發生意外很難。然而，觀察一大群人時，保險業者可以利用過去的資訊，估計某些事件可能多久發生一次。",
+   "start": 48.12
+  },
+  {
+   "en": "Premiums are not the same for everyone. An insurer considers factors related to risk. For car insurance, these may include the type of car and the driver's history. Higher estimated risk often means a higher premium.",
+   "zh": "保費並非每個人都一樣。保險業者會考慮與風險有關的因素。以汽車保險來說，這些因素可能包括車型和駕駛人的紀錄。估計的風險越高，保費往往也越高。",
+   "start": 69.53
+  },
+  {
+   "en": "When a customer asks the insurer to pay, that request is called a claim. The company checks whether the event is covered by the contract, which is called a policy. Many policies also include a deductible. This is the amount the customer must pay before the insurance covers the remaining eligible cost.",
+   "zh": "客戶要求保險業者付款時，這個請求稱為理賠申請。公司會檢查該事件是否在合約的承保範圍內，而這份合約稱為保單。許多保單也包含自負額。這是在保險支付其餘符合條件的費用之前，客戶必須自行支付的金額。",
+   "start": 85.04
+  },
+  {
+   "en": "Insurance companies also need to protect themselves. If a major earthquake affects thousands of customers at once, the total cost can be enormous. Insurers therefore often buy their own insurance from other companies, a practice known as reinsurance. In this way, a very large risk can be spread across an even wider group.",
+   "zh": "保險公司也需要保護自己。如果一場大地震同時影響數千名客戶，總成本可能非常龐大。因此，保險業者經常向其他公司購買自己的保險，這種做法稱為再保險。如此一來，非常大的風險就能分散到更廣的群體。",
+   "start": 104.63
+  },
+  {
+   "en": "Preventing losses benefits both sides. An insurer may offer discounts to customers who install smoke alarms or take other safety measures. Customers save money, and the company may receive fewer claims.",
+   "zh": "預防損失對雙方都有好處。保險業者可能會為安裝煙霧警報器或採取其他安全措施的客戶提供折扣。客戶省了錢，公司收到的理賠申請也可能減少。",
+   "start": 125.94
+  },
+  {
+   "en": "Insurance rarely covers everything. A home policy, for instance, may exclude damage caused by certain kinds of floods unless the customer buys extra protection. That is why reading the terms carefully is important, even when the language is complicated.",
+   "zh": "保險很少承保所有事情。例如，房屋保單可能不涵蓋某些類型的洪水所造成的損害，除非客戶購買額外的保障。這就是為什麼即使文字很複雜，仔細閱讀條款仍然很重要。",
+   "start": 139.68
+  },
+  {
+   "en": "Insurance allows people and businesses to make plans despite uncertainty. A shop owner may feel safer opening a new location, and a family may recover more quickly after a fire. In exchange for a smaller, predictable payment, they receive protection against a larger loss that might never happen.",
+   "zh": "保險讓個人和企業能在不確定的情況下規劃未來。店主開設新分店時可能會比較安心，一個家庭在火災後也可能更快恢復。他們支付較小且可預期的費用，換取對可能永遠不會發生的重大損失的保障。",
+   "start": 156.48
+  }
+ ],
+ "notes": [
+  {
+   "phrase": "premium",
+   "note": "保費；也可當形容詞，表示高級的。"
+  },
+  {
+   "phrase": "claim",
+   "note": "保險理賠申請；也可指聲稱。"
+  },
+  {
+   "phrase": "deductible",
+   "note": "自負額。"
+  },
+  {
+   "phrase": "on a large scale",
+   "note": "大規模地。on a 連讀時會接在一起。"
+  }
+ ],
+ "sources": [
+  "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf"
+ ],
+ "words": 434,
+ "duration": 175.46,
+ "audio": "audio/2026-12-30-how-insurance-shares-risk.mp3",
+ "audio_version": "46dfba968e",
+ "voice_label": "澳洲英語 · 男聲"
+}

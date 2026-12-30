@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-30-fictional-feedback-design",
+ "title": "The Poster That Needed a Second Look",
+ "title_zh": "需要重新檢視的海報",
+ "topic": "日常工作",
+ "voice": "en-CA-ClaraNeural",
+ "date": "2026-12-30",
+ "tags": [
+  "feedback",
+  "design",
+  "new employees",
+  "fictional"
+ ],
+ "paragraphs": [
+  {
+   "en": "Nothing in the following story really happened; it is a fictional story about a first month at work. Lucy had just joined a community center as a junior designer. Her manager, Omar, asked her to create a poster for a weekend art class. Lucy worked on it for two days. She chose beautiful colors, elegant lettering, and a large drawing of a paintbrush. She was proud of the result.",
+   "zh": "接下來的故事並沒有真實發生；這是一個關於上班第一個月的虛構故事。露西剛加入一間社區中心，擔任初級設計師。她的主管歐瑪請她為週末藝術課設計一張海報。露西花了兩天製作。她選了漂亮的顏色、優雅的字體，還畫了一幅很大的畫筆圖案。她對成果感到很自豪。",
+   "start": 4.17
+  },
+  {
+   "en": "Omar looked at the poster for a long moment. Then he asked where the date was. Lucy pointed to a small line near the bottom. He nodded and explained that people would see the poster from across a hallway. They needed to understand quickly what the event was, when it would happen, and how to sign up.",
+   "zh": "歐瑪看了海報好一會兒。接著他問日期在哪裡。露西指著靠近底部的一小行字。他點點頭，解釋說大家會從走廊的另一端看到這張海報。他們需要迅速了解活動內容、舉辦時間，以及如何報名。",
+   "start": 33.72
+  },
+  {
+   "en": "Lucy's face became warm. She felt that all her effort had been wasted. For a second, she wanted to defend every choice she had made. Instead, she took a breath and asked which information should be most noticeable. Omar suggested putting the class name and date at the top, while keeping the drawing that made the poster attractive.",
+   "zh": "露西的臉熱了起來。她覺得自己所有的努力都白費了。有一瞬間，她想為自己做的每一個選擇辯護。但她深吸一口氣，問哪些資訊應該最醒目。歐瑪建議把課程名稱和日期放在最上方，同時保留讓海報吸引人的那幅畫。",
+   "start": 55.97
+  },
+  {
+   "en": "Back at her desk, Lucy felt unsure. She walked over to a coworker, Grace, who had worked at the center for years. Grace agreed to look at both the original idea and the new suggestions. She said that receiving comments could feel disappointing, especially when someone cared about the work. It helped, she added, to separate the work from the person who made it.",
+   "zh": "回到座位上，露西感到沒把握。她走向在中心工作多年的同事葛瑞絲。葛瑞絲同意看看原本的構想和新的建議。她說，收到意見可能會讓人失望，特別是當一個人很在乎這份工作時。她補充說，把作品和創作作品的人分開來看會有幫助。",
+   "start": 80.62
+  },
+  {
+   "en": "Lucy revised the poster that afternoon. She moved the date to the top and made the registration details larger. She also printed a copy and placed it on the wall at the end of the office. From a distance, she could read the main information in a few seconds.",
+   "zh": "那天下午，露西修改了海報。她把日期移到上方，並放大報名資訊。她還印了一份，貼在辦公室另一端的牆上。從遠處，她能在幾秒鐘內讀到主要資訊。",
+   "start": 107.26
+  },
+  {
+   "en": "Before the next meeting, Lucy also began to ask for comments earlier. Instead of polishing every detail before showing anyone, she shared a rough draft when changes were still easy to make. This saved her time and made each conversation feel less like a judgment of a finished product.",
+   "zh": "在下一次會議之前，露西也開始更早徵求意見。她不再把每個細節都修飾好才給別人看，而是在還容易修改的時候分享初稿。這節省了她的時間，也讓每次對話比較不像是在評價一件完成品。",
+   "start": 126.88
+  },
+  {
+   "en": "The revised poster was a success, and the class filled up before the weekend. A few weeks later, a new volunteer prepared signs for a book sale. Lucy noticed that the text was quite small. Remembering her own experience, she first mentioned what worked well about the signs. Then she explained the problem and offered to help test them.",
+   "zh": "修改後的海報很成功，課程在週末前就額滿了。幾週後，一位新志工為一場書展義賣準備標示。露西注意到上面的字相當小。她想起自己的經驗，先提到標示做得好的地方，再解釋問題，並提出幫忙測試。",
+   "start": 147.62
+  },
+  {
+   "en": "At her monthly meeting with Omar, Lucy asked him to describe the main goal and audience before giving her future projects. Omar agreed, and he admitted that he could have explained the poster assignment more clearly from the start. Lucy wrote that down in her notebook. She realized that good feedback was a conversation, and that both people could learn from it.",
+   "zh": "在和歐瑪的每月會議上，露西請他在交付未來的專案前，先說明主要目標和對象。歐瑪同意了，他也承認自己一開始可以把海報的任務交代得更清楚。露西把這件事記在筆記本裡。她了解到，良好的回饋是一場對話，雙方都能從中學習。",
+   "start": 172.58
+  }
+ ],
+ "notes": [
+  {
+   "phrase": "sign up",
+   "note": "報名。sign up 連讀時，n 會接到 up。"
+  },
+  {
+   "phrase": "noticeable",
+   "note": "顯而易見的、容易注意到的。"
+  },
+  {
+   "phrase": "revise",
+   "note": "修改、修正。"
+  },
+  {
+   "phrase": "fill up",
+   "note": "填滿、額滿。The class filled up：課程額滿了。"
+  }
+ ],
+ "words": 467,
+ "duration": 197.44,
+ "audio": "audio/2026-12-30-fictional-feedback-design.mp3",
+ "audio_version": "2044b36775",
+ "voice_label": "加拿大英語 · 女聲"
+}

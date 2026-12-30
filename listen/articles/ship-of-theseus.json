@@ -1,0 +1,82 @@
+{
+ "id": "ship-of-theseus",
+ "title": "The Old Ship and the Question of Identity",
+ "title_zh": "一艘舊船與身分認同的問題",
+ "topic": "哲學",
+ "voice": "en-AU-NatashaNeural",
+ "date": "2026-12-30",
+ "tags": [
+  "Ship of Theseus",
+  "身分認同",
+  "變化"
+ ],
+ "paragraphs": [
+  {
+   "en": "In a small town by the sea, there is an old wooden ship on display near the harbor. People are proud of it because it is said to be the ship that brought the founders of the town there, long ago. Every year, the town holds a festival and tells the story of that journey.",
+   "zh": "在海邊的一座小鎮裡，港口附近展示著一艘老木船。人們以它為傲，因為據說很久以前，就是這艘船載著小鎮的創始者來到這裡。每年鎮上都會舉辦慶典，講述那段航行的故事。",
+   "start": 4.58
+  },
+  {
+   "en": "But wood does not last forever. Over the years, some boards begin to rot, and the town replaces them with new ones. Later, the mast breaks in a storm, so it is replaced too. One by one, every part of the ship is changed. After many decades, not a single piece of the original wood remains. Is this still the same ship?",
+   "zh": "但木頭不會永遠保存。多年下來，有些木板開始腐爛，鎮上就用新的木板替換。後來，桅杆在暴風雨中斷裂，也被換掉了。船上的每個部分一個接一個被更換。幾十年後，原本的木頭一片也不剩。這還是同一艘船嗎？",
+   "start": 23.3
+  },
+  {
+   "en": "This puzzle is known as the Ship of Theseus. It was described by the ancient writer Plutarch, who wrote about a ship that the people of Athens kept in order to remember the hero Theseus. Later philosophers thought about the same question in new ways. Suppose someone collected all the old boards as they were removed and used them to build another ship. Now there are two ships. Which one is the real Ship of Theseus?",
+   "zh": "這個難題稱為「忒修斯之船」。古代作家普魯塔克曾描述它：雅典人保存了一艘船，用來紀念英雄忒修斯。後來的哲學家又以新的方式思考同一個問題。假設有人在舊木板被拆下時把它們全部收集起來，用這些木板再造一艘船。現在有兩艘船了，哪一艘才是真正的忒修斯之船？",
+   "start": 50.5
+  },
+  {
+   "en": "Some people would say that the ship in the harbor is still the original one, because it has stayed in the same place and has the same history. Other people would say that the rebuilt ship is the original, because it is made of the original material. There is no single answer that everyone accepts.",
+   "zh": "有些人會說，港口邊的那艘船仍是原本的船，因為它一直在同一個地方，也有相同的歷史。另一些人會認為，重新建造的那艘船才是原本的船，因為它是用原本的材料做的。這個問題沒有一個所有人都接受的答案。",
+   "start": 81.99
+  },
+  {
+   "en": "The same puzzle appears in modern life. Think about your phone. You may replace the battery, then the cracked screen, and later another part. Or think about a company. Over fifty years, its workers, products, and offices may all change, yet customers still use the same name.",
+   "zh": "同樣的難題也出現在現代生活中。想想你的手機：你可能先換電池，再換破掉的螢幕，之後又換了別的零件。或者想想一家公司。五十年間，它的員工、產品和辦公室可能全都變了，但顧客仍然使用同一個名稱。",
+   "start": 102.27
+  },
+  {
+   "en": "You can ask the question about yourself as well. Your body, your opinions, and your habits have changed since you were a child. Still, you probably feel that you are the same person, because you remember your past and see your life as one continuous story.",
+   "zh": "你也可以用同樣的問題問自己。從小時候到現在，你的身體、想法和習慣都改變了。不過，你很可能仍然覺得自己是同一個人，因為你記得過去，並把自己的人生看成一個連續的故事。",
+   "start": 124.88
+  },
+  {
+   "en": "There is a practical side to this puzzle as well. Museums must decide how to restore old paintings, buildings, and musical instruments. They may record every repair carefully, so that future visitors can understand which parts are original and which parts were added later. In this way, an old philosophical question becomes part of everyday decisions about preserving history.",
+   "zh": "這個難題也有實際的一面。博物館必須決定如何修復古老的畫作、建築和樂器。他們可能仔細記錄每一次修復，讓未來的參觀者了解哪些部分是原本的，哪些是後來加上的。如此一來，一個古老的哲學問題就成了保存歷史時日常決策的一部分。",
+   "start": 144.3
+  },
+  {
+   "en": "Philosophy does not always give us a final answer. Sometimes its value is that it helps us notice questions hidden in ordinary things. When we ask what makes something the same over time, we begin to think about what we really care about: the material, the history, or the meaning we give to it.",
+   "zh": "哲學不一定總能給我們最終答案。有時候，它的價值在於幫助我們注意到隱藏在平凡事物中的問題。當我們問，是什麼讓一樣東西隨著時間仍是同一個東西時，我們就開始思考自己真正在乎的是什麼：材料、歷史，還是我們賦予它的意義。",
+   "start": 173.28
+  }
+ ],
+ "notes": [
+  {
+   "phrase": "on display",
+   "note": "展示中。on display 的 n 和 d 連在一起讀。"
+  },
+  {
+   "phrase": "rot",
+   "note": "腐爛。rotten 是形容詞「腐爛的」。"
+  },
+  {
+   "phrase": "replace",
+   "note": "更換、替換。replace A with B：用 B 取代 A。"
+  },
+  {
+   "phrase": "identity",
+   "note": "身分認同；能確定某人或某物就是它自己的特質。"
+  },
+  {
+   "phrase": "over time",
+   "note": "隨著時間。over time 的 r 會和後面的 time 流暢地接在一起。"
+  }
+ ],
+ "words": 454,
+ "duration": 194.92,
+ "audio": "audio/ship-of-theseus.mp3",
+ "audio_version": "bb79dba7f4",
+ "voice_label": "澳洲英語 · 女聲"
+}

@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "articles": [
+  {
+   "id": "octopus-unusual-ocean-animal",
+   "date": "2026-12-30",
+   "title": "The Amazing Life of an Octopus",
+   "title_zh": "章魚奇妙的生活",
+   "topic": "科學",
+   "tags": [
+    "octopus",
+    "海洋生物",
+    "動物"
+   ],
+   "voice": "en-US-EmmaNeural",
+   "voice_label": "美式英語 · 女聲",
+   "words": 496,
+   "duration": 169.19,
+   "audio": "audio/octopus-unusual-ocean-animal.mp3",
+   "audio_version": "7241909079",
+   "data": "articles/octopus-unusual-ocean-animal.json"
+  },
+  {
+   "id": "why-multitasking-is-hard",
+   "date": "2026-12-30",
+   "title": "Why Doing Two Things at Once Is So Hard",
+   "title_zh": "為什麼同時做兩件事這麼難",
+   "topic": "心理學",
+   "tags": [
+    "multitasking",
+    "注意力",
+    "專注"
+   ],
+   "voice": "en-GB-OliverNeural",
+   "voice_label": "英式英語 · 男聲",
+   "words": 452,
+   "duration": 178.86,
+   "audio": "audio/why-multitasking-is-hard.mp3",
+   "audio_version": "77e0b6a848",
+   "data": "articles/why-multitasking-is-hard.json"
+  },
+  {
+   "id": "ship-of-theseus",
+   "date": "2026-12-30",
+   "title": "The Old Ship and the Question of Identity",
+   "title_zh": "一艘舊船與身分認同的問題",
+   "topic": "哲學",
+   "tags": [
+    "Ship of Theseus",
+    "身分認同",
+    "變化"
+   ],
+   "voice": "en-AU-NatashaNeural",
+   "voice_label": "澳洲英語 · 女聲",
+   "words": 454,
+   "duration": 194.92,
+   "audio": "audio/ship-of-theseus.mp3",
+   "audio_version": "bb79dba7f4",
+   "data": "articles/ship-of-theseus.json"
+  },
+  {
+   "id": "how-recommendation-systems-work",
+   "date": "2026-12-30",
+   "title": "How Your Phone Decides What to Play Next",
+   "title_zh": "手機如何決定下一個播放什麼",
+   "topic": "科技與 AI",
+   "tags": [
+    "AI",
+    "推薦系統",
+    "隱私"
+   ],
+   "voice": "en-CA-LiamNeural",
+   "voice_label": "加拿大英語 · 男聲",
+   "words": 467,
+   "duration": 176.37,
+   "audio": "audio/how-recommendation-systems-work.mp3",
+   "audio_version": "73dd57056b",
+   "data": "articles/how-recommendation-systems-work.json"
+  },
+  {
+   "id": "fictional-bicycle-repair-cafe",
+   "date": "2026-12-30",
+   "title": "The Bicycle Shop That Started Serving Coffee",
+   "title_zh": "開始賣咖啡的腳踏車店",
+   "topic": "商業",
+   "tags": [
+    "小型商店",
+    "腳踏車",
+    "虛構故事",
+    "商業轉型"
+   ],
+   "voice": "en-CA-ClaraNeural",
+   "voice_label": "加拿大英語 · 女聲",
+   "words": 479,
+   "duration": 201.71,
+   "audio": "audio/fictional-bicycle-repair-cafe.mp3",
+   "audio_version": "66cd3c39ce",
+   "data": "articles/fictional-bicycle-repair-cafe.json"
+  },
+  {
+   "id": "fictional-first-marathon",
+   "date": "2026-12-30",
+   "title": "The Coach and the First Marathon",
+   "title_zh": "教練與他的第一場馬拉松",
+   "topic": "運動",
+   "tags": [
+    "跑步",
+    "馬拉松",
+    "師生",
+    "虛構故事",
+    "堅持"
+   ],
+   "voice": "en-GB-HollieNeural",
+   "voice_label": "英式英語 · 女聲",
+   "words": 469,
+   "duration": 206.63,
+   "audio": "audio/fictional-first-marathon.mp3",
+   "audio_version": "dfeeaf28ff",
+   "data": "articles/fictional-first-marathon.json"
+  }
+ ]
+}

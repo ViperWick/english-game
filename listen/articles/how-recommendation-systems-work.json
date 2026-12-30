@@ -1,0 +1,82 @@
+{
+ "id": "how-recommendation-systems-work",
+ "title": "How Your Phone Decides What to Play Next",
+ "title_zh": "手機如何決定下一個播放什麼",
+ "topic": "科技與 AI",
+ "voice": "en-CA-LiamNeural",
+ "date": "2026-12-30",
+ "tags": [
+  "AI",
+  "推薦系統",
+  "隱私"
+ ],
+ "paragraphs": [
+  {
+   "en": "You finish listening to a song, and another one begins without you choosing it. Surprisingly, you like the new song too. Or you watch a short video about cooking, and your screen soon fills with more cooking videos. Behind these moments is a recommendation system, a type of computer program that tries to predict what you might want to see or hear next.",
+   "zh": "你聽完一首歌，另一首沒有經過你選擇的歌就開始播放。令人驚訝的是，你也喜歡這首新歌。或者，你看了一段烹飪短片，螢幕很快就充滿更多烹飪影片。這些時刻背後是推薦系統，一種會試著預測你接下來可能想看或想聽什麼的電腦程式。",
+   "start": 4.19
+  },
+  {
+   "en": "There are far too many songs, videos, and products for anyone to look through one by one. So websites and apps need some way to choose a small number for each user. A recommendation system does this by looking at clues. Some clues are things you say directly, such as giving a song a star rating or pressing a like button. Other clues come from your behavior, such as how long you listen, what you skip, or what you search for.",
+   "zh": "歌曲、影片和商品實在太多了，沒有人能逐一瀏覽。所以網站和應用程式需要某種方法，替每位使用者挑出少量內容。推薦系統會根據線索來做這件事。有些線索是你直接表達的，例如給歌曲打星號或按讚。其他線索來自你的行為，例如你聽了多久、跳過什麼，或搜尋了什麼。",
+   "start": 27.0
+  },
+  {
+   "en": "One common method compares the items themselves. If you often listen to calm songs with a piano, the system may offer other calm songs with a piano. Another common method compares people. Suppose you and another listener both enjoy several of the same singers. If that listener also enjoys a singer you have never heard, the system may suggest that singer to you. Many modern services combine several methods and use machine learning to improve their predictions.",
+   "zh": "一種常見的方法是比較內容本身。如果你常聽平靜的鋼琴歌曲，系統可能會推薦其他平靜的鋼琴歌曲。另一種常見的方法是比較使用者。假設你和另一位聽眾都喜歡其中幾位相同的歌手。如果那位聽眾還喜歡一位你從未聽過的歌手，系統可能會把這位歌手推薦給你。許多現代服務會結合多種方法，並利用機器學習來改善預測。",
+   "start": 55.22
+  },
+  {
+   "en": "These systems can be very convenient. They save time and sometimes introduce us to music, books, or places that we would never have found alone. A small shop selling unusual handmade products may also reach customers who are interested in exactly that kind of product.",
+   "zh": "這些系統可以非常方便。它們節省時間，有時也讓我們認識自己永遠找不到的音樂、書籍或地方。一家販售特殊手工商品的小店，也可能接觸到剛好對這類商品有興趣的顧客。",
+   "start": 86.12
+  },
+  {
+   "en": "However, recommendations are only guesses, and they can be wrong. You might play a song once because a friend sent it to you, and the system may think you want to hear similar songs every day. Another concern is that, if the system keeps showing you more of what you already like, you may see fewer new or different ideas.",
+   "zh": "然而，推薦只是猜測，也可能出錯。你可能因為朋友傳來一首歌而播放了一次，系統卻以為你每天都想聽類似的歌。另一個疑慮是，如果系統不斷顯示更多你已經喜歡的內容，你可能會看到比較少新的或不同的想法。",
+   "start": 103.93
+  },
+  {
+   "en": "Privacy matters here as well, because these systems depend on data about users. It is worth reading which information an app collects and checking its settings from time to time.",
+   "zh": "隱私在這裡也很重要，因為這些系統依賴使用者的資料。值得讀一讀應用程式收集了哪些資訊，並不時檢查它的設定。",
+   "start": 124.14
+  },
+  {
+   "en": "Another solution some services offer is to show why an item was recommended, for example, because you listened to a similar artist. Such explanations make it easier to understand the system and to decide whether its suggestion is useful. You can also ask friends for recommendations, since people sometimes choose things for reasons that a program does not notice.",
+   "zh": "有些服務還提供另一種做法：顯示推薦某項內容的原因，例如因為你聽過類似的歌手。這樣的說明讓人更容易理解系統，並判斷它的建議是否有用。你也可以向朋友詢問推薦，因為人們選擇某些東西的理由，有時是程式注意不到的。",
+   "start": 135.83
+  },
+  {
+   "en": "You do not have to stop using recommendations to stay in control. Try choosing some content yourself, removing a history item that does not represent you, or using a button such as not interested. The system can be a helpful guide, but you are still the one who decides where to go.",
+   "zh": "你不必停止使用推薦功能，也能保持掌控。試著自己選擇一些內容，刪除不代表你的歷史紀錄，或使用「不感興趣」之類的按鈕。系統可以是有幫助的嚮導，但決定要去哪裡的仍然是你。",
+   "start": 158.52
+  }
+ ],
+ "notes": [
+  {
+   "phrase": "recommendation",
+   "note": "推薦。動詞 recommend。recommendation system：推薦系統。"
+  },
+  {
+   "phrase": "clue",
+   "note": "線索。"
+  },
+  {
+   "phrase": "machine learning",
+   "note": "機器學習：讓電腦從資料中找出規律、改善判斷的方法。"
+  },
+  {
+   "phrase": "from time to time",
+   "note": "偶爾、不時。time to time 連讀時，to 會弱讀。"
+  },
+  {
+   "phrase": "one by one",
+   "note": "一個接一個、逐一。"
+  }
+ ],
+ "words": 467,
+ "duration": 176.37,
+ "audio": "audio/how-recommendation-systems-work.mp3",
+ "audio_version": "73dd57056b",
+ "voice_label": "加拿大英語 · 男聲"
+}

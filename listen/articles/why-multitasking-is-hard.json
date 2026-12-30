@@ -1,0 +1,77 @@
+{
+ "id": "why-multitasking-is-hard",
+ "title": "Why Doing Two Things at Once Is So Hard",
+ "title_zh": "為什麼同時做兩件事這麼難",
+ "topic": "心理學",
+ "voice": "en-GB-OliverNeural",
+ "date": "2026-12-30",
+ "tags": [
+  "multitasking",
+  "注意力",
+  "專注"
+ ],
+ "paragraphs": [
+  {
+   "en": "Picture a normal morning at work. You are writing an important email to a customer. Halfway through a sentence, your phone buzzes on the desk. You glance at the message, promise yourself you will answer it later, and go back to the email. But now you have forgotten what you wanted to say. You read the last two lines again, and just as you start typing, a coworker walks over to ask you a question.",
+   "zh": "想像一個普通的上班早晨。你正在寫一封給客戶的重要電子郵件。一句話寫到一半，桌上的手機震動了。你看了一眼訊息，告訴自己稍後再回，然後回到電子郵件。但現在你忘了原本要說什麼。你重讀最後兩行，才剛開始打字，同事又走過來問你一個問題。",
+   "start": 4.82
+  },
+  {
+   "en": "Many people describe themselves as good at multitasking. In everyday conversation, it is also common to say that someone did three things at the same time. However, when the tasks need careful attention, the brain usually does not do them all at once. Instead, it switches between them. Psychologists call this task switching. Each switch may take only a short time, but many small switches can add up.",
+   "zh": "許多人形容自己很擅長一心多用。日常生活中，人們也常說某人同時做了三件事。然而，當工作需要專心時，大腦通常不會同時處理所有事情，而是在不同工作之間切換。心理學家把這稱為「任務切換」。每次切換可能只花很短的時間，但許多小切換累積起來就很可觀。",
+   "start": 32.97
+  },
+  {
+   "en": "There is also the question of getting back into the original task. When you return, you may need a moment to remember where you were and what rules apply to that job. A short interruption can therefore feel longer than the time spent on the interruption itself. This is one reason why a day full of small messages can leave you tired, even if you never worked on anything very difficult.",
+   "zh": "還有一個問題是如何回到原本的工作。回來時，你可能需要一點時間想起做到哪裡，以及這件工作適用哪些規則。因此，一次短暫的打斷，感覺上可能比打斷本身所花的時間還長。這也是為什麼，即使一整天都沒做什麼特別困難的事，光是處理許多小訊息，也會讓你覺得很累。",
+   "start": 62.33
+  },
+  {
+   "en": "Of course, not every combination is a problem. Activities that are simple or very familiar, such as walking or folding clothes, can often be done while listening to music or a podcast. Learning to listen to a language while doing something familiar can work for the same reason. The main activity does not need all of your attention, so part of your mind is free to follow the words.",
+   "zh": "當然，不是每一種組合都有問題。像走路或摺衣服這類簡單或非常熟悉的活動，常常可以一邊做一邊聽音樂或Podcast。做熟悉的事情時練語言聽力，也是基於同樣的原因。主要活動不需要你全部的注意力，所以你的大腦還有一部分可以去理解聽到的內容。",
+   "start": 86.98
+  },
+  {
+   "en": "For work that needs concentration, a few simple habits may help. You can turn off notifications for a while and check your messages at set times. You can also keep a piece of paper nearby. When a new idea or task comes to mind, write it down and continue, knowing that you will deal with it later.",
+   "zh": "至於需要專心的工作，幾個簡單的習慣可能有幫助。你可以暫時關閉通知，在固定時間查看訊息。也可以在旁邊放一張紙。當新的想法或待辦事項出現時，先寫下來再繼續工作，因為你知道稍後會處理。",
+   "start": 113.14
+  },
+  {
+   "en": "It can also help to group similar tasks together. For example, you might answer several emails in one session, then put your inbox aside and work on a report. Preparing the things you need before you begin is another useful step. When your notes, files, and ideas are already in place, starting again after a break becomes a little easier.",
+   "zh": "把相似的工作放在一起處理也有幫助。例如，你可以一次回覆幾封電子郵件，然後把收件匣放到一旁，專心寫報告。開始之前先準備好需要的東西，也是很有用的一步。當筆記、檔案和想法都準備妥當，休息後重新開始就會容易一些。",
+   "start": 134.58
+  },
+  {
+   "en": "None of these ideas means that you must ignore other people all day. Coworkers and family members sometimes need you right away. The goal is simply to protect some quiet periods for the tasks that matter most. Even twenty or thirty minutes of focused work can be a good place to start.",
+   "zh": "這些方法並不是要你一整天都不理別人。同事和家人有時需要你馬上幫忙。目的只是為最重要的工作保留一些安靜的時段。即使只是二十到三十分鐘的專心工作，也是很好的開始。",
+   "start": 158.73
+  }
+ ],
+ "notes": [
+  {
+   "phrase": "multitasking",
+   "note": "一心多用，同時做多件事。multi- 表示「多」。"
+  },
+  {
+   "phrase": "interruption",
+   "note": "打斷、干擾。動詞是 interrupt。"
+  },
+  {
+   "phrase": "add up",
+   "note": "累積起來。The small costs add up：小筆花費累積起來就很可觀。"
+  },
+  {
+   "phrase": "write it down",
+   "note": "寫下來、記下來。write it down 連讀時，write 的 t 會接到後面的 it。"
+  },
+  {
+   "phrase": "concentration",
+   "note": "專心、專注。"
+  }
+ ],
+ "words": 452,
+ "duration": 178.86,
+ "audio": "audio/why-multitasking-is-hard.mp3",
+ "audio_version": "77e0b6a848",
+ "voice_label": "英式英語 · 男聲"
+}

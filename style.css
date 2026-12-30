@@ -356,3 +356,12 @@ main{max-width:1180px;margin:0 auto;padding:22px}
 .vcEx{margin-top:6px;font-size:14.5px;line-height:1.5}
 .vcExZh{color:var(--sub);font-size:14px}
 @media(max-width:600px){.gcRow,.vcRow{grid-template-columns:1fr;gap:0}.gcLab{margin-top:3px}}
+
+/* 首頁：邊做事邊聽 */
+a.listenBanner{display:flex;align-items:center;gap:14px;margin-top:16px;padding:18px;text-decoration:none;color:#fff;background:linear-gradient(120deg,#176b70,#2855a5);border:1px solid #4da6b5}
+.listenIcon{font-size:36px;line-height:1;flex:none}
+.listenText{display:flex;flex-direction:column;gap:3px;flex:1;min-width:0}
+.listenText b{font-size:21px;font-weight:900}
+.listenText small{font-size:14px;color:#e5f7ff;line-height:1.45}
+.listenGo{font-weight:800;white-space:nowrap;background:rgba(255,255,255,.16);border-radius:20px;padding:7px 12px;font-size:14px}
+@media(max-width:420px){a.listenBanner{padding:14px;gap:10px}.listenIcon{font-size:30px}.listenGo{display:none}}

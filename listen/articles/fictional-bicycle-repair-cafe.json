@@ -1,0 +1,83 @@
+{
+ "id": "fictional-bicycle-repair-cafe",
+ "title": "The Bicycle Shop That Started Serving Coffee",
+ "title_zh": "開始賣咖啡的腳踏車店",
+ "topic": "商業",
+ "voice": "en-CA-ClaraNeural",
+ "date": "2026-12-30",
+ "tags": [
+  "小型商店",
+  "腳踏車",
+  "虛構故事",
+  "商業轉型"
+ ],
+ "paragraphs": [
+  {
+   "en": "This is a fictional story about a small business. For fifteen years, Mr. Bennett had run a bicycle repair shop on a quiet street. He was excellent at his work. Customers trusted him to fix flat tires, adjust brakes, and bring old bicycles back to life. Yet business had become slower. Many people now bought inexpensive bicycles online, and when one broke, they sometimes replaced it instead of paying for a repair.",
+   "zh": "這是一個關於小型生意的虛構故事。班尼先生在一條安靜的街道上經營一家腳踏車維修店，已經十五年了。他的手藝非常好。顧客信任他，會請他補破掉的輪胎、調整煞車，讓舊腳踏車重新上路。然而，生意變得越來越冷清。現在許多人在網路上買便宜的腳踏車，車子壞了，他們有時會直接換一台，而不是付錢修理。",
+   "start": 4.7
+  },
+  {
+   "en": "One rainy afternoon, his daughter, Clara, stopped by to help clean the shop. She noticed that three customers were standing awkwardly near the door while they waited for their bicycles. There was nowhere to sit, and nothing to do except look at the tools on the wall.",
+   "zh": "一個下雨的午後，他的女兒克拉拉順道來幫忙打掃店面。她注意到有三位顧客等著拿腳踏車，尷尬地站在門邊。店裡沒有地方可以坐，除了看牆上的工具，也沒有其他事可做。",
+   "start": 36.93
+  },
+  {
+   "en": "Clara had recently finished a course in hotel management, and she had an idea. Why not turn the empty front corner of the shop into a small café? At first, Mr. Bennett laughed. He said people came to him for bicycle repairs, not for coffee. But Clara suggested a simple test. They could try it for one month, using a secondhand coffee machine and two small tables, and see what happened.",
+   "zh": "克拉拉最近剛完成飯店管理課程，她有了一個想法：為什麼不把店前面空著的角落改成一間小咖啡館？起初，班尼先生笑了。他說大家來找他是為了修腳踏車，不是喝咖啡。但克拉拉建議做個簡單的試驗。他們可以用一台二手咖啡機和兩張小桌子試一個月，看看會發生什麼事。",
+   "start": 55.49
+  },
+  {
+   "en": "They checked the local rules, got the permits they needed, and opened the café corner on a Saturday morning. The menu was short: coffee, tea, and bread from the bakery next door. While customers waited, they could sit down and enjoy a drink. Some even met other cyclists and started talking about weekend rides.",
+   "zh": "他們查了當地規定，取得需要的許可，並在一個星期六早上開了這個咖啡角落。菜單很簡單：咖啡、茶，以及隔壁麵包店的麵包。顧客等待時可以坐下來享受一杯飲料。有些人甚至認識了其他騎車的人，開始聊起週末騎車路線。",
+   "start": 85.71
+  },
+  {
+   "en": "The biggest surprise was that people who did not own a bicycle began to come in. A woman from the office across the street bought coffee every morning. After a few weeks, she asked Mr. Bennett whether he sold used bicycles. He found one in his storage room, repaired it, and sold it to her at a fair price.",
+   "zh": "最大的驚喜是，沒有腳踏車的人也開始進來。對街辦公室的一位女士每天早上來買咖啡。幾週後，她問班尼先生有沒有賣中古腳踏車。他從儲藏室找出一台腳踏車，修好後以合理的價格賣給她。",
+   "start": 108.73
+  },
+  {
+   "en": "After the first month, they looked at their numbers carefully. The café did not bring in a huge amount of money by itself. However, more customers visited the shop, and repair orders increased slightly. Clara also noticed that the busiest time for coffee was early in the morning, before most repairs began, so the two activities fit together well.",
+   "zh": "第一個月結束後，他們仔細看了帳目。咖啡館本身並沒有帶來大筆收入。不過，來店裡的顧客變多了，維修訂單也稍微增加。克拉拉還注意到，咖啡最忙的時段是一大早，在大多數維修工作開始之前，所以兩種活動配合得很好。",
+   "start": 131.2
+  },
+  {
+   "en": "One month later, a neighboring shop owner asked Clara how they had made the change. She explained that they had not tried to change everything at once. They had noticed a small problem, tested an inexpensive idea, and kept only what worked. Mr. Bennett added with a smile that good coffee had not made him a better mechanic, but it had certainly made the shop a friendlier place.",
+   "zh": "一個月後，隔壁的一位店主問克拉拉他們是怎麼改變的。她解釋說，他們並沒有試著一次改變所有事情。他們發現了一個小問題，測試一個花費不高的點子，只保留有效的做法。班尼先生笑著補充，好喝的咖啡並沒有讓他成為更好的維修師傅，但確實讓這家店變成更友善的地方。",
+   "start": 155.78
+  },
+  {
+   "en": "They decided to keep the café and add a Saturday workshop where beginners could learn basic repairs. Mr. Bennett still repaired bicycles, which was the work he loved. The difference was that his shop had become a place where neighbors liked to spend time, even when nothing was broken.",
+   "zh": "他們決定保留咖啡館，並增加一個星期六的工作坊，讓初學者學習基本維修。班尼先生仍然修理腳踏車，那是他喜愛的工作。不同的是，他的店變成了一個鄰居喜歡待的地方，即使他們沒有任何東西壞掉。",
+   "start": 182.2
+  }
+ ],
+ "notes": [
+  {
+   "phrase": "bring ... back to life",
+   "note": "讓……恢復原狀、重新運作。這裡指把舊腳踏車修好。"
+  },
+  {
+   "phrase": "stop by",
+   "note": "順道拜訪。stop by a store：順路去一趟商店。"
+  },
+  {
+   "phrase": "permit",
+   "note": "許可證（名詞）。當動詞時重音在後面，意思是「允許」。"
+  },
+  {
+   "phrase": "secondhand",
+   "note": "二手的。"
+  },
+  {
+   "phrase": "fit together",
+   "note": "互相配合。fit together 讀起來會連成一串。"
+  }
+ ],
+ "words": 479,
+ "duration": 201.71,
+ "audio": "audio/fictional-bicycle-repair-cafe.mp3",
+ "audio_version": "66cd3c39ce",
+ "voice_label": "加拿大英語 · 女聲"
+}

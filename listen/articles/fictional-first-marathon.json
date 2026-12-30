@@ -1,0 +1,84 @@
+{
+ "id": "fictional-first-marathon",
+ "title": "The Coach and the First Marathon",
+ "title_zh": "教練與他的第一場馬拉松",
+ "topic": "運動",
+ "voice": "en-GB-HollieNeural",
+ "date": "2026-12-30",
+ "tags": [
+  "跑步",
+  "馬拉松",
+  "師生",
+  "虛構故事",
+  "堅持"
+ ],
+ "paragraphs": [
+  {
+   "en": "Here is a fictional story about running. Daniel was a high school teacher who coached the school's running team. For years, he stood beside the track and encouraged his students. He told them to start slowly, to drink water, and never to give up in the middle of a race. But Daniel himself had not run a long race since he was young.",
+   "zh": "這是一個關於跑步的虛構故事。丹尼爾是一位高中老師，也是學校田徑隊的教練。多年來，他站在跑道旁鼓勵學生。他告訴他們要慢慢開始、要喝水，而且絕不能在比賽中途放棄。但丹尼爾自己從年輕以後，就沒有跑過長距離比賽。",
+   "start": 4.0
+  },
+  {
+   "en": "One spring, a student named Mei asked him why he only coached and never ran with them. It was an innocent question, but it stayed in his mind. That evening, he looked online and found a marathon taking place in a nearby city six months later. A marathon is forty-two kilometers long, a little over twenty-six miles. Daniel signed up before he could change his mind.",
+   "zh": "有一年春天，一位名叫小梅的學生問他，為什麼只當教練，從不跟他們一起跑。這是個天真的問題，卻一直留在他心裡。那天晚上，他上網找到半年後在鄰近城市舉辦的馬拉松。馬拉松全長四十二公里，比二十六英里多一點。丹尼爾趕在自己改變心意之前報了名。",
+   "start": 29.47
+  },
+  {
+   "en": "Training began quietly. He started by running three times a week for about twenty minutes. At first, even this felt difficult, and he often had to walk. Instead of getting angry with himself, he followed the same advice he gave his students. He wrote down each run in a notebook and increased the distance a little at a time. He also rested on the days in between.",
+   "zh": "訓練開始得很低調。他從每週跑三次、每次約二十分鐘開始。一開始，連這樣也很困難，他常常得改用走路。他沒有生自己的氣，而是遵循給學生的同樣建議。他把每次跑步記在筆記本裡，每次只增加一點距離。中間的日子他也會休息。",
+   "start": 58.08
+  },
+  {
+   "en": "As summer turned into autumn, his long Sunday runs grew to ten kilometers, then fifteen, then twenty. Sometimes a few of his students joined him. They ran more easily than he did, but they stayed beside him and talked about school, music, and their plans after graduation.",
+   "zh": "夏天轉為秋天，他星期日的長跑從十公里增加到十五公里，再到二十公里。有時會有幾個學生陪他跑。他們跑得比他輕鬆，但仍留在他身邊，聊學校、音樂，以及畢業後的計畫。",
+   "start": 87.27
+  },
+  {
+   "en": "On the morning of the marathon, Daniel felt nervous. He had barely slept, and the starting area was crowded with thousands of runners. When the race began, many people rushed ahead. Daniel remembered his own rule and began at a steady pace.",
+   "zh": "馬拉松當天早上，丹尼爾很緊張。他幾乎沒睡，起跑區擠滿了成千上萬的跑者。比賽開始時，許多人衝到前面。丹尼爾記得自己的規則，以穩定的速度開始跑。",
+   "start": 108.8
+  },
+  {
+   "en": "The first half went well. After thirty kilometers, however, his legs felt heavy, and every step seemed harder. At one point, he stopped at a water station and considered quitting. Then he heard familiar voices. Mei and several other students were standing behind the barrier, holding a large sign with his name on it. They had traveled to the city early that morning to cheer for him.",
+   "zh": "前半段很順利。然而，跑過三十公里後，他的雙腿變得很沉重，每一步似乎都更困難。有一次，他停在飲水站，考慮放棄。這時他聽到熟悉的聲音。小梅和其他幾個學生站在圍欄後面，舉著一面寫有他名字的大牌子。他們那天一大早就來到這座城市替他加油。",
+   "start": 128.51
+  },
+  {
+   "en": "The medal from that day now hangs on the wall of his classroom. When a new student joins the team and worries about not being fast enough, Daniel points to it and says that finishing is not only about speed. It is about preparing patiently, listening to your body, and accepting help from the people around you.",
+   "zh": "那天得到的獎牌現在掛在他教室的牆上。每當新學生加入隊伍，擔心自己跑得不夠快時，丹尼爾就指著獎牌說，完成比賽不只是速度的問題，還包括耐心地準備、聆聽自己的身體，以及接受身邊人們的幫助。",
+   "start": 158.73
+  },
+  {
+   "en": "Daniel smiled, took a drink, and started running again. He crossed the finish line much later than the fastest runners, and his legs were sore for several days afterward. Still, when he returned to the track the following week, he felt like a different kind of coach. Now he knew, from his own experience, what those last kilometers felt like.",
+   "zh": "丹尼爾笑了，喝了一口水，又開始跑。他衝過終點線的時間比最快的跑者晚很多，之後雙腿也痠痛了好幾天。不過，隔週回到跑道時，他覺得自己變成了一個不一樣的教練。現在，他從親身經驗中知道最後幾公里是什麼感覺。",
+   "start": 180.81
+  }
+ ],
+ "notes": [
+  {
+   "phrase": "marathon",
+   "note": "馬拉松，正式距離為 42.195 公里。"
+  },
+  {
+   "phrase": "give up",
+   "note": "放棄。give up 連讀時，v 和 u 連在一起。"
+  },
+  {
+   "phrase": "steady pace",
+   "note": "穩定的步調、速度。"
+  },
+  {
+   "phrase": "sore",
+   "note": "（肌肉）痠痛的。"
+  },
+  {
+   "phrase": "a little at a time",
+   "note": "一點一點地。a little 連讀時很輕。"
+  }
+ ],
+ "words": 469,
+ "duration": 206.63,
+ "audio": "audio/fictional-first-marathon.mp3",
+ "audio_version": "dfeeaf28ff",
+ "voice_label": "英式英語 · 女聲"
+}

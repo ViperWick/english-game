@@ -117,6 +117,82 @@
    "audio": "audio/fictional-first-marathon.mp3",
    "audio_version": "dfeeaf28ff",
    "data": "articles/fictional-first-marathon.json"
+  },
+  {
+   "id": "2026-12-30-fictional-wrong-station",
+   "date": "2026-12-30",
+   "title": "The Stop That Was Not on the Map",
+   "title_zh": "不在地圖上的那一站",
+   "topic": "旅遊",
+   "tags": [
+    "trains",
+    "unexpected journey",
+    "fictional"
+   ],
+   "voice": "en-US-AndrewNeural",
+   "voice_label": "美式英語 · 男聲",
+   "words": 450,
+   "duration": 156.54,
+   "audio": "audio/2026-12-30-fictional-wrong-station.mp3",
+   "audio_version": "9a78bda9d6",
+   "data": "articles/2026-12-30-fictional-wrong-station.json"
+  },
+  {
+   "id": "2026-12-30-leaving-a-clear-handover",
+   "date": "2026-12-30",
+   "title": "Leaving Work in Good Hands",
+   "title_zh": "把工作清楚地交接出去",
+   "topic": "日常工作",
+   "tags": [
+    "handover",
+    "vacation",
+    "workplace communication"
+   ],
+   "voice": "en-AU-NatashaNeural",
+   "voice_label": "澳洲英語 · 女聲",
+   "words": 414,
+   "duration": 184.7,
+   "audio": "audio/2026-12-30-leaving-a-clear-handover.mp3",
+   "audio_version": "1a26817f01",
+   "data": "articles/2026-12-30-leaving-a-clear-handover.json"
+  },
+  {
+   "id": "2026-12-30-why-the-sky-changes-color",
+   "date": "2026-12-30",
+   "title": "Blue Above, Red at Sunset",
+   "title_zh": "頭頂是藍天，日落是紅霞",
+   "topic": "科學",
+   "tags": [
+    "sky",
+    "sunlight",
+    "scattering"
+   ],
+   "voice": "en-CA-LiamNeural",
+   "voice_label": "加拿大英語 · 男聲",
+   "words": 426,
+   "duration": 166.84,
+   "audio": "audio/2026-12-30-why-the-sky-changes-color.mp3",
+   "audio_version": "8e2e77d061",
+   "data": "articles/2026-12-30-why-the-sky-changes-color.json"
+  },
+  {
+   "id": "2026-12-30-sleep-and-memory",
+   "date": "2026-12-30",
+   "title": "What Happens to Today's Memories Tonight?",
+   "title_zh": "今晚，今天的記憶會怎麼樣？",
+   "topic": "心理學",
+   "tags": [
+    "sleep",
+    "memory",
+    "dreams"
+   ],
+   "voice": "en-GB-HollieNeural",
+   "voice_label": "英式英語 · 女聲",
+   "words": 384,
+   "duration": 168.56,
+   "audio": "audio/2026-12-30-sleep-and-memory.mp3",
+   "audio_version": "5b47f63f22",
+   "data": "articles/2026-12-30-sleep-and-memory.json"
   }
  ]
 }

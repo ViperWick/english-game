@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-30-why-the-sky-changes-color",
+ "title": "Blue Above, Red at Sunset",
+ "title_zh": "頭頂是藍天，日落是紅霞",
+ "topic": "科學",
+ "voice": "en-CA-LiamNeural",
+ "date": "2026-12-30",
+ "tags": [
+  "sky",
+  "sunlight",
+  "scattering"
+ ],
+ "paragraphs": [
+  {
+   "en": "Look up on a clear morning and the sky may be a deep, even blue. Look toward the horizon that same evening, and you may see orange, pink, and red. The same sun lights both scenes. So why does the sky change its colors during the day?",
+   "zh": "在晴朗的早晨抬頭看，天空可能是一片均勻的深藍色。同一天傍晚望向地平線，你可能會看到橘色、粉紅色和紅色。照亮這兩個景象的是同一個太陽。那麼，為什麼天空的顏色在一天之中會改變？",
+   "start": 4.0
+  },
+  {
+   "en": "The answer begins with sunlight itself. Sunlight looks white or slightly yellow to us, but it is actually a mixture of many colors. You can see those colors when light passes through a glass prism or when a rainbow appears after rain. Each color travels as a wave, and the colors differ in wavelength. Red light has relatively long waves, while blue and violet light have shorter ones.",
+   "zh": "答案要從太陽光本身說起。在我們看來，太陽光是白色或略帶黃色，但它其實混合了許多顏色。當光線穿過玻璃稜鏡，或雨後出現彩虹時，你就能看到這些顏色。每種顏色都以波的形式傳播，而不同顏色的波長不同。紅光的波長相對較長，藍光和紫光的波長則較短。",
+   "start": 21.45
+  },
+  {
+   "en": "Before sunlight reaches your eyes, it passes through the atmosphere, the layer of gases surrounding Earth. Most of this air is made of nitrogen and oxygen. These tiny gas molecules redirect some of the light in different directions. Scientists call this scattering.",
+   "zh": "太陽光到達你的眼睛之前，會穿過大氣層，也就是環繞地球的氣體層。這些空氣大部分由氮氣和氧氣組成。這些微小的氣體分子會把一部分光線轉向不同的方向。科學家把這稱為散射。",
+   "start": 47.78
+  },
+  {
+   "en": "Shorter wavelengths are scattered much more than longer ones. As a result, blue light reaches your eyes from all parts of the sky, not just from the direction of the sun. You may wonder why the sky does not look violet, since violet light is scattered strongly too. Sunlight contains less violet than some other colors, and human eyes are more sensitive to blue. Together with the mixture of other scattered light, this makes the sky appear blue.",
+   "zh": "較短的波長比長波長更容易散射。因此，藍光會從天空的各個方向進入你的眼睛，而不只是從太陽的方向來。你可能會好奇，既然紫光也很容易散射，為什麼天空看起來不是紫色的。太陽光所含的紫光比某些其他顏色少，而人眼對藍光比較敏感。再加上其他散射光混合在一起，天空看起來就是藍色的。",
+   "start": 66.56
+  },
+  {
+   "en": "At sunrise and sunset, the sun is low in the sky. Its light therefore travels through much more of the atmosphere before reaching you. Along the way, a large part of the blue light is scattered away. More red and orange light remains on its way toward you, giving the sky near the sun its warm colors.",
+   "zh": "日出和日落時，太陽在天空中的位置很低。因此，陽光到達你這裡之前，要穿過厚得多的大氣層。沿途會有大量藍光被散射掉。較多的紅光和橘光繼續朝你而來，讓太陽附近的天空呈現溫暖的顏色。",
+   "start": 95.14
+  },
+  {
+   "en": "There is another way to appreciate the role of the atmosphere. In photographs taken by astronauts in space, the sky behind Earth appears black, even though the sun is shining. With almost no air there to scatter sunlight toward the camera, the background remains dark.",
+   "zh": "還有另一種方式可以理解大氣層的作用。在太空人於太空拍攝的照片中，即使太陽照耀著，地球後方的天空看起來仍是黑色的。那裡幾乎沒有空氣能把太陽光散射到相機的方向，所以背景依然是暗的。",
+   "start": 115.67
+  },
+  {
+   "en": "Clouds behave a little differently. They contain water droplets much larger than air molecules. These droplets scatter many colors more evenly, which is why clouds often look white. At sunset, clouds can also receive and reflect the warm light, creating a glowing sky.",
+   "zh": "雲的情況稍有不同。雲含有比空氣分子大得多的水滴。這些水滴會比較平均地散射多種顏色，所以雲常常看起來是白色的。日落時，雲也會接收並反射溫暖的光線，讓天空發出光彩。",
+   "start": 133.19
+  },
+  {
+   "en": "Dust, smoke, and water in the air can change the appearance of a sunset from one day to the next. The next time the evening sky turns red, you will know that you are watching sunlight take a long journey through the air around our planet.",
+   "zh": "空氣中的灰塵、煙霧和水分，會讓每天日落的樣子有所不同。下次傍晚的天空變成紅色時，你就會知道，自己看到的是太陽光穿過地球周圍的空氣、完成一段漫長旅程的結果。",
+   "start": 152.37
+  }
+ ],
+ "notes": [
+  {
+   "phrase": "scatter",
+   "note": "散開、散射。"
+  },
+  {
+   "phrase": "wavelength",
+   "note": "波長。由 wave（波）和 length（長度）組成。"
+  },
+  {
+   "phrase": "atmosphere",
+   "note": "大氣層；也可以指氣氛。"
+  },
+  {
+   "phrase": "look up",
+   "note": "抬頭看。look up 連讀時，k 和 up 會接在一起。"
+  }
+ ],
+ "sources": [
+  "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/why-the-sky-blue",
+  "https://www.wtamu.edu/~cbaird/sq/2013/03/28/why-is-the-sky-blue"
+ ],
+ "words": 426,
+ "duration": 166.84,
+ "audio": "audio/2026-12-30-why-the-sky-changes-color.mp3",
+ "audio_version": "8e2e77d061",
+ "voice_label": "加拿大英語 · 男聲"
+}

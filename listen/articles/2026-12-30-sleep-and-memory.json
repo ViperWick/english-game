@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-30-sleep-and-memory",
+ "title": "What Happens to Today's Memories Tonight?",
+ "title_zh": "今晚，今天的記憶會怎麼樣？",
+ "topic": "心理學",
+ "voice": "en-GB-HollieNeural",
+ "date": "2026-12-30",
+ "tags": [
+  "sleep",
+  "memory",
+  "dreams"
+ ],
+ "paragraphs": [
+  {
+   "en": "You spend an evening learning ten new words in another language. Some feel easy, and others disappear from your mind almost as soon as you close the book. The next morning, however, a few of the difficult ones come back to you surprisingly well. Part of the reason may be what happened while you were asleep.",
+   "zh": "你花了一個晚上學習另一種語言的十個新單字。有些感覺很簡單，其他的幾乎在你闔上書的同時就從腦中消失了。然而到了隔天早上，有幾個難記的單字卻出乎意料地回到你的記憶中。部分原因可能是你睡著時發生的事情。",
+   "start": 4.67
+  },
+  {
+   "en": "From the outside, sleep looks like a period when the body simply shuts down. In fact, the brain remains busy. During the night, we move through cycles of different sleep stages. These include lighter sleep, deep sleep, and a stage called rapid eye movement sleep, when the eyes move quickly beneath closed eyelids. Most dreaming is associated with this last stage, although dreams can also occur at other times.",
+   "zh": "從外表來看，睡眠就像身體單純停止運作的一段時間。事實上，大腦仍然很忙碌。夜晚我們會循環經過不同的睡眠階段，包括較淺的睡眠、深層睡眠，以及稱為快速動眼期的階段，這時眼睛會在閉著的眼皮下快速移動。大多數夢與最後這個階段有關，不過其他時候也可能做夢。",
+   "start": 27.4
+  },
+  {
+   "en": "Sleep helps with learning and with forming long-term memories. During sleep, the brain processes information gathered during the day, and some of that information becomes more stable. This does not mean that sleeping will automatically teach you a language or a new skill. You still need to practice while you are awake. Sleep gives your brain a chance to hold on to what you practiced.",
+   "zh": "睡眠有助於學習和形成長期記憶。睡眠期間，大腦會處理白天接收到的資訊，其中一部分會變得更加穩固。這並不表示睡覺就能自動學會一種語言或新技能。你仍然需要在清醒時練習。睡眠讓大腦有機會留住你練習過的內容。",
+   "start": 59.16
+  },
+  {
+   "en": "Forgetting is a normal part of memory too. If you remembered every advertisement, every license plate, and every casual conversation, it would be hard to find the information you actually need. Scientists are still studying exactly how the sleeping brain decides what to keep and what to let go.",
+   "zh": "遺忘也是記憶的正常現象。如果你記住每一則廣告、每一個車牌和每一段閒聊，就很難找到真正需要的資訊。科學家仍在研究，睡眠中的大腦究竟如何決定要保留什麼、捨棄什麼。",
+   "start": 86.93
+  },
+  {
+   "en": "Have you noticed that it is harder to remember a name or follow a conversation after a poor night's sleep? Lack of sleep can make it more difficult to concentrate, and concentration is necessary for taking in new information in the first place. Staying up late to review for a test may therefore bring less benefit than expected.",
+   "zh": "你有沒有注意到，睡不好的隔天，比較難想起別人的名字，或跟上一段對話？睡眠不足會讓人更難專心，而專心是吸收新資訊的必要條件。因此，熬夜準備考試所帶來的好處，可能比預期少。",
+   "start": 108.87
+  },
+  {
+   "en": "A few practical habits can support better sleep. Going to bed and waking up at roughly the same time each day helps keep a regular rhythm. A dark, quiet, and comfortable room is also useful. Many people find that reading a paper book or listening to something calm before bed helps them relax.",
+   "zh": "幾個實用的習慣有助於睡得更好。每天大約在同一時間上床和起床，有助於維持規律的節奏。黑暗、安靜又舒適的房間也很有幫助。許多人發現，睡前閱讀紙本書或聽些平靜的內容，能幫助自己放鬆。",
+   "start": 131.96
+  },
+  {
+   "en": "So the next time you learn something important, remember that learning does not completely stop when you put your books away. Rest is part of the process, not simply time taken away from it.",
+   "zh": "所以，下次學習重要的東西時，記得把書收起來並不代表學習完全停止。休息是學習過程的一部分，而不只是從學習中拿走的時間。",
+   "start": 154.67
+  }
+ ],
+ "notes": [
+  {
+   "phrase": "long-term memory",
+   "note": "長期記憶。"
+  },
+  {
+   "phrase": "hold on to",
+   "note": "抓住、留住。hold on to 連讀時三個字會接得很緊。"
+  },
+  {
+   "phrase": "take in",
+   "note": "吸收（資訊）。taking in new information：吸收新資訊。"
+  },
+  {
+   "phrase": "stay up late",
+   "note": "熬夜。"
+  }
+ ],
+ "sources": [
+  "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+  "https://www.nhlbi.nih.gov/health/sleep/why-sleep-important"
+ ],
+ "words": 384,
+ "duration": 168.56,
+ "audio": "audio/2026-12-30-sleep-and-memory.mp3",
+ "audio_version": "5b47f63f22",
+ "voice_label": "英式英語 · 女聲"
+}

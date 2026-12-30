@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-30-leaving-a-clear-handover",
+ "title": "Leaving Work in Good Hands",
+ "title_zh": "把工作清楚地交接出去",
+ "topic": "日常工作",
+ "voice": "en-AU-NatashaNeural",
+ "date": "2026-12-30",
+ "tags": [
+  "handover",
+  "vacation",
+  "workplace communication"
+ ],
+ "paragraphs": [
+  {
+   "en": "Friday afternoon, and your suitcase is already packed. The only thing between you and a week of vacation is a message to your coworker explaining what needs to be done while you are away. If that message says only that everything is in the shared folder, your coworker may spend Monday morning searching through dozens of files. A clear handover saves time for both of you.",
+   "zh": "星期五下午，你的行李箱已經打包好了。你和一週假期之間，只差一則要傳給同事的訊息，說明你不在時需要完成哪些工作。如果那則訊息只說所有東西都在共用資料夾裡，你的同事星期一早上可能得花時間翻找幾十個檔案。清楚的交接能為你們兩個人節省時間。",
+   "start": 4.02
+  },
+  {
+   "en": "Start preparing a few days before you leave. Look through your upcoming tasks and decide which ones actually need attention during your absence. Not every unfinished task is urgent. Some can wait until you return, and saying so prevents your coworker from doing unnecessary work.",
+   "zh": "提早幾天開始準備。查看即將到來的工作，決定哪些事情在你不在期間確實需要處理。不是每件未完成的工作都很緊急。有些可以等你回來再做，說明這一點可以避免同事做不必要的工作。",
+   "start": 31.46
+  },
+  {
+   "en": "For each task that does need attention, describe its current state, the next step, and the deadline. For example, instead of writing about the monthly order in a single vague sentence, you could explain that the supplier has sent a price list, that you are waiting for approval, and that the order should be placed by Wednesday. Include the exact location of any relevant documents.",
+   "zh": "針對每一件確實需要處理的工作，說明目前的狀態、下一步以及截止期限。例如，不要只用一句模糊的話提到每月訂單，你可以解釋供應商已經寄來價目表、你正在等待核准，而且應該在星期三前下訂單。附上所有相關文件的確切位置。",
+   "start": 54.05
+  },
+  {
+   "en": "People matter as much as documents. List the contacts your coworker may need, along with what each person is responsible for. If a customer is expecting a reply, it is also polite to tell that customer who will handle questions while you are away.",
+   "zh": "人和文件一樣重要。列出同事可能需要聯絡的人，以及每個人負責什麼。如果有客戶正在等回覆，告知那位客戶在你不在時由誰處理問題，也是一種禮貌。",
+   "start": 81.0
+  },
+  {
+   "en": "Whenever possible, spend a few minutes going through the handover together before you leave. Questions often appear only when another person reads your notes. A phrase that seems obvious to you may be confusing to someone who has never worked on that project.",
+   "zh": "只要有可能，離開前花幾分鐘和同事一起看過交接內容。問題往往要等另一個人讀了你的筆記才會出現。對你來說顯而易見的用語，可能會讓從未參與那個專案的人感到困惑。",
+   "start": 100.71
+  },
+  {
+   "en": "Keep the document itself easy to read. Use short headings, put the most urgent items near the top, and remove details that no longer apply. A single well-organized page is usually more helpful than several long messages sent at different times. If you use a similar handover document for every trip, you can update it instead of starting from nothing.",
+   "zh": "交接文件本身要讓人容易閱讀。使用簡短的標題，把最緊急的項目放在靠近上方的位置，並刪除已經不適用的細節。一頁整理良好的文件，通常比不同時間傳送的好幾則長訊息更有幫助。如果每次出門都使用類似的交接文件，你可以直接更新它，不必從頭開始。",
+   "start": 119.7
+  },
+  {
+   "en": "It also helps to agree on when, if ever, your coworker should contact you. You might say that you are available only for a serious problem. Otherwise, both of you may feel uncertain about whether a small question deserves a message.",
+   "zh": "說好同事在什麼情況下才需要聯絡你，也很有幫助。你可以表示只有發生嚴重問題時才能聯絡你。否則，你們兩個都可能不確定一個小問題是否值得傳訊息。",
+   "start": 146.61
+  },
+  {
+   "en": "Finally, when you return, ask for a short update. Thank the person who covered for you, check what changed, and pick up the tasks that were waiting. A good handover works in both directions: it protects the work while you are gone and makes your first day back much easier.",
+   "zh": "最後，回來時請同事簡單說明最新狀況。感謝替你代班的人，確認有哪些變動，再接手等待處理的工作。良好的交接是雙向的：它能在你不在時確保工作順利進行，也讓你回來的第一天輕鬆許多。",
+   "start": 164.54
+  }
+ ],
+ "notes": [
+  {
+   "phrase": "handover",
+   "note": "工作交接。hand over 當動詞用。"
+  },
+  {
+   "phrase": "deadline",
+   "note": "截止期限。"
+  },
+  {
+   "phrase": "pick up",
+   "note": "這裡指接手、繼續處理。pick up 連讀時，k 會接到後面的 up。"
+  },
+  {
+   "phrase": "cover for",
+   "note": "代替某人工作。"
+  }
+ ],
+ "words": 414,
+ "duration": 184.7,
+ "audio": "audio/2026-12-30-leaving-a-clear-handover.mp3",
+ "audio_version": "1a26817f01",
+ "voice_label": "澳洲英語 · 女聲"
+}

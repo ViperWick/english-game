@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-30-fictional-wrong-station",
+ "title": "The Stop That Was Not on the Map",
+ "title_zh": "不在地圖上的那一站",
+ "topic": "旅遊",
+ "voice": "en-US-AndrewNeural",
+ "date": "2026-12-30",
+ "tags": [
+  "trains",
+  "unexpected journey",
+  "fictional"
+ ],
+ "paragraphs": [
+  {
+   "en": "This is a fictional travel story. The train doors closed, and Helen looked out of the window just as the name of the station slid past. She had planned to get off at the famous old castle. Instead, she had fallen asleep, and now the train was climbing into green hills she did not recognize. Twenty minutes later, a cheerful announcement said that this was the final stop. Helen was the only passenger left in her carriage.",
+   "zh": "這是一個虛構的旅遊故事。火車門關上了，海倫往窗外看，正好看到車站名稱從眼前掠過。她原本計畫在著名的古堡那一站下車。然而她睡著了，現在火車正爬上她不認得的翠綠山丘。二十分鐘後，一段輕快的廣播宣布這裡是終點站。她的車廂裡只剩下海倫一名乘客。",
+   "start": 3.26
+  },
+  {
+   "en": "The station was tiny. There was one wooden bench, a ticket machine, and a garden full of yellow flowers. Helen asked the station worker when the next train back would leave. Not for another three hours, he explained. She sighed and wondered how she would spend such a long time in a place that had not appeared in any of her travel guides.",
+   "zh": "這座車站非常小。這裡只有一張木長椅、一台售票機，還有一座種滿黃花的花園。海倫問車站人員，下一班回程火車什麼時候開。他解釋說，還要再等三個小時。她嘆了口氣，心想自己該如何在這個地方待上這麼久，而她的旅遊指南裡完全沒有提到這裡。",
+   "start": 30.14
+  },
+  {
+   "en": "Then she noticed a wonderful smell coming from across the road. A bakery stood there with its door open. Inside, an older man was taking trays of bread out of an oven. Helen pointed to a round loaf with seeds on top and bought a cup of tea as well. The baker saw her confused expression and asked whether she was lost.",
+   "zh": "這時，她注意到馬路對面飄來一股香味。那裡有一家麵包店，門是開著的。店裡，一位年長的男子正把一盤盤麵包從烤箱裡拿出來。海倫指著一個上面灑了種子的圓麵包，還買了一杯茶。麵包師傅看到她困惑的表情，便問她是不是迷路了。",
+   "start": 50.95
+  },
+  {
+   "en": "When Helen told him what had happened, he laughed and said that missing a station was sometimes a useful mistake. He suggested a short walk along the river behind the bakery. The path, he promised, was easy to follow and would bring her back to the same street.",
+   "zh": "海倫告訴他發生了什麼事後，他笑著說，錯過一站有時是個有用的錯誤。他建議她沿著麵包店後面的河散散步。他保證那條小路很好走，而且會帶她回到同一條街上。",
+   "start": 71.12
+  },
+  {
+   "en": "At first, Helen kept checking the time on her phone. She was worried that she might miss another train. Gradually, the sound of the water and the birds made her slow down. She put the phone away and simply listened.",
+   "zh": "起初，海倫一直查看手機上的時間。她擔心自己又會錯過一班火車。漸漸地，流水聲和鳥鳴聲讓她放慢腳步。她收起手機，只是靜靜地聽著。",
+   "start": 87.2
+  },
+  {
+   "en": "The riverside path passed small gardens, a wooden bridge, and a field where several sheep were resting. Near the bridge, two children were painting pictures of the water. Helen sat on a rock and ate her bread. It was still warm, and it tasted better than anything she had eaten during her trip.",
+   "zh": "河畔小路經過小花園、一座木橋，以及一片有幾隻羊正在休息的田野。橋附近，兩個孩子正在畫河水的圖畫。海倫坐在石頭上吃麵包。麵包還是溫的，味道比她這趟旅程中吃過的任何東西都好。",
+   "start": 100.81
+  },
+  {
+   "en": "Before leaving, she returned to the bakery and bought two more loaves, one for herself and one for her brother. The baker wrapped them in paper and wrote down the name of the village. On the train back, Helen looked at the list of famous sights she still hoped to visit.",
+   "zh": "離開前，她回到麵包店，又買了兩個麵包，一個給自己，一個給她的兄弟。麵包師傅用紙把麵包包起來，並寫下村莊的名字。在回程的火車上，海倫看著她仍希望造訪的知名景點清單。",
+   "start": 119.32
+  },
+  {
+   "en": "She did visit the castle the following day, and it was beautiful. But when friends later asked about her favorite moment of the journey, she always described the quiet village, the river, and the bread. Since then, whenever she travels, she leaves at least one afternoon free, just in case an unexpected turn leads somewhere wonderful.",
+   "zh": "隔天她確實去了古堡，古堡很漂亮。但後來朋友問她這趟旅程最喜歡的時刻時，她總是描述那個安靜的村莊、那條河和那些麵包。從那以後，無論去哪裡旅行，她至少會留一個下午空下來，以防意外轉彎時能走到某個美好的地方。",
+   "start": 135.93
+  }
+ ],
+ "notes": [
+  {
+   "phrase": "carriage",
+   "note": "火車的車廂。"
+  },
+  {
+   "phrase": "get off",
+   "note": "下車。get on 是上車。get off 連讀時，t 會接到 off。"
+  },
+  {
+   "phrase": "loaf",
+   "note": "一條（麵包）。複數是 loaves。"
+  },
+  {
+   "phrase": "in case",
+   "note": "以防、以防萬一。in case 會流暢地連在一起讀。"
+  }
+ ],
+ "words": 450,
+ "duration": 156.54,
+ "audio": "audio/2026-12-30-fictional-wrong-station.mp3",
+ "audio_version": "9a78bda9d6",
+ "voice_label": "美式英語 · 男聲"
+}

@@ -112,7 +112,7 @@
 | [The 10-Point: U.S. Hits Cuba With ‘Precision Strike’](https://www.wsj.com/finance/investing/trumps-military-attack-on-cuba-e0fd3336) | WSJ The 10-Point | 2026-12-28 |
 | [Microsoft CEO Satya Nadella Says AI Agents Are Insider Risks Whose Permissions and Kill Switches Belong Outside the Model](https://www.linkedin.com/pulse/microsoft-ceo-satya-nadella-says-ai-agents-insider-risks-whose-kzm0c) | Tenten | AI for Business | 2026-12-28 |
 | [Wall Street Puts Megacap Tech Stocks Back on Top](https://www.wsj.com/finance/investing/wall-street-puts-megacap-tech-stocks-back-on-top-a7627eb4) | WSJ Wealth Adviser Briefing | 2026-12-29 |
-| [The 10-Point: Trump Says Cuba Attack Is ‘Phase One’](https://www.wsj.com/world/how-trump-landed-on-a-warning-shot-for-cuba-4e3d938f) | WSJ The 10-Point | 2026-12-29 |
+| The 10-Point: Alzheimer’s Treatments, AI Campuses and Organized Crime | WSJ The 10-Point | 2026-12-29 |
 | [The Wall Street Again Faces Trillions of Dollars in New Issues](https://www.wsj.com/finance/investing/the-wall-street-again-faces-trillions-of-dollars-in-new-issues-61a7bce6) | WSJ Wealth Adviser Briefing | 2026-12-30 |
 | [WSJ What's News: Google AI Model Theft, Oil Shipping & AI Hearings](https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e) | WSJ What's News | 2026-12-30 |
 

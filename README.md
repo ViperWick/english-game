@@ -115,6 +115,8 @@
 | [The 10-Point: Trump Says Cuba Attack Is ‘Phase One’](https://www.wsj.com/world/how-trump-landed-on-a-warning-shot-for-cuba-4e3d938f) | WSJ The 10-Point | 2026-12-29 |
 | [The Wall Street Again Faces Trillions of Dollars in New Issues](https://www.wsj.com/finance/investing/the-wall-street-again-faces-trillions-of-dollars-in-new-issues-61a7bce6) | WSJ Wealth Adviser Briefing | 2026-12-30 |
 | [WSJ What's News: Google AI Model Theft, Oil Shipping & AI Hearings](https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e) | WSJ What's News | 2026-12-30 |
+| [Democrats Taking Control of Congress to Put Critical Focus on Wall Street](https://www.wsj.com/finance/investing/democrats-taking-control-of-congress-to-put-critical-focus-on-wall-street-5d2343ff) | WSJ Wealth Adviser Briefing | 2026-12-31 |
+| [Bitcoin Is Almost 18. It’s Having a Midlife Crisis.](https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5) | WSJ What's News | 2026-12-31 |
 
 文章版權屬於原出版者。網路版只引用出題用的少量短句（每篇最多 15 句），不放全文；**全文請看原文**（多數需訂閱）。
 

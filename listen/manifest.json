@@ -309,6 +309,26 @@
    "audio": "audio/2026-12-30-fictional-feedback-design.mp3",
    "audio_version": "2044b36775",
    "data": "articles/2026-12-30-fictional-feedback-design.json"
+  },
+  {
+   "id": "2026-12-31-how-railroads-set-the-clocks",
+   "date": "2026-12-31",
+   "title": "How the Railroads Set the World's Clocks",
+   "title_zh": "鐵路如何替世界對時",
+   "topic": "歷史",
+   "tags": [
+    "time zones",
+    "railroads",
+    "standard time",
+    "greenwich"
+   ],
+   "voice": "en-US-GuyNeural",
+   "voice_label": "美式英語 · 男聲",
+   "words": 373,
+   "duration": 151.06,
+   "audio": "audio/2026-12-31-how-railroads-set-the-clocks.mp3",
+   "audio_version": "38884c186f",
+   "data": "articles/2026-12-31-how-railroads-set-the-clocks.json"
   }
  ]
 }

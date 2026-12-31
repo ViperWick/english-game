@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-31-how-railroads-set-the-clocks",
+ "title": "How the Railroads Set the World's Clocks",
+ "title_zh": "鐵路如何替世界對時",
+ "topic": "歷史",
+ "voice": "en-US-GuyNeural",
+ "date": "2026-12-31",
+ "tags": [
+  "time zones",
+  "railroads",
+  "standard time",
+  "greenwich"
+ ],
+ "paragraphs": [
+  {
+   "en": "Look at your phone and you will see the exact time, the same time as everyone else in your city. That feels completely normal today. But less than one hundred and fifty years ago, the time could be different in towns only a short train ride apart. This is the story of how the railroads helped the world agree on what time it is.",
+   "zh": "看看你的手機，就能看到精確的時間，和你所在城市的每個人都一樣。這在今天感覺再正常不過。但在不到一百五十年前，只隔一小段火車車程的兩個城鎮，時間就可能不一樣。這是鐵路如何幫助世界對「現在幾點」達成共識的故事。",
+   "start": 4.41
+  },
+  {
+   "en": "For most of history, people set their clocks by the sun. Noon was the moment when the sun stood highest in the sky. Because the earth turns, that moment comes a little earlier in the east and a little later in the west. So every town kept its own local time, and nobody really minded. When travel was slow, a difference of a few minutes did not matter.",
+   "zh": "在歷史上的大部分時間，人們依照太陽來調整時鐘。中午就是太陽在天空中最高的那一刻。因為地球在自轉，這一刻在東邊會早一點到來，在西邊則晚一點。所以每個城鎮都有自己的當地時間，而且沒有人真的在意。在旅行很緩慢的年代，幾分鐘的差距並不重要。",
+   "start": 26.73
+  },
+  {
+   "en": "Then the railroads arrived, and everything sped up. In the United States, each railroad company ran its trains on its own clock, often based on the time in one important city. A single station might show several different times on several different clocks. Passengers missed connections, timetables were hard to read, and the confusion could even make train travel less safe.",
+   "zh": "後來鐵路出現了，一切都加快了速度。在美國，每家鐵路公司都用自己的時鐘來行駛列車，通常是以某個重要城市的時間為準。一個車站可能在好幾個時鐘上顯示好幾種不同的時間。乘客錯過轉乘，時刻表難以閱讀，這種混亂甚至可能讓搭火車變得比較不安全。",
+   "start": 51.79
+  },
+  {
+   "en": "The railroads decided to fix the problem themselves. They adopted a plan from William F. Allen, the editor of a railway guide, which divided the country into a few broad time zones. Inside each zone, every clock would show the same time. On November eighteenth, eighteen eighty-three, stations across the country reset their clocks. Because some clocks were moved back after they had already reached noon, people later called it \"the Day of Two Noons.\"",
+   "zh": "鐵路公司決定自己解決這個問題。他們採用了一份鐵路指南編輯威廉・艾倫提出的方案，把全國分成幾個大的時區。在每個時區內，所有時鐘都顯示相同的時間。一八八三年十一月十八日，全國各地的車站重新設定了時鐘。由於有些時鐘在已經過了中午之後又被調回去，人們後來稱那天為「有兩個中午的日子」。",
+   "start": 76.95
+  },
+  {
+   "en": "The idea soon went global. In eighteen eighty-four, representatives from many countries met in Washington, D.C., at the International Meridian Conference. They recommended the line running through Greenwich, in London, as zero degrees longitude. That line became the starting point for measuring both location and time around the world.",
+   "zh": "這個想法很快就推向全球。一八八四年，許多國家的代表在華盛頓特區召開國際子午線會議。他們建議以通過倫敦格林威治的那條線作為零度經線。這條線成為全世界測量位置和時間的起點。",
+   "start": 107.12
+  },
+  {
+   "en": "Interestingly, the railroad time zones were not written into American federal law until nineteen eighteen. For more than thirty years, ordinary people simply followed the trains. So the next time you check the clock before a meeting, remember that the shared time you rely on began with a practical problem at a busy train station.",
+   "zh": "有趣的是，鐵路時區直到一九一八年才被寫進美國聯邦法律。三十多年來，一般人就只是跟著火車的時間走。所以下次你在開會前看時鐘時，記得你所依賴的這個共同時間，起源於繁忙火車站裡的一個實際問題。",
+   "start": 130.14
+  }
+ ],
+ "notes": [
+  {
+   "phrase": "time zone",
+   "note": "時區。複數 time zones，文中說 divided the country into a few broad time zones。"
+  },
+  {
+   "phrase": "missed connections",
+   "note": "錯過轉乘。connection 在交通上指「接駁、轉乘班次」。"
+  },
+  {
+   "phrase": "reset their clocks",
+   "note": "重新設定時鐘。reset 重音在後：re-SET；their clocks 連讀時 their 的 r 接到 clocks。"
+  },
+  {
+   "phrase": "rely on",
+   "note": "依賴。連讀成 re-ly-on，聽起來像一個字。"
+  },
+  {
+   "phrase": "longitude",
+   "note": "經度（latitude 是緯度）。zero degrees longitude 即零度經線。"
+  }
+ ],
+ "sources": [
+  "https://guides.loc.gov/this-month-in-business-history/november/day-of-two-noons",
+  "https://en.wikipedia.org/wiki/International_Meridian_Conference"
+ ],
+ "words": 373,
+ "duration": 151.06,
+ "audio": "audio/2026-12-31-how-railroads-set-the-clocks.mp3",
+ "audio_version": "38884c186f",
+ "voice_label": "美式英語 · 男聲"
+}

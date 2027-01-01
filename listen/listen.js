@@ -67,9 +67,21 @@
             ...rest.filter(a => finished(a.id)).map(a => a.id)];
   }
 
+  let wordData = null, wordDataPromise = null, lookupWords = new Map();
+  const cards = window.createWordCards({
+    audio,
+    reader: () => readerData,
+    current: () => current ? current.id : null,
+    data: () => wordData,
+    promise: () => wordDataPromise,
+    play: () => play(),
+    jump: t => jump(t)
+  });
+
   function load(id, pos) {
     const a = byId.get(id);
     if (!a) return;
+    cards.dismissAll();
     current = a;
     pending = Math.max(0, Number(pos) || 0);
     if (pending >= a.duration - 1) pending = 0;
@@ -287,6 +299,7 @@
   async function openReader(id) {
     const req = ++readerRequest;
     readerId = null; readerData = null;
+    lookupWords = new Map();
     flatWords = []; paraEls = []; zhEls = [];
     activeWord = activePara = activeZh = -1;
     manual = false; manualUntil = 0; updateFollow();
@@ -294,6 +307,15 @@
     try {
       const a = byId.get(id);
       const timingPromise = loadTimings(a);
+      wordData = null;
+      wordDataPromise = null;
+      if (a.word_data) {
+        const dp = getJSON(a.word_data + "?v=" + encodeURIComponent(a.word_data_version || "")).then(wd => {
+          if (req === readerRequest && wd && wd.id === id) wordData = wd;
+          return wd;
+        }).catch(() => null);
+        wordDataPromise = dp;
+      }
       const d = await getJSON(a.data + "?v=" + encodeURIComponent((a.audio_version || "") + "-" + (a.timings_version || "")), {cache: "no-cache"});
       const timing = await timingPromise;
       if (req !== readerRequest) return;
@@ -308,25 +330,24 @@
       d.paragraphs.forEach((p, i) => {
         const wrap = el("div", "para");
         const en = el("p", "en"); en.lang = "en";
-        if (synced) {
-          // Preserve the original whitespace and punctuation.
-          const text = p.en.trim();
-          const pieces = text.split(/(\s+)/);
-          let wi = 0;
-          for (const piece of pieces) {
-            if (!piece) continue;
-            if (/^\s+$/.test(piece)) { en.append(document.createTextNode(piece)); continue; }
-            const time = timing.paragraphs[i][wi++];
-            const w = el("span", "word", piece);
-            flatWords.push({el: w, start: time[0], end: time[1], para: i});
-            en.append(w);
+        // Every word can be tapped, even if playback timing is unavailable.
+        const pieces = p.en.trim().split(/(\s+)/);
+        let wi = 0;
+        for (const piece of pieces) {
+          if (!piece) continue;
+          if (/^\s+$/.test(piece)) { en.append(document.createTextNode(piece)); continue; }
+          const w = el("span", "word", piece);
+          w.tabIndex = 0;
+          w.setAttribute("role", "button");
+          w.setAttribute("aria-haspopup", "dialog");
+          const item = {el: w, text: piece, para: i, wi: wi, start: synced ? timing.paragraphs[i][wi][0] : null};
+          if (synced) {
+            item.end = timing.paragraphs[i][wi][1];
+            flatWords.push(item);
           }
-        } else {
-          en.textContent = p.en;
-          en.addEventListener("click", () => {
-            if (hasSelection()) return;
-            jump(p.start || 0);
-          });
+          wi++;
+          lookupWords.set(w, item);
+          en.append(w);
         }
         wrap.append(en);
         wrap.dataset.index = i;
@@ -336,8 +357,8 @@
         zhEls.push(zh);
         translations.append(zh);
       });
-      $("syncHint").textContent = synced ? "點選任一個英文字，就能從那裡開始播放。" :
-        "這篇文章暫時無法逐字標示；點選段落可從該段開始播放。";
+      $("syncHint").textContent = synced ? "點選任一個英文字，查看意思並聽發音；單字卡內可選擇從該字播放。" :
+        "這篇文章暫時無法逐字標示；點選英文字仍可查看意思並聽發音。";
       const notes = $("notes"); notes.replaceChildren();
       d.notes.forEach(n => {
         const li = el("li");
@@ -486,21 +507,19 @@
     followWord(true);
   });
 
-  let indexedWords = null;
   $("paragraphs").addEventListener("click", e => {
     const w = e.target.closest && e.target.closest(".word");
     if (!w || hasSelection()) return;
-    if (indexedWords !== flatWords) {
-      wordIndex = new Map(flatWords.map(x => [x.el, x]));
-      indexedWords = flatWords;
-    }
-    // Re-render always creates new elements; rebuild if this word is unknown.
-    let item = wordIndex.get(w);
-    if (!item) {
-      wordIndex = new Map(flatWords.map(x => [x.el, x]));
-      item = wordIndex.get(w);
-    }
-    if (item) jump(item.start);
+    const item = lookupWords.get(w);
+    if (item) cards.open(item);
+  });
+  $("paragraphs").addEventListener("keydown", e => {
+    if (e.key !== "Enter" && e.key !== " ") return;
+    const w = e.target.closest && e.target.closest(".word");
+    const item = w && lookupWords.get(w);
+    if (!item) return;
+    e.preventDefault();
+    cards.open(item);
   });
 
   function playReader(restart) {
@@ -539,14 +558,14 @@
   function setupMedia() {
     if (!("mediaSession" in navigator)) return;
     const actions = {
-      play: () => play(),
-      pause: () => audio.pause(),
+      play: () => { cards.dismissAll(); play(); },
+      pause: () => { cards.cancelResume(); audio.pause(); },
       previoustrack: null,
       nexttrack: () => step(1, false),
       seekbackward: d => seek(position() - ((d && d.seekOffset) || 15)),
       seekforward: d => seek(position() + ((d && d.seekOffset) || 15)),
       seekto: d => { if (d && Number.isFinite(d.seekTime)) seek(d.seekTime); },
-      stop: () => audio.pause()
+      stop: () => { cards.cancelResume(); audio.pause(); }
     };
     // Lock-screen next/previous should start playing, as users expect.
     actions.previoustrack = () => { step(-1, false); play(); };

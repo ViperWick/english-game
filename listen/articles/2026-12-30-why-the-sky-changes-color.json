@@ -80,5 +80,7 @@
  "audio_version": "8e2e77d061",
  "voice_label": "加拿大英語 · 男聲",
  "timings": "timings/2026-12-30-why-the-sky-changes-color.json",
- "timings_version": "09ed54a49b"
+ "timings_version": "09ed54a49b",
+ "word_data": "words/2026-12-30-why-the-sky-changes-color.json",
+ "word_data_version": "21b514f4c7"
 }

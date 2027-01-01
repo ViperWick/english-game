@@ -80,5 +80,7 @@
  "audio_version": "1a27cb37b8",
  "voice_label": "美式英語 · 女聲",
  "timings": "timings/2026-12-30-fictional-badminton-doubles.json",
- "timings_version": "25ef7902ba"
+ "timings_version": "25ef7902ba",
+ "word_data": "words/2026-12-30-fictional-badminton-doubles.json",
+ "word_data_version": "b8ba24c5bb"
 }

@@ -80,5 +80,7 @@
  "audio_version": "7241909079",
  "voice_label": "美式英語 · 女聲",
  "timings": "timings/octopus-unusual-ocean-animal.json",
- "timings_version": "2a8c7a46f9"
+ "timings_version": "2a8c7a46f9",
+ "word_data": "words/octopus-unusual-ocean-animal.json",
+ "word_data_version": "0ac89c79fb"
 }

@@ -75,5 +75,7 @@
  "audio_version": "77e0b6a848",
  "voice_label": "英式英語 · 男聲",
  "timings": "timings/why-multitasking-is-hard.json",
- "timings_version": "a9c5366d3b"
+ "timings_version": "a9c5366d3b",
+ "word_data": "words/why-multitasking-is-hard.json",
+ "word_data_version": "49f0b3742b"
 }

@@ -75,5 +75,7 @@
  "audio_version": "38884c186f",
  "voice_label": "美式英語 · 男聲",
  "timings": "timings/2026-12-31-how-railroads-set-the-clocks.json",
- "timings_version": "9c2a0162a0"
+ "timings_version": "9c2a0162a0",
+ "word_data": "words/2026-12-31-how-railroads-set-the-clocks.json",
+ "word_data_version": "c14af1eebb"
 }

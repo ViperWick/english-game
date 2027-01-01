@@ -80,5 +80,7 @@
  "audio_version": "73dd57056b",
  "voice_label": "加拿大英語 · 男聲",
  "timings": "timings/how-recommendation-systems-work.json",
- "timings_version": "ba94f41458"
+ "timings_version": "ba94f41458",
+ "word_data": "words/how-recommendation-systems-work.json",
+ "word_data_version": "ffcbdbf2ef"
 }

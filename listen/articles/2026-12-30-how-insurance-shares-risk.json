@@ -84,5 +84,7 @@
  "audio_version": "46dfba968e",
  "voice_label": "澳洲英語 · 男聲",
  "timings": "timings/2026-12-30-how-insurance-shares-risk.json",
- "timings_version": "85b7f1a735"
+ "timings_version": "85b7f1a735",
+ "word_data": "words/2026-12-30-how-insurance-shares-risk.json",
+ "word_data_version": "db05ca3be0"
 }

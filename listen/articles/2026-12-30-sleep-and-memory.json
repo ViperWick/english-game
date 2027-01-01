@@ -75,5 +75,7 @@
  "audio_version": "5b47f63f22",
  "voice_label": "英式英語 · 女聲",
  "timings": "timings/2026-12-30-sleep-and-memory.json",
- "timings_version": "14ddecf955"
+ "timings_version": "14ddecf955",
+ "word_data": "words/2026-12-30-sleep-and-memory.json",
+ "word_data_version": "5bff23a523"
 }

@@ -76,5 +76,7 @@
  "audio_version": "0faf79da25",
  "voice_label": "英式英語 · 男聲",
  "timings": "timings/2026-12-30-discovering-a-city-through-markets.json",
- "timings_version": "15a3495650"
+ "timings_version": "15a3495650",
+ "word_data": "words/2026-12-30-discovering-a-city-through-markets.json",
+ "word_data_version": "b4d0959704"
 }

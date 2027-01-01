@@ -80,5 +80,7 @@
  "audio_version": "bb79dba7f4",
  "voice_label": "澳洲英語 · 女聲",
  "timings": "timings/ship-of-theseus.json",
- "timings_version": "ca4be3d127"
+ "timings_version": "ca4be3d127",
+ "word_data": "words/ship-of-theseus.json",
+ "word_data_version": "4136d81960"
 }

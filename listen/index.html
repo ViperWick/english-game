@@ -6,11 +6,11 @@
 <meta name="theme-color" content="#0f1226">
 <title>🎧 邊做事邊聽｜英文闖關</title>
 <link rel="icon" href="cover.png">
-<link rel="stylesheet" href="listen.css?v=2">
+<link rel="stylesheet" href="listen.css?v=3">
 </head>
 <body>
 <main>
-  <nav class="top"><a href="../index.html">← 回英文闖關</a></nav>
+  <nav class="top"><a href="../index.html">← 回英文闖關</a><button type="button" id="showSaved">⭐ 收藏單字 <span id="savedCount">0</span></button></nav>
   <header>
     <h1>🎧 邊做事邊聽</h1>
     <p>原創英文短文，按一下就能連續收聽，一邊做其他事一邊練聽力。</p>
@@ -49,7 +49,7 @@
       <div class="readingLabel" id="readingLabel">♪ 目前文章的英文全文</div>
       <button type="button" id="restartHere">從頭播放</button>
     </div>
-    <p class="hint" id="syncHint">點選任一個英文字，就能從那裡開始播放。</p>
+    <p class="hint" id="syncHint">點選任一個英文字，查看意思並聽發音。</p>
     <div id="paragraphs"></div>
     <details class="extra" id="translationBox">
       <summary>中文翻譯</summary>
@@ -68,8 +68,50 @@
     <p class="hint">目前的文章排在最前面，接著是未聽完的文章。點選文章即可移到上方播放。</p>
     <ol id="list"></ol>
   </section>
+  <dialog id="wordCard" class="sheet" aria-labelledby="wcWord">
+    <div class="sheetTop">
+      <div>
+        <h2 id="wcWord" lang="en"></h2>
+        <div id="wcMeta" class="wcMeta"></div>
+      </div>
+      <button type="button" id="wcClose" class="closeSheet" aria-label="關閉單字說明">✕</button>
+    </div>
+    <div class="wcPronounce">
+      <span id="wcIpa" class="wcIpa"></span>
+      <button type="button" id="wcNormal">🔊 發音</button>
+      <button type="button" id="wcSlow">🐢 慢速</button>
+    </div>
+    <div id="wcSpeechStatus" class="hint" role="status" aria-live="polite"></div>
+    <div class="wcMeaning">
+      <div class="wcLabel" id="wcMeaningLabel">本句中的意思</div>
+      <div id="wcZh"></div>
+    </div>
+    <div id="wcContext" class="wcContext" lang="en"></div>
+    <div id="wcContextZh" class="wcContextZh" hidden></div>
+    <div id="wcExampleBox" class="wcExample">
+      <div class="wcLabel">延伸例句</div>
+      <p id="wcExample" lang="en"></p>
+      <p id="wcExampleZh"></p>
+    </div>
+    <div class="wcActions">
+      <button type="button" id="wcPlayHere" class="primary">▶ 從這裡播放</button>
+      <button type="button" id="wcSave" aria-pressed="false">☆ 收藏</button>
+    </div>
+  </dialog>
+
+  <dialog id="savedDialog" class="sheet" aria-labelledby="savedTitle">
+    <div class="sheetTop">
+      <h2 id="savedTitle">⭐ 收藏單字</h2>
+      <button type="button" id="savedClose" class="closeSheet" aria-label="關閉收藏單字">✕</button>
+    </div>
+    <p class="hint">收藏的單字只儲存在這個瀏覽器中。</p>
+    <ul id="savedList"></ul>
+  </dialog>
+
+  <audio id="wordAudio" preload="none" playsinline></audio>
   <audio id="audio" preload="metadata" playsinline></audio>
 </main>
-<script src="listen.js?v=2"></script>
+<script src="wordcard.js?v=1"></script>
+<script src="listen.js?v=3"></script>
 </body>
 </html>

@@ -84,3 +84,41 @@ ol{list-style:none;margin:0;padding:0}
 }
 
 .player:has(+ .reader[hidden]){border-bottom-left-radius:20px;border-bottom-right-radius:20px;margin-bottom:22px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#showSaved{font-size:13px;padding:6px 10px;border-radius:20px}
+.word:focus-visible{outline:2px solid #fbbf24;outline-offset:1px}
+.word.looked-up{outline:2px solid #7dd3fc;outline-offset:1px;background:#38406f}
+.sheet{width:min(560px,calc(100% - 32px));max-height:min(85vh,760px);max-height:min(85dvh,760px);overflow:auto;overscroll-behavior:contain;margin:auto;padding:22px;border:1px solid #565d99;border-radius:22px;background:#1b1f3b;color:var(--txt);box-shadow:0 20px 70px #000b}
+.sheet::backdrop{background:rgba(5,7,20,.62)}
+.sheetTop{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.sheetTop>div{min-width:0;overflow-wrap:anywhere}
+#wcWord{font-size:32px;line-height:1.2;margin:0 0 5px}
+.closeSheet{flex:none;width:42px;height:42px;padding:0;border-radius:50%;font-size:18px}
+.wcMeta{color:var(--sub);font-size:14px}
+.wcPronounce{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
+.wcIpa{font-size:18px;color:#a5d8ff;margin-right:auto;overflow-wrap:anywhere}
+.wcPronounce button{padding:8px 13px;font-size:15px}
+#wcSpeechStatus{margin:4px 0}#wcSpeechStatus:empty{display:none}
+.wcMeaning{background:#252a50;border-radius:14px;padding:13px 15px;margin-top:12px}
+.wcLabel{font-size:12px;font-weight:700;color:#fbbf24;margin-bottom:4px}
+#wcZh{font-size:20px;font-weight:700;line-height:1.5}
+.wcContext{margin-top:12px;font-size:16px;line-height:1.7;overflow-wrap:break-word}
+.wcContext mark{background:transparent;color:#fbbf24;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.wcContextZh{margin-top:6px;color:#b9bfeb;font-size:14px;line-height:1.7}
+.wcExample{border-top:1px solid #303661;margin-top:15px;padding-top:13px}
+.wcExample p{margin:5px 0;line-height:1.6}
+#wcExample{font-size:17px}#wcExampleZh{font-size:14px;color:#b9bfeb}
+.wcActions{display:grid;grid-template-columns:1.6fr 1fr;gap:10px;margin-top:18px}
+.wcActions button{padding:12px 8px;font-weight:700}
+#wcSave[aria-pressed=true]{border-color:#fbbf24;color:#fbbf24}
+#savedList{list-style:none;padding:0;margin:10px 0 0}
+.savedItem{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.savedOpen{flex:1;min-width:0;text-align:left;font-size:14px;overflow-wrap:anywhere}
+.savedOpen b{font-size:16px}.savedOpen span{color:#b9bfeb}
+.savedDelete{padding:8px 10px;font-size:13px}
+@media(max-width:600px){
+ .sheet{width:100%;max-width:100%;margin:auto 0 0;position:fixed;bottom:0;left:0;right:0;top:auto;border-bottom:0;border-radius:22px 22px 0 0;padding:20px 16px calc(18px + env(safe-area-inset-bottom));max-height:88vh;max-height:88dvh}
+}
+@media(max-width:600px){
+ dialog.sheet:modal{inset:auto 0 0 0}
+}

@@ -81,5 +81,7 @@
  "audio_version": "66cd3c39ce",
  "voice_label": "加拿大英語 · 女聲",
  "timings": "timings/fictional-bicycle-repair-cafe.json",
- "timings_version": "80f724e04a"
+ "timings_version": "80f724e04a",
+ "word_data": "words/fictional-bicycle-repair-cafe.json",
+ "word_data_version": "10503cce5f"
 }

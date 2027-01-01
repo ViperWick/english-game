@@ -80,5 +80,7 @@
  "audio_version": "0705c86835",
  "voice_label": "加拿大英語 · 女聲",
  "timings": "timings/2026-12-30-how-gps-finds-location.json",
- "timings_version": "0163d7332b"
+ "timings_version": "0163d7332b",
+ "word_data": "words/2026-12-30-how-gps-finds-location.json",
+ "word_data_version": "0bddcbdefe"
 }

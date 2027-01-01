@@ -76,5 +76,7 @@
  "audio_version": "9a78bda9d6",
  "voice_label": "美式英語 · 男聲",
  "timings": "timings/2026-12-30-fictional-wrong-station.json",
- "timings_version": "d339cd6757"
+ "timings_version": "d339cd6757",
+ "word_data": "words/2026-12-30-fictional-wrong-station.json",
+ "word_data_version": "6d18e9a322"
 }

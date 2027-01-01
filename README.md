@@ -2,7 +2,7 @@
 
 用真實 YouTube 影片練英文聽力和單字的小遊戲。一部影片 = 一關。
 
-👉 **開始玩：https://viperwick.github.io/english-game/**（手機、電腦都可以）
+👉 **開始玩：https://viperwick.github.io/english-game/      **（手機、電腦都可以）
 
 ## 🎮 玩法
 - 🎧 **聽力**：聽一句原音（文章關卡用瀏覽器朗讀），4 句選 1（🐢 可以放慢）

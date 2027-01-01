@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0f1226">
 <title>🎧 邊做事邊聽｜英文闖關</title>
 <link rel="icon" href="cover.png">
-<link rel="stylesheet" href="listen.css?v=1">
+<link rel="stylesheet" href="listen.css?v=2">
 </head>
 <body>
 <main>
@@ -44,28 +44,32 @@
     <div id="status" role="status" aria-live="polite"></div>
   </section>
 
-  <section class="card reader" id="reader" hidden aria-label="文章內容">
+  <section class="card reader" id="reader" hidden aria-label="目前文章內容">
     <div class="readerHead">
-      <div><div class="meta" id="readMeta"></div><h2 id="readTitle" lang="en"></h2><div class="zhTitle" id="readZh"></div></div>
-      <button type="button" id="closeReader" aria-label="關閉文章">✕</button>
-    </div>
-    <div class="readerActions">
-      <button type="button" class="primary" id="playHere">▶ 從這篇連續播放</button>
+      <div class="readingLabel" id="readingLabel">♪ 目前文章的英文全文</div>
       <button type="button" id="restartHere">從頭播放</button>
-      <button type="button" id="translate" aria-pressed="true">中文翻譯：開</button>
     </div>
+    <p class="hint" id="syncHint">點選任一個英文字，就能從那裡開始播放。</p>
     <div id="paragraphs"></div>
-    <div class="notes"><h3>💡 小筆記</h3><ul id="notes"></ul></div>
-    <div id="sources" class="sources"></div>
+    <details class="extra" id="translationBox">
+      <summary>中文翻譯</summary>
+      <div id="translations"></div>
+    </details>
+    <details class="extra notes" id="notesBox">
+      <summary>💡 小筆記</summary>
+      <ul id="notes"></ul>
+      <div id="sources" class="sources"></div>
+    </details>
   </section>
+  <button type="button" id="follow" class="follow" hidden>回到正在念的字</button>
 
   <section aria-labelledby="listTitle">
     <div class="listHead"><h2 id="listTitle">文章列表</h2><span id="count"></span></div>
-    <p class="hint">未聽完的文章排在前面。點選文章可閱讀英文、中文翻譯與小筆記。</p>
+    <p class="hint">目前的文章排在最前面，接著是未聽完的文章。點選文章即可移到上方播放。</p>
     <ol id="list"></ol>
   </section>
   <audio id="audio" preload="metadata" playsinline></audio>
 </main>
-<script src="listen.js?v=1"></script>
+<script src="listen.js?v=2"></script>
 </body>
 </html>

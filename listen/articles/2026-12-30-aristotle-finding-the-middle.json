@@ -81,5 +81,7 @@
  "duration": 183.26,
  "audio": "audio/2026-12-30-aristotle-finding-the-middle.mp3",
  "audio_version": "e827da3043",
- "voice_label": "美式英語 · 男聲"
+ "voice_label": "美式英語 · 男聲",
+ "timings": "timings/2026-12-30-aristotle-finding-the-middle.json",
+ "timings_version": "bcc31eda98"
 }

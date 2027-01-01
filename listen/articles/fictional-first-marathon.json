@@ -80,5 +80,7 @@
  "duration": 206.63,
  "audio": "audio/fictional-first-marathon.mp3",
  "audio_version": "dfeeaf28ff",
- "voice_label": "英式英語 · 女聲"
+ "voice_label": "英式英語 · 女聲",
+ "timings": "timings/fictional-first-marathon.json",
+ "timings_version": "542bd28774"
 }

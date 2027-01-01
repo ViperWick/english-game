@@ -78,5 +78,7 @@
  "duration": 160.38,
  "audio": "audio/2026-12-30-fictional-badminton-doubles.mp3",
  "audio_version": "1a27cb37b8",
- "voice_label": "美式英語 · 女聲"
+ "voice_label": "美式英語 · 女聲",
+ "timings": "timings/2026-12-30-fictional-badminton-doubles.json",
+ "timings_version": "25ef7902ba"
 }

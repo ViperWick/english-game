@@ -74,5 +74,7 @@
  "duration": 167.68,
  "audio": "audio/2026-12-30-discovering-a-city-through-markets.mp3",
  "audio_version": "0faf79da25",
- "voice_label": "英式英語 · 男聲"
+ "voice_label": "英式英語 · 男聲",
+ "timings": "timings/2026-12-30-discovering-a-city-through-markets.json",
+ "timings_version": "15a3495650"
 }

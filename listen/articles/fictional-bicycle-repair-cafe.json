@@ -79,5 +79,7 @@
  "duration": 201.71,
  "audio": "audio/fictional-bicycle-repair-cafe.mp3",
  "audio_version": "66cd3c39ce",
- "voice_label": "加拿大英語 · 女聲"
+ "voice_label": "加拿大英語 · 女聲",
+ "timings": "timings/fictional-bicycle-repair-cafe.json",
+ "timings_version": "80f724e04a"
 }

@@ -78,5 +78,7 @@
  "duration": 166.84,
  "audio": "audio/2026-12-30-why-the-sky-changes-color.mp3",
  "audio_version": "8e2e77d061",
- "voice_label": "加拿大英語 · 男聲"
+ "voice_label": "加拿大英語 · 男聲",
+ "timings": "timings/2026-12-30-why-the-sky-changes-color.json",
+ "timings_version": "09ed54a49b"
 }

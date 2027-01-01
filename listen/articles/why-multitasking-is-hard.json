@@ -73,5 +73,7 @@
  "duration": 178.86,
  "audio": "audio/why-multitasking-is-hard.mp3",
  "audio_version": "77e0b6a848",
- "voice_label": "英式英語 · 男聲"
+ "voice_label": "英式英語 · 男聲",
+ "timings": "timings/why-multitasking-is-hard.json",
+ "timings_version": "a9c5366d3b"
 }

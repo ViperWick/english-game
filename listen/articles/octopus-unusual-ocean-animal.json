@@ -78,5 +78,7 @@
  "duration": 169.19,
  "audio": "audio/octopus-unusual-ocean-animal.mp3",
  "audio_version": "7241909079",
- "voice_label": "美式英語 · 女聲"
+ "voice_label": "美式英語 · 女聲",
+ "timings": "timings/octopus-unusual-ocean-animal.json",
+ "timings_version": "2a8c7a46f9"
 }

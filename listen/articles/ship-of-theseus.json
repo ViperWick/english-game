@@ -78,5 +78,7 @@
  "duration": 194.92,
  "audio": "audio/ship-of-theseus.mp3",
  "audio_version": "bb79dba7f4",
- "voice_label": "澳洲英語 · 女聲"
+ "voice_label": "澳洲英語 · 女聲",
+ "timings": "timings/ship-of-theseus.json",
+ "timings_version": "ca4be3d127"
 }

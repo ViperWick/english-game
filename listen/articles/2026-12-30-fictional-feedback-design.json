@@ -75,5 +75,7 @@
  "duration": 197.44,
  "audio": "audio/2026-12-30-fictional-feedback-design.mp3",
  "audio_version": "2044b36775",
- "voice_label": "加拿大英語 · 女聲"
+ "voice_label": "加拿大英語 · 女聲",
+ "timings": "timings/2026-12-30-fictional-feedback-design.json",
+ "timings_version": "6f55c626e3"
 }

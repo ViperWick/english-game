@@ -82,5 +82,7 @@
  "duration": 175.46,
  "audio": "audio/2026-12-30-how-insurance-shares-risk.mp3",
  "audio_version": "46dfba968e",
- "voice_label": "澳洲英語 · 男聲"
+ "voice_label": "澳洲英語 · 男聲",
+ "timings": "timings/2026-12-30-how-insurance-shares-risk.json",
+ "timings_version": "85b7f1a735"
 }

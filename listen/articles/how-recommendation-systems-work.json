@@ -78,5 +78,7 @@
  "duration": 176.37,
  "audio": "audio/how-recommendation-systems-work.mp3",
  "audio_version": "73dd57056b",
- "voice_label": "加拿大英語 · 男聲"
+ "voice_label": "加拿大英語 · 男聲",
+ "timings": "timings/how-recommendation-systems-work.json",
+ "timings_version": "ba94f41458"
 }

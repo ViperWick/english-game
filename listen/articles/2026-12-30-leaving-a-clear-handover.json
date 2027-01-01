@@ -74,5 +74,7 @@
  "duration": 184.7,
  "audio": "audio/2026-12-30-leaving-a-clear-handover.mp3",
  "audio_version": "1a26817f01",
- "voice_label": "澳洲英語 · 女聲"
+ "voice_label": "澳洲英語 · 女聲",
+ "timings": "timings/2026-12-30-leaving-a-clear-handover.json",
+ "timings_version": "b0350ab847"
 }

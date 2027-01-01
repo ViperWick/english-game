@@ -1,0 +1,575 @@
+{
+ "module": "unknown",
+ "items": [
+  {
+   "id": "uw-001",
+   "word": "meticulous",
+   "sentence": "The office on Fifth Street opened on Monday, and its [meticulous] manager greeted every visitor.",
+   "question": "When did the office open?",
+   "decision": "skip",
+   "options": [
+    "正面",
+    "負面",
+    "中性"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "meaning": "一絲不苟的",
+   "trapType": "停下來猜不影響答案的字",
+   "technique": "先看題目，再判斷生字是否影響答案",
+   "explain": "問題只問開幕時間，看到 Monday 就能回答，不必理解 meticulous。",
+   "clue": "opened on Monday"
+  },
+  {
+   "id": "uw-002",
+   "word": "plummeted",
+   "sentence": "After the shipping fee increased, the number of online orders [plummeted] from 800 to 450.",
+   "question": "What happened to online orders?",
+   "decision": "need",
+   "options": [
+    "增加／上升",
+    "減少／下降",
+    "沒有改變"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "meaning": "驟降",
+   "trapType": "略過決定答案的關鍵字",
+   "technique": "抓前後線索，只判斷方向",
+   "explain": "題目直接問訂單變化，而 plummeted 就是描述變化的動詞。從 800 到 450 可判斷是下降。",
+   "clue": "from 800 to 450"
+  },
+  {
+   "id": "uw-003",
+   "word": "accolades",
+   "sentence": "Ms. Lee received several [accolades] and was promoted after her excellent work on the project.",
+   "question": "How was Ms. Lee's work evaluated?",
+   "decision": "skip",
+   "options": [
+    "正面",
+    "負面",
+    "中性"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "meaning": "讚譽",
+   "trapType": "停下來猜不影響答案的字",
+   "technique": "先看題目，再判斷生字是否影響答案",
+   "explain": "promoted 和 excellent 已足以判斷她表現良好，accolades 可以跳過。",
+   "clue": "was promoted after her excellent work"
+  },
+  {
+   "id": "uw-004",
+   "word": "surreptitiously",
+   "sentence": "The supplier [surreptitiously] changed the contract without telling the client, who became angry.",
+   "question": "How did the client feel about the supplier's action?",
+   "decision": "skip",
+   "options": [
+    "正面",
+    "負面",
+    "中性"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "meaning": "秘密地",
+   "trapType": "停下來猜不影響答案的字",
+   "technique": "先看題目，再判斷生字是否影響答案",
+   "explain": "題目問客戶感受，句中 angry 已提供答案。",
+   "clue": "who became angry"
+  },
+  {
+   "id": "uw-005",
+   "word": "obsolete",
+   "sentence": "The factory stopped using the printer because its technology was [obsolete] and it broke down every week.",
+   "question": "Why did the factory stop using the printer?",
+   "decision": "need",
+   "options": [
+    "正面",
+    "負面",
+    "中性"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "meaning": "過時的",
+   "trapType": "略過決定答案的關鍵字",
+   "technique": "抓前後線索，只判斷方向",
+   "explain": "題目問停止使用的原因，obsolete 是原因之一。後面常故障，可推測是負面狀態。",
+   "clue": "its technology was obsolete and it broke down every week"
+  },
+  {
+   "id": "uw-006",
+   "word": "burgeoning",
+   "sentence": "The company hired forty new employees to support its [burgeoning] business in Asia.",
+   "question": "What is happening to the business in Asia?",
+   "decision": "need",
+   "options": [
+    "增加／上升",
+    "減少／下降",
+    "沒有改變"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "meaning": "迅速成長的",
+   "trapType": "略過決定答案的關鍵字",
+   "technique": "抓前後線索，只判斷方向",
+   "explain": "business 的狀態由 burgeoning 描述，而公司因此增聘員工，可推測業務成長。",
+   "clue": "hired forty new employees to support its burgeoning business"
+  },
+  {
+   "id": "uw-007",
+   "word": "quaint",
+   "sentence": "Our team stayed at a [quaint] hotel near the airport for three nights.",
+   "question": "How long did the team stay at the hotel?",
+   "decision": "skip",
+   "options": [
+    "正面",
+    "負面",
+    "中性"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "meaning": "古雅的",
+   "trapType": "停下來猜不影響答案的字",
+   "technique": "先看題目，再判斷生字是否影響答案",
+   "explain": "題目問住了多久，three nights 是答案。",
+   "clue": "for three nights"
+  },
+  {
+   "id": "uw-008",
+   "word": "dwindled",
+   "sentence": "The warehouse's stock of batteries [dwindled] during December, so the manager placed an urgent order.",
+   "question": "What happened to the battery stock?",
+   "decision": "need",
+   "options": [
+    "增加／上升",
+    "減少／下降",
+    "沒有改變"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "meaning": "逐漸減少",
+   "trapType": "略過決定答案的關鍵字",
+   "technique": "抓前後線索，只判斷方向",
+   "explain": "題目直接問庫存變化。因為需要緊急訂貨，可推測庫存減少。",
+   "clue": "dwindled during December, so the manager placed an urgent order"
+  },
+  {
+   "id": "uw-009",
+   "word": "lucrative",
+   "sentence": "The small shop earned more profit than ever after signing a [lucrative] agreement with a hotel.",
+   "question": "What kind of agreement was it for the shop?",
+   "decision": "need",
+   "options": [
+    "正面",
+    "負面",
+    "中性"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "meaning": "有利可圖的",
+   "trapType": "略過決定答案的關鍵字",
+   "technique": "抓前後線索，只判斷方向",
+   "explain": "題目問合約性質。earned more profit than ever 表示正面。",
+   "clue": "earned more profit than ever after signing a lucrative agreement"
+  },
+  {
+   "id": "uw-010",
+   "word": "perfunctory",
+   "sentence": "Before the 2 p.m. meeting, Tom gave the report a [perfunctory] review and missed several important errors.",
+   "question": "What time is the meeting?",
+   "decision": "skip",
+   "options": [
+    "正面",
+    "負面",
+    "中性"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "meaning": "敷衍的",
+   "trapType": "停下來猜不影響答案的字",
+   "technique": "先看題目，再判斷生字是否影響答案",
+   "explain": "題目只問會議時間，抓 2 p.m. 即可。",
+   "clue": "Before the 2 p.m. meeting"
+  },
+  {
+   "id": "uw-011",
+   "word": "curtailed",
+   "sentence": "Due to a limited budget, the city [curtailed] bus services, leaving some neighborhoods without evening buses.",
+   "question": "What did the city do to bus services?",
+   "decision": "need",
+   "options": [
+    "增加／上升",
+    "減少／下降",
+    "沒有改變"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "meaning": "縮減",
+   "trapType": "略過決定答案的關鍵字",
+   "technique": "抓前後線索，只判斷方向",
+   "explain": "題目問市政府對公車服務做了什麼。預算有限且部分地區沒有晚班車，表示服務減少。",
+   "clue": "curtailed bus services, leaving some neighborhoods without evening buses"
+  },
+  {
+   "id": "uw-012",
+   "word": "eloquent",
+   "sentence": "The [eloquent] speaker will present the annual results in Conference Room B.",
+   "question": "Where will the presentation take place?",
+   "decision": "skip",
+   "options": [
+    "正面",
+    "負面",
+    "中性"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "meaning": "口才好的",
+   "trapType": "停下來猜不影響答案的字",
+   "technique": "先看題目，再判斷生字是否影響答案",
+   "explain": "題目問地點，Conference Room B 即可。",
+   "clue": "in Conference Room B"
+  },
+  {
+   "id": "uw-013",
+   "word": "exacerbated",
+   "sentence": "The delay in delivering parts [exacerbated] the factory's problems, and production fell even further.",
+   "question": "What effect did the delay have?",
+   "decision": "need",
+   "options": [
+    "正面",
+    "負面",
+    "中性"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "meaning": "使惡化",
+   "trapType": "略過決定答案的關鍵字",
+   "technique": "抓前後線索，只判斷方向",
+   "explain": "題目問延遲造成的影響。even further 和 production fell 顯示情況變差。",
+   "clue": "exacerbated the factory's problems, and production fell even further"
+  },
+  {
+   "id": "uw-014",
+   "word": "mundane",
+   "sentence": "Sarah finished her [mundane] paperwork and then went to lunch with a client from Canada.",
+   "question": "Who did Sarah have lunch with?",
+   "decision": "skip",
+   "options": [
+    "正面",
+    "負面",
+    "中性"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "meaning": "例行而乏味的",
+   "trapType": "停下來猜不影響答案的字",
+   "technique": "先看題目，再判斷生字是否影響答案",
+   "explain": "題目問和誰吃午餐，a client from Canada 已足夠。",
+   "clue": "went to lunch with a client from Canada"
+  },
+  {
+   "id": "uw-015",
+   "word": "proliferated",
+   "sentence": "Since the new bus line opened, small cafés have [proliferated] along the street, and there are now twelve instead of three.",
+   "question": "What happened to the number of cafés?",
+   "decision": "need",
+   "options": [
+    "增加／上升",
+    "減少／下降",
+    "沒有改變"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "meaning": "激增",
+   "trapType": "略過決定答案的關鍵字",
+   "technique": "抓前後線索，只判斷方向",
+   "explain": "題目問咖啡店數量。從三家變十二家，可知增加。",
+   "clue": "proliferated along the street, and there are now twelve instead of three"
+  },
+  {
+   "id": "uw-016",
+   "word": "dubious",
+   "sentence": "The investors were [dubious] about the plan and refused to provide any money until they saw more evidence.",
+   "question": "What was the investors' attitude?",
+   "decision": "need",
+   "options": [
+    "正面",
+    "負面",
+    "中性"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "meaning": "懷疑的",
+   "trapType": "略過決定答案的關鍵字",
+   "technique": "抓前後線索，只判斷方向",
+   "explain": "題目問投資人態度。拒絕出錢顯示負面或不信任。",
+   "clue": "were dubious about the plan and refused to provide any money"
+  },
+  {
+   "id": "uw-017",
+   "word": "lavish",
+   "sentence": "The company held a [lavish] dinner on Friday to thank its employees for completing the project.",
+   "question": "Why did the company hold the dinner?",
+   "decision": "skip",
+   "options": [
+    "正面",
+    "負面",
+    "中性"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "meaning": "奢華的",
+   "trapType": "停下來猜不影響答案的字",
+   "technique": "先看題目，再判斷生字是否影響答案",
+   "explain": "to thank its employees 已說明原因，晚宴是否奢華不影響答案。",
+   "clue": "to thank its employees for completing the project"
+  },
+  {
+   "id": "uw-018",
+   "word": "abated",
+   "sentence": "Customer complaints [abated] after the company improved its website, dropping from fifty a week to ten.",
+   "question": "What happened to customer complaints?",
+   "decision": "need",
+   "options": [
+    "增加／上升",
+    "減少／下降",
+    "沒有改變"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "meaning": "減少",
+   "trapType": "略過決定答案的關鍵字",
+   "technique": "抓前後線索，只判斷方向",
+   "explain": "題目直接問抱怨量的變化，dropping 也提供了線索。",
+   "clue": "abated after the company improved its website, dropping from fifty a week to ten"
+  },
+  {
+   "id": "uw-019",
+   "word": "imminent",
+   "sentence": "Take shelter immediately because a severe storm is [imminent]; it may arrive within minutes.",
+   "question": "When is the storm expected?",
+   "decision": "need",
+   "options": [
+    "很快發生",
+    "很久以後",
+    "已經結束"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "meaning": "即將發生的",
+   "trapType": "略過決定答案的關鍵字",
+   "technique": "抓前後線索，只判斷方向",
+   "explain": "題目問暴風雨何時來。immediately 和 within minutes 表示很快。",
+   "clue": "a severe storm is imminent; it may arrive within minutes"
+  },
+  {
+   "id": "uw-020",
+   "word": "nostalgic",
+   "sentence": "Mr. Evans, who joined the firm in 2015, felt [nostalgic] when he visited the old factory.",
+   "question": "When did Mr. Evans join the firm?",
+   "decision": "skip",
+   "options": [
+    "正面",
+    "負面",
+    "中性"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "meaning": "懷舊的",
+   "trapType": "停下來猜不影響答案的字",
+   "technique": "先看題目，再判斷生字是否影響答案",
+   "explain": "題目問加入公司的時間，2015 是答案。",
+   "clue": "who joined the firm in 2015"
+  },
+  {
+   "id": "uw-021",
+   "word": "streamlined",
+   "sentence": "The manager [streamlined] the approval process, reducing the number of steps from seven to three.",
+   "question": "What happened to the approval process?",
+   "decision": "need",
+   "options": [
+    "變得更簡化",
+    "變得更複雜",
+    "被完全取消"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "meaning": "簡化",
+   "trapType": "略過決定答案的關鍵字",
+   "technique": "抓前後線索，只判斷方向",
+   "explain": "題目問流程如何改變，步驟從七個變三個表示簡化。",
+   "clue": "streamlined the approval process, reducing the number of steps from seven to three"
+  },
+  {
+   "id": "uw-022",
+   "word": "ornamental",
+   "sentence": "The [ornamental] lights in the lobby must be turned off by 11 p.m. to save electricity.",
+   "question": "When must the lights be turned off?",
+   "decision": "skip",
+   "options": [
+    "正面",
+    "負面",
+    "中性"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "meaning": "裝飾用的",
+   "trapType": "停下來猜不影響答案的字",
+   "technique": "先看題目，再判斷生字是否影響答案",
+   "explain": "題目只問時間，11 p.m. 就是答案。",
+   "clue": "must be turned off by 11 p.m."
+  },
+  {
+   "id": "uw-023",
+   "word": "disgruntled",
+   "sentence": "Several [disgruntled] workers complained about the new schedule and asked to return to the old one.",
+   "question": "How did the workers feel about the new schedule?",
+   "decision": "need",
+   "options": [
+    "正面",
+    "負面",
+    "中性"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "meaning": "不滿的",
+   "trapType": "略過決定答案的關鍵字",
+   "technique": "抓前後線索，只判斷方向",
+   "explain": "題目問員工感受，complained 顯示是負面。",
+   "clue": "disgruntled workers complained about the new schedule"
+  },
+  {
+   "id": "uw-024",
+   "word": "ubiquitous",
+   "sentence": "Ten years ago few people here used electronic payments, but now they are [ubiquitous], accepted by almost every store.",
+   "question": "What does the sentence say about electronic payments now?",
+   "decision": "need",
+   "options": [
+    "非常普遍",
+    "非常少見",
+    "已被禁止"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "meaning": "無處不在的",
+   "trapType": "略過決定答案的關鍵字",
+   "technique": "抓前後線索，只判斷方向",
+   "explain": "題目問現在的電子支付狀況，almost every store 表示非常普遍。",
+   "clue": "they are ubiquitous, accepted by almost every store"
+  },
+  {
+   "id": "uw-025",
+   "word": "arduous",
+   "sentence": "After the [arduous] journey, the visitors finally arrived at the resort at noon.",
+   "question": "When did the visitors arrive?",
+   "decision": "skip",
+   "options": [
+    "正面",
+    "負面",
+    "中性"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "meaning": "艱辛的",
+   "trapType": "停下來猜不影響答案的字",
+   "technique": "先看題目，再判斷生字是否影響答案",
+   "explain": "題目問抵達時間，at noon 即可回答。",
+   "clue": "arrived at the resort at noon"
+  },
+  {
+   "id": "uw-026",
+   "word": "commendable",
+   "sentence": "The director called the team's response [commendable] and rewarded each member with a bonus.",
+   "question": "What did the director think of the team's response?",
+   "decision": "need",
+   "options": [
+    "正面",
+    "負面",
+    "中性"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "meaning": "值得稱讚的",
+   "trapType": "略過決定答案的關鍵字",
+   "technique": "抓前後線索，只判斷方向",
+   "explain": "題目問主管的評價。給每位成員獎金顯示正面評價。",
+   "clue": "called the team's response commendable and rewarded each member with a bonus"
+  },
+  {
+   "id": "uw-027",
+   "word": "opaque",
+   "sentence": "The designer chose [opaque] glass for the meeting room, which can seat eight people.",
+   "question": "How many people can sit in the meeting room?",
+   "decision": "skip",
+   "options": [
+    "正面",
+    "負面",
+    "中性"
+   ],
+   "answer": 2,
+   "trap": 0,
+   "meaning": "不透明的",
+   "trapType": "停下來猜不影響答案的字",
+   "technique": "先看題目，再判斷生字是否影響答案",
+   "explain": "題目問容納人數，eight people 就是答案。",
+   "clue": "which can seat eight people"
+  },
+  {
+   "id": "uw-028",
+   "word": "stagnated",
+   "sentence": "Sales grew quickly last spring but [stagnated] over the summer, remaining at roughly the same level each month.",
+   "question": "What happened to sales over the summer?",
+   "decision": "need",
+   "options": [
+    "增加／上升",
+    "減少／下降",
+    "沒有改變"
+   ],
+   "answer": 2,
+   "trap": 0,
+   "meaning": "停滯",
+   "trapType": "略過決定答案的關鍵字",
+   "technique": "抓前後線索，只判斷方向",
+   "explain": "題目問夏季銷售。remaining at roughly the same level 表示沒有改變。",
+   "clue": "stagnated over the summer, remaining at roughly the same level each month"
+  },
+  {
+   "id": "uw-029",
+   "word": "metropolis",
+   "sentence": "The airline added a daily flight to the busy [metropolis], departing every morning at 6:15.",
+   "question": "When does the flight depart?",
+   "decision": "skip",
+   "options": [
+    "正面",
+    "負面",
+    "中性"
+   ],
+   "answer": 2,
+   "trap": 0,
+   "meaning": "大都市",
+   "trapType": "停下來猜不影響答案的字",
+   "technique": "先看題目，再判斷生字是否影響答案",
+   "explain": "題目問起飛時間，6:15 即可。",
+   "clue": "departing every morning at 6:15"
+  },
+  {
+   "id": "uw-030",
+   "word": "frugal",
+   "sentence": "Even after receiving a raise, Kevin remained [frugal] and continued to save most of his salary.",
+   "question": "What kind of spending habit does Kevin have?",
+   "decision": "need",
+   "options": [
+    "節省的",
+    "奢侈的",
+    "不固定的"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "meaning": "節儉的",
+   "trapType": "略過決定答案的關鍵字",
+   "technique": "抓前後線索，只判斷方向",
+   "explain": "題目問花錢習慣，儲存大部分薪水表示節儉。",
+   "clue": "remained frugal and continued to save most of his salary"
+  }
+ ]
+}

@@ -1,0 +1,849 @@
+{
+ "module": "reading",
+ "items": [
+  {
+   "id": "rd-001",
+   "title": "Library Renovation",
+   "timeLimit": 90,
+   "passage": [
+    "{{The Westbrook Public Library has served local residents for more than sixty years. Its original building, known for its ornate wooden ceilings and quaint reading alcoves, will soon undergo a major renovation.}}",
+    "[[Beginning on March 3, the entire library will close for two weeks while workers replace the electrical wiring.]]{{ After those two weeks, the first floor will reopen, but the second floor will remain closed until May.}}",
+    "[[During the full closure, residents may return books through the outdoor drop box or borrow digital books online.]]{{ }}[[Late fees will not be charged on any item due during this period.]]",
+    "{{The renovation was funded partly by a municipal grant and partly by donations. A small exhibition about the building's history will open on the first floor in June.}}"
+   ],
+   "rare": [
+    {
+     "word": "ornate",
+     "tag": "skip",
+     "meaning": "華麗的"
+    },
+    {
+     "word": "quaint",
+     "tag": "skip",
+     "meaning": "古色古香的"
+    },
+    {
+     "word": "alcoves",
+     "tag": "skip",
+     "meaning": "凹室"
+    }
+   ],
+   "questions": [
+    {
+     "question": "When will the library fully close?",
+     "options": [
+      "Starting in May",
+      "In June",
+      "For sixty days",
+      "Starting March 3"
+     ],
+     "answer": 3,
+     "trap": 0,
+     "evidence": "Beginning on March 3, the entire library will close for two weeks while workers replace the electrical wiring.",
+     "paraphrase": {
+      "heard": "Beginning on March 3",
+      "question": "Starting March 3"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「Beginning on March 3」對應「Starting March 3」。其他句子不用逐字讀完。"
+    },
+    {
+     "question": "What can residents do during the closure?",
+     "options": [
+      "Donate books to the library",
+      "Use the second floor",
+      "Attend the history exhibition",
+      "Borrow digital books"
+     ],
+     "answer": 3,
+     "trap": 1,
+     "evidence": "During the full closure, residents may return books through the outdoor drop box or borrow digital books online.",
+     "paraphrase": {
+      "heard": "borrow digital books online",
+      "question": "Borrow digital books"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「borrow digital books online」對應「Borrow digital books」。其他句子不用逐字讀完。"
+    },
+    {
+     "question": "What is said about late fees?",
+     "options": [
+      "They are waived for items due during the closure.",
+      "They will double in March.",
+      "They apply only to digital books.",
+      "They will help fund the renovation."
+     ],
+     "answer": 0,
+     "trap": 1,
+     "evidence": "Late fees will not be charged on any item due during this period.",
+     "paraphrase": {
+      "heard": "Late fees will not be charged",
+      "question": "They are waived for items due during the closure."
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「Late fees will not be charged」對應「They are waived for items due during the closure.」。其他句子不用逐字讀完。"
+    }
+   ]
+  },
+  {
+   "id": "rd-002",
+   "title": "Employee Shuttle Notice",
+   "timeLimit": 90,
+   "passage": [
+    "{{To reduce traffic around our Northfield campus, the company introduced a shuttle service several years ago. The buses were initially painted green, a color chosen after an informal vote among employees.}}",
+    "[[From April 10, the morning shuttle will depart from Central Station at 7:40 a.m., twenty minutes earlier than before.]]{{ The evening shuttle will continue to leave the campus at 6:00 p.m.}}",
+    "[[Passengers must show their employee card when boarding. Visitors cannot use the shuttle and should arrange other transportation.]]",
+    "[[The company is also considering a weekend route to the coastal office. No decision has been made, and employees will receive a survey about this possibility later in the year.]]"
+   ],
+   "rare": [
+    {
+     "word": "informal",
+     "tag": "skip",
+     "meaning": "非正式的"
+    },
+    {
+     "word": "coastal",
+     "tag": "skip",
+     "meaning": "沿海的"
+    }
+   ],
+   "questions": [
+    {
+     "question": "What changes on April 10?",
+     "options": [
+      "The shuttle becomes free for visitors.",
+      "The evening shuttle leaves later.",
+      "A weekend route begins.",
+      "The morning shuttle leaves earlier."
+     ],
+     "answer": 3,
+     "trap": 1,
+     "evidence": "From April 10, the morning shuttle will depart from Central Station at 7:40 a.m., twenty minutes earlier than before.",
+     "paraphrase": {
+      "heard": "twenty minutes earlier",
+      "question": "The morning shuttle leaves earlier."
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「twenty minutes earlier」對應「The morning shuttle leaves earlier.」。其他句子不用逐字讀完。"
+    },
+    {
+     "question": "Who may ride the shuttle?",
+     "options": [
+      "Employees showing an employee card",
+      "All visitors",
+      "Only weekend workers",
+      "Anyone buying a ticket"
+     ],
+     "answer": 0,
+     "trap": 1,
+     "evidence": "Passengers must show their employee card when boarding. Visitors cannot use the shuttle and should arrange other transportation.",
+     "paraphrase": {
+      "heard": "show their employee card",
+      "question": "Employees showing an employee card"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「show their employee card」對應「Employees showing an employee card」。其他句子不用逐字讀完。"
+    },
+    {
+     "question": "What is true about the weekend route?",
+     "options": [
+      "It already carries many passengers.",
+      "It starts on April 10.",
+      "It has been permanently rejected.",
+      "It is still under consideration."
+     ],
+     "answer": 3,
+     "trap": 1,
+     "evidence": "The company is also considering a weekend route to the coastal office. No decision has been made, and employees will receive a survey about this possibility later in the year.",
+     "paraphrase": {
+      "heard": "still considering / No decision",
+      "question": "It is still under consideration."
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「still considering / No decision」對應「It is still under consideration.」。其他句子不用逐字讀完。"
+    }
+   ]
+  },
+  {
+   "id": "rd-003",
+   "title": "Quarterly Sales Update",
+   "timeLimit": 90,
+   "passage": [
+    "{{Our company sells kitchen equipment through retail stores and an online shop. This quarter brought mixed results, despite an unusually capricious consumer market and several changes in our advertising.}}",
+    "[[Online sales rose by 18 percent compared with the same period last year, mainly because customers responded well to faster delivery.]]{{ Store sales, however, declined by 6 percent.}}",
+    "[[The decline was greatest at our Eastside store, which closed for three weeks after water damaged part of its ceiling.]]{{ That store reopened last Monday.}}",
+    "{{Management expects overall sales to keep growing next quarter. }}[[To support this goal, the company will add weekend opening hours at four stores but will not open any new stores this year.]]"
+   ],
+   "rare": [
+    {
+     "word": "capricious",
+     "tag": "skip",
+     "meaning": "善變的"
+    },
+    {
+     "word": "declined",
+     "tag": "key",
+     "meaning": "下降；由 declined 可知門市銷售減少"
+    }
+   ],
+   "questions": [
+    {
+     "question": "Why did online sales increase?",
+     "options": [
+      "New stores were opened.",
+      "Customers liked faster delivery.",
+      "Advertising was stopped.",
+      "Prices were cut in half."
+     ],
+     "answer": 1,
+     "trap": 3,
+     "evidence": "Online sales rose by 18 percent compared with the same period last year, mainly because customers responded well to faster delivery.",
+     "paraphrase": {
+      "heard": "responded well to faster delivery",
+      "question": "Customers liked faster delivery."
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「responded well to faster delivery」對應「Customers liked faster delivery.」。其他句子不用逐字讀完。"
+    },
+    {
+     "question": "What happened at the Eastside store?",
+     "options": [
+      "It closed temporarily because of water damage.",
+      "It opened this quarter for the first time.",
+      "It will close permanently next year.",
+      "It had the highest online sales."
+     ],
+     "answer": 0,
+     "trap": 3,
+     "evidence": "The decline was greatest at our Eastside store, which closed for three weeks after water damaged part of its ceiling.",
+     "paraphrase": {
+      "heard": "closed for three weeks",
+      "question": "It closed temporarily because of water damage."
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「closed for three weeks」對應「It closed temporarily because of water damage.」。其他句子不用逐字讀完。"
+    },
+    {
+     "question": "What will the company do next?",
+     "options": [
+      "Stop selling online",
+      "Close the online shop",
+      "Open four new stores",
+      "Extend weekend hours at some stores"
+     ],
+     "answer": 3,
+     "trap": 2,
+     "evidence": "To support this goal, the company will add weekend opening hours at four stores but will not open any new stores this year.",
+     "paraphrase": {
+      "heard": "add weekend opening hours",
+      "question": "Extend weekend hours at some stores"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「add weekend opening hours」對應「Extend weekend hours at some stores」。其他句子不用逐字讀完。"
+    }
+   ]
+  },
+  {
+   "id": "rd-004",
+   "title": "Factory Safety Email",
+   "timeLimit": 90,
+   "passage": [
+    "{{Subject: New protective equipment\nDear Production Team,}}",
+    "{{As many of you know, our factory began operating in 1998, when the surrounding area consisted mostly of farmland. Over the years, we have introduced numerous improvements to equipment and working procedures.}}",
+    "[[Starting next Tuesday, all workers entering the cutting area must wear the new lightweight safety gloves.]]{{ The gloves will replace the heavier pairs currently in use.}}",
+    "{{You can collect your gloves from the supply cabinet beside Room 12. }}[[Please give your old gloves to your team leader, who will arrange for them to be recycled.]]",
+    "{{A short demonstration will be held on Monday at 4 p.m. Attendance is optional for employees who have already completed the online safety module. }}[[For everyone else, attendance is mandatory.]]",
+    "{{Regards,\nDaniel Ortiz, Safety Coordinator}}"
+   ],
+   "rare": [
+    {
+     "word": "consisted",
+     "tag": "skip",
+     "meaning": "由……組成"
+    },
+    {
+     "word": "numerous",
+     "tag": "skip",
+     "meaning": "許多的"
+    },
+    {
+     "word": "mandatory",
+     "tag": "key",
+     "meaning": "強制的；決定誰一定要出席"
+    }
+   ],
+   "questions": [
+    {
+     "question": "When must workers start wearing the new gloves?",
+     "options": [
+      "On Monday at 4 p.m.",
+      "In 1998",
+      "Next month",
+      "Next Tuesday"
+     ],
+     "answer": 3,
+     "trap": 0,
+     "evidence": "Starting next Tuesday, all workers entering the cutting area must wear the new lightweight safety gloves.",
+     "paraphrase": {
+      "heard": "Starting next Tuesday",
+      "question": "Next Tuesday"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「Starting next Tuesday」對應「Next Tuesday」。其他句子不用逐字讀完。"
+    },
+    {
+     "question": "What should workers do with old gloves?",
+     "options": [
+      "Take them home",
+      "Give them to their team leader",
+      "Throw them into the cutting machine",
+      "Put them in the supply cabinet"
+     ],
+     "answer": 1,
+     "trap": 3,
+     "evidence": "Please give your old gloves to your team leader, who will arrange for them to be recycled.",
+     "paraphrase": {
+      "heard": "give your old gloves to your team leader",
+      "question": "Give them to their team leader"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「give your old gloves to your team leader」對應「Give them to their team leader」。其他句子不用逐字讀完。"
+    },
+    {
+     "question": "Who must attend Monday's demonstration?",
+     "options": [
+      "All employees without exception",
+      "Only team leaders",
+      "Employees who haven't completed the online module",
+      "Only new visitors"
+     ],
+     "answer": 2,
+     "trap": 0,
+     "evidence": "For everyone else, attendance is mandatory.",
+     "paraphrase": {
+      "heard": "mandatory = must attend",
+      "question": "Employees who haven't completed the online module"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「mandatory = must attend」對應「Employees who haven't completed the online module」。其他句子不用逐字讀完。"
+    }
+   ]
+  },
+  {
+   "id": "rd-005",
+   "title": "Hotel Package",
+   "timeLimit": 90,
+   "passage": [
+    "{{Nestled among rolling hills, the Linden Hotel has welcomed travelers seeking a peaceful escape from city life. The hotel's restaurant is famous for its bread, baked every morning using a traditional recipe.}}",
+    "{{This autumn, the hotel is offering a weekday package for two adults. }}[[The package includes one night's stay and breakfast for 160 dollars.]]",
+    "[[Guests booking the package can check in as early as noon, whereas regular check-in begins at 3 p.m.]]{{ The package is not available on weekends or public holidays.}}",
+    "[[Reservations can be canceled free of charge up to three days before arrival.]]{{ Cancellations made later will be charged the price of one night.}}"
+   ],
+   "rare": [
+    {
+     "word": "Nestled",
+     "tag": "skip",
+     "meaning": "坐落於"
+    },
+    {
+     "word": "rolling",
+     "tag": "skip",
+     "meaning": "綿延起伏的"
+    }
+   ],
+   "questions": [
+    {
+     "question": "What does the autumn package include?",
+     "options": [
+      "Free weekend activities",
+      "One night and breakfast",
+      "A city tour",
+      "Two nights and dinner"
+     ],
+     "answer": 1,
+     "trap": 3,
+     "evidence": "The package includes one night's stay and breakfast for 160 dollars.",
+     "paraphrase": {
+      "heard": "one night's stay and breakfast",
+      "question": "One night and breakfast"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「one night's stay and breakfast」對應「One night and breakfast」。其他句子不用逐字讀完。"
+    },
+    {
+     "question": "When can package guests check in?",
+     "options": [
+      "From noon",
+      "Only after 3 p.m.",
+      "At 6 p.m.",
+      "Any time the day before"
+     ],
+     "answer": 0,
+     "trap": 1,
+     "evidence": "Guests booking the package can check in as early as noon, whereas regular check-in begins at 3 p.m.",
+     "paraphrase": {
+      "heard": "as early as noon",
+      "question": "From noon"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「as early as noon」對應「From noon」。其他句子不用逐字讀完。"
+    },
+    {
+     "question": "How can a guest cancel without paying?",
+     "options": [
+      "Cancel at least three days before arrival",
+      "Cancel only on weekends",
+      "Cancel on the day of arrival",
+      "Send a letter after arrival"
+     ],
+     "answer": 0,
+     "trap": 2,
+     "evidence": "Reservations can be canceled free of charge up to three days before arrival.",
+     "paraphrase": {
+      "heard": "canceled free of charge",
+      "question": "Cancel at least three days before arrival"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「canceled free of charge」對應「Cancel at least three days before arrival」。其他句子不用逐字讀完。"
+    }
+   ]
+  },
+  {
+   "id": "rd-006",
+   "title": "Software Training",
+   "timeLimit": 90,
+   "passage": [
+    "{{Last month, our finance department replaced its old accounting software. The previous system had been used for eight years and was familiar to nearly everyone, although its interface looked rather antiquated.}}",
+    "[[The new software automatically creates monthly reports and allows two employees to review the same document at the same time.]]{{ }}[[However, several staff members found it difficult to upload receipts.]]",
+    "{{In response, the department will hold two training sessions on Thursday. The 10 a.m. session is for beginners, and the 2 p.m. session covers advanced reporting features.}}",
+    "[[Employees should register by Tuesday by adding their names to the shared calendar.]]{{ Each session is limited to fifteen people.}}"
+   ],
+   "rare": [
+    {
+     "word": "antiquated",
+     "tag": "skip",
+     "meaning": "老舊的"
+    },
+    {
+     "word": "interface",
+     "tag": "skip",
+     "meaning": "操作介面"
+    }
+   ],
+   "questions": [
+    {
+     "question": "What can the new software do?",
+     "options": [
+      "Schedule training sessions",
+      "Translate documents into other languages",
+      "Print receipts on paper only",
+      "Create monthly reports automatically"
+     ],
+     "answer": 3,
+     "trap": 2,
+     "evidence": "The new software automatically creates monthly reports and allows two employees to review the same document at the same time.",
+     "paraphrase": {
+      "heard": "automatically creates monthly reports",
+      "question": "Create monthly reports automatically"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「automatically creates monthly reports」對應「Create monthly reports automatically」。其他句子不用逐字讀完。"
+    },
+    {
+     "question": "What difficulty did some staff experience?",
+     "options": [
+      "Joining the calendar",
+      "Remembering passwords",
+      "Opening monthly reports",
+      "Uploading receipts"
+     ],
+     "answer": 3,
+     "trap": 2,
+     "evidence": "However, several staff members found it difficult to upload receipts.",
+     "paraphrase": {
+      "heard": "difficult to upload receipts",
+      "question": "Uploading receipts"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「difficult to upload receipts」對應「Uploading receipts」。其他句子不用逐字讀完。"
+    },
+    {
+     "question": "How do employees register for training?",
+     "options": [
+      "By adding their names to a shared calendar",
+      "By uploading a receipt",
+      "By emailing the finance director",
+      "By calling the software company"
+     ],
+     "answer": 0,
+     "trap": 2,
+     "evidence": "Employees should register by Tuesday by adding their names to the shared calendar.",
+     "paraphrase": {
+      "heard": "adding their names to the shared calendar",
+      "question": "By adding their names to a shared calendar"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「adding their names to the shared calendar」對應「By adding their names to a shared calendar」。其他句子不用逐字讀完。"
+    }
+   ]
+  },
+  {
+   "id": "rd-007",
+   "title": "Community Garden",
+   "timeLimit": 90,
+   "passage": [
+    "{{The Maple Street community garden was created on an empty lot behind a bakery. For years, the lot had been used mainly for storing unused bicycles and broken flowerpots.}}",
+    "{{Volunteers now grow vegetables there from April through October. }}[[Each volunteer group is responsible for watering its own section twice a week.]]",
+    "[[Half of the vegetables are taken home by volunteers, and the other half are donated to a nearby food bank.]]",
+    "{{This year, the garden received a grant that will pay for a rainwater collection system. }}[[Installation will begin after the growing season ends, so volunteers will not lose access to their plots during the summer.]]"
+   ],
+   "rare": [
+    {
+     "word": "lot",
+     "tag": "skip",
+     "meaning": "空地；這裡指土地"
+    },
+    {
+     "word": "plots",
+     "tag": "skip",
+     "meaning": "小塊土地"
+    }
+   ],
+   "questions": [
+    {
+     "question": "How often must volunteer groups water their sections?",
+     "options": [
+      "Only in October",
+      "Twice a week",
+      "Every day",
+      "Once a month"
+     ],
+     "answer": 1,
+     "trap": 2,
+     "evidence": "Each volunteer group is responsible for watering its own section twice a week.",
+     "paraphrase": {
+      "heard": "twice a week",
+      "question": "Twice a week"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「twice a week」對應「Twice a week」。其他句子不用逐字讀完。"
+    },
+    {
+     "question": "What happens to half of the vegetables?",
+     "options": [
+      "They are sent to other gardens.",
+      "They are stored until winter.",
+      "They are sold to the bakery.",
+      "They are given to a food bank."
+     ],
+     "answer": 3,
+     "trap": 2,
+     "evidence": "Half of the vegetables are taken home by volunteers, and the other half are donated to a nearby food bank.",
+     "paraphrase": {
+      "heard": "donated to a nearby food bank",
+      "question": "They are given to a food bank."
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「donated to a nearby food bank」對應「They are given to a food bank.」。其他句子不用逐字讀完。"
+    },
+    {
+     "question": "When will installation of the new system begin?",
+     "options": [
+      "During the summer",
+      "In April",
+      "Before volunteers begin watering",
+      "After the growing season"
+     ],
+     "answer": 3,
+     "trap": 1,
+     "evidence": "Installation will begin after the growing season ends, so volunteers will not lose access to their plots during the summer.",
+     "paraphrase": {
+      "heard": "after the growing season ends",
+      "question": "After the growing season"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「after the growing season ends」對應「After the growing season」。其他句子不用逐字讀完。"
+    }
+   ]
+  },
+  {
+   "id": "rd-008",
+   "title": "Customer Order Email",
+   "timeLimit": 90,
+   "passage": [
+    "{{Dear Ms. Grant,}}",
+    "{{Thank you for ordering the ergonomic desk chairs from Bellmont Office Supply. We appreciate your loyal business over the past decade and hope everything at your office is going well.}}",
+    "{{We have enough black chairs to ship twenty units today. }}[[The ten blue chairs you ordered are temporarily out of stock and are expected to reach our warehouse on August 18.]]",
+    "[[We can either send the black chairs now and ship the blue ones later at no extra cost, or wait and send all thirty chairs together.]]",
+    "{{Please reply before 5 p.m. today to tell us which option you prefer. }}[[If we do not hear from you, we will send the black chairs today.]]",
+    "{{Sincerely,\nPaula Reyes}}"
+   ],
+   "rare": [
+    {
+     "word": "ergonomic",
+     "tag": "skip",
+     "meaning": "符合人體工學的"
+    },
+    {
+     "word": "decade",
+     "tag": "skip",
+     "meaning": "十年"
+    }
+   ],
+   "questions": [
+    {
+     "question": "What problem affects the order?",
+     "options": [
+      "Black chairs have increased in price.",
+      "The customer sent the wrong address.",
+      "All chairs were damaged.",
+      "Blue chairs are temporarily unavailable."
+     ],
+     "answer": 3,
+     "trap": 0,
+     "evidence": "The ten blue chairs you ordered are temporarily out of stock and are expected to reach our warehouse on August 18.",
+     "paraphrase": {
+      "heard": "temporarily out of stock",
+      "question": "Blue chairs are temporarily unavailable."
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「temporarily out of stock」對應「Blue chairs are temporarily unavailable.」。其他句子不用逐字讀完。"
+    },
+    {
+     "question": "How much extra does separate shipping cost?",
+     "options": [
+      "Nothing",
+      "The cost of ten chairs",
+      "Twenty dollars",
+      "Half of the original price"
+     ],
+     "answer": 0,
+     "trap": 1,
+     "evidence": "We can either send the black chairs now and ship the blue ones later at no extra cost, or wait and send all thirty chairs together.",
+     "paraphrase": {
+      "heard": "at no extra cost",
+      "question": "Nothing"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「at no extra cost」對應「Nothing」。其他句子不用逐字讀完。"
+    },
+    {
+     "question": "What happens if Ms. Grant does not reply?",
+     "options": [
+      "The entire order will be canceled.",
+      "All chairs will be shipped on August 18.",
+      "The black chairs will be shipped today.",
+      "She will receive a refund."
+     ],
+     "answer": 2,
+     "trap": 0,
+     "evidence": "If we do not hear from you, we will send the black chairs today.",
+     "paraphrase": {
+      "heard": "we will send the black chairs today",
+      "question": "The black chairs will be shipped today."
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「we will send the black chairs today」對應「The black chairs will be shipped today.」。其他句子不用逐字讀完。"
+    }
+   ]
+  },
+  {
+   "id": "rd-009",
+   "title": "Museum Visitor Guide",
+   "timeLimit": 90,
+   "passage": [
+    "{{The Riverside Science Museum first opened in a converted railway warehouse. Its high ceilings and exposed brick walls still remind visitors of that earlier purpose.}}",
+    "[[The museum is open from Wednesday to Sunday, 10 a.m. to 5 p.m.]]{{ On the first Friday of each month, it stays open until 9 p.m.}}",
+    "{{Admission is free for children under twelve. }}[[Adults pay twelve dollars, but tickets bought online in advance cost ten dollars.]]",
+    "{{Photography without flash is allowed in most galleries. }}[[However, visitors may not take photographs in the temporary exhibition on space exploration, where the displayed objects are on loan from other institutions.]]"
+   ],
+   "rare": [
+    {
+     "word": "converted",
+     "tag": "skip",
+     "meaning": "改建的"
+    },
+    {
+     "word": "exposed",
+     "tag": "skip",
+     "meaning": "裸露的"
+    },
+    {
+     "word": "loan",
+     "tag": "skip",
+     "meaning": "借用"
+    }
+   ],
+   "questions": [
+    {
+     "question": "On which days is the museum closed?",
+     "options": [
+      "Friday and Saturday",
+      "Monday and Tuesday",
+      "Only Sunday",
+      "Wednesday and Thursday"
+     ],
+     "answer": 1,
+     "trap": 3,
+     "evidence": "The museum is open from Wednesday to Sunday, 10 a.m. to 5 p.m.",
+     "paraphrase": {
+      "heard": "open Wednesday to Sunday → closed Mon/Tue",
+      "question": "Monday and Tuesday"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「open Wednesday to Sunday → closed Mon/Tue」對應「Monday and Tuesday」。其他句子不用逐字讀完。"
+    },
+    {
+     "question": "How can an adult pay less for admission?",
+     "options": [
+      "By bringing a camera",
+      "By visiting with a child",
+      "By buying a ticket online in advance",
+      "By arriving after 5 p.m."
+     ],
+     "answer": 2,
+     "trap": 1,
+     "evidence": "Adults pay twelve dollars, but tickets bought online in advance cost ten dollars.",
+     "paraphrase": {
+      "heard": "tickets bought online in advance cost ten dollars",
+      "question": "By buying a ticket online in advance"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「tickets bought online in advance cost ten dollars」對應「By buying a ticket online in advance」。其他句子不用逐字讀完。"
+    },
+    {
+     "question": "Where is photography prohibited?",
+     "options": [
+      "In the space exploration exhibition",
+      "Only outside the museum",
+      "Near the entrance",
+      "In every gallery"
+     ],
+     "answer": 0,
+     "trap": 3,
+     "evidence": "However, visitors may not take photographs in the temporary exhibition on space exploration, where the displayed objects are on loan from other institutions.",
+     "paraphrase": {
+      "heard": "may not take photographs",
+      "question": "In the space exploration exhibition"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「may not take photographs」對應「In the space exploration exhibition」。其他句子不用逐字讀完。"
+    }
+   ]
+  },
+  {
+   "id": "rd-010",
+   "title": "Recycling Program Results",
+   "timeLimit": 90,
+   "passage": [
+    "{{Two years ago, the town of Ashford launched a program to encourage households to separate food waste from other trash. At first, some residents found the additional bin cumbersome, and collection schedules caused confusion.}}",
+    "[[The town responded by sending every household a simple calendar with color-coded instructions.]]{{ Within a year, participation increased substantially.}}",
+    "[[According to the latest town report, the amount of household trash sent to the landfill has fallen by 22 percent since the program began.]]{{ Food waste collected through the program is turned into compost for local farms.}}",
+    "[[Encouraged by these results, the town council plans to extend the program to restaurants and hotels next spring.]]"
+   ],
+   "rare": [
+    {
+     "word": "cumbersome",
+     "tag": "skip",
+     "meaning": "笨重不便的"
+    },
+    {
+     "word": "substantially",
+     "tag": "key",
+     "meaning": "大幅地；表示參與度明顯上升"
+    },
+    {
+     "word": "compost",
+     "tag": "skip",
+     "meaning": "堆肥"
+    }
+   ],
+   "questions": [
+    {
+     "question": "What did the town send to households?",
+     "options": [
+      "A bill for extra trash",
+      "Free compost from farms",
+      "A color-coded collection calendar",
+      "New food products"
+     ],
+     "answer": 2,
+     "trap": 1,
+     "evidence": "The town responded by sending every household a simple calendar with color-coded instructions.",
+     "paraphrase": {
+      "heard": "a simple calendar with color-coded instructions",
+      "question": "A color-coded collection calendar"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「a simple calendar with color-coded instructions」對應「A color-coded collection calendar」。其他句子不用逐字讀完。"
+    },
+    {
+     "question": "What happened to trash sent to the landfill?",
+     "options": [
+      "It increased by 22 percent.",
+      "It decreased by 22 percent.",
+      "It remained unchanged.",
+      "It doubled in two years."
+     ],
+     "answer": 1,
+     "trap": 0,
+     "evidence": "According to the latest town report, the amount of household trash sent to the landfill has fallen by 22 percent since the program began.",
+     "paraphrase": {
+      "heard": "has fallen by 22 percent",
+      "question": "It decreased by 22 percent."
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「has fallen by 22 percent」對應「It decreased by 22 percent.」。其他句子不用逐字讀完。"
+    },
+    {
+     "question": "What is planned for next spring?",
+     "options": [
+      "Ending food waste collection",
+      "Expanding the program to businesses",
+      "Charging households for calendars",
+      "Building a new landfill"
+     ],
+     "answer": 1,
+     "trap": 0,
+     "evidence": "Encouraged by these results, the town council plans to extend the program to restaurants and hotels next spring.",
+     "paraphrase": {
+      "heard": "extend the program to restaurants and hotels",
+      "question": "Expanding the program to businesses"
+     },
+     "trapType": "文章中出現過，但答非所問",
+     "technique": "先看題目關鍵字，再掃讀文章定位答案句",
+     "explain": "定位原文即可作答：「extend the program to restaurants and hotels」對應「Expanding the program to businesses」。其他句子不用逐字讀完。"
+    }
+   ]
+  }
+ ]
+}

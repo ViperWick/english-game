@@ -365,3 +365,12 @@ a.listenBanner{display:flex;align-items:center;gap:14px;margin-top:16px;padding:
 .listenText small{font-size:14px;color:#e5f7ff;line-height:1.45}
 .listenGo{font-weight:800;white-space:nowrap;background:rgba(255,255,255,.16);border-radius:20px;padding:7px 12px;font-size:14px}
 @media(max-width:420px){a.listenBanner{padding:14px;gap:10px}.listenIcon{font-size:30px}.listenGo{display:none}}
+
+/* 首頁：考試模式特訓 */
+a.examBanner{display:flex;align-items:center;gap:14px;margin:0 0 16px;padding:18px 20px;text-decoration:none;color:#fff;background:linear-gradient(120deg,#d85a32,#d94262);border:1px solid #ff9b83}
+.examIcon{font-size:38px;line-height:1;flex:none}
+.examText{display:flex;flex-direction:column;gap:3px;flex:1;min-width:0}
+.examText b{font-size:23px;font-weight:900}
+.examText small{font-size:14px;color:#fff;line-height:1.45}
+.examGo{font-weight:800;white-space:nowrap;background:rgba(255,255,255,.2);border-radius:20px;padding:7px 12px;font-size:14px}
+@media(max-width:420px){a.examBanner{padding:14px;gap:10px}.examIcon{font-size:31px}.examText b{font-size:20px}.examGo{display:none}}

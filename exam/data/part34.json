@@ -1,0 +1,981 @@
+{
+ "module": "part34",
+ "items": [
+  {
+   "id": "p34-001",
+   "title": "倉庫出貨",
+   "kind": "Part 3",
+   "script": [
+    {
+     "speaker": "A",
+     "voice": "en-US-EmmaNeural",
+     "text": "{{Hi, Mark. Have the new shelves for the warehouse arrived?}}",
+     "speak": "Hi, Mark. Have the new shelves for the warehouse arrived?",
+     "start": 0.0,
+     "end": 3.72
+    },
+    {
+     "speaker": "B",
+     "voice": "en-GB-OliverNeural",
+     "text": "{{Not yet. The truck was supposed to come this morning, but the driver called to say }}[[the highway is closed]]{{.}}",
+     "speak": "Not yet. The truck was supposed to come this morning, but the driver called to say the highway is closed.",
+     "start": 4.17,
+     "end": 11.2
+    },
+    {
+     "speaker": "A",
+     "voice": "en-US-EmmaNeural",
+     "text": "{{That's a problem. The installation team is coming at two.}}",
+     "speak": "That's a problem. The installation team is coming at two.",
+     "start": 11.65,
+     "end": 15.44
+    },
+    {
+     "speaker": "B",
+     "voice": "en-GB-OliverNeural",
+     "text": "{{I know. The driver thinks he'll be here by three thirty.}}",
+     "speak": "I know. The driver thinks he'll be here by three thirty.",
+     "start": 15.89,
+     "end": 20.65
+    },
+    {
+     "speaker": "A",
+     "voice": "en-US-EmmaNeural",
+     "text": "[[Then I'll call the installation team and ask them to start later.]]",
+     "speak": "Then I'll call the installation team and ask them to start later.",
+     "start": 21.1,
+     "end": 24.58
+    },
+    {
+     "speaker": "B",
+     "voice": "en-GB-OliverNeural",
+     "text": "{{Good idea. Also, }}[[could you tell them to use the back entrance?]]{{ The front parking area is being repaired.}}",
+     "speak": "Good idea. Also, could you tell them to use the back entrance? The front parking area is being repaired.",
+     "start": 25.03,
+     "end": 33.31
+    },
+    {
+     "speaker": "A",
+     "voice": "en-US-EmmaNeural",
+     "text": "{{Sure. Anything else?}}",
+     "speak": "Sure. Anything else?",
+     "start": 33.76,
+     "end": 35.87
+    },
+    {
+     "speaker": "B",
+     "voice": "en-GB-OliverNeural",
+     "text": "{{No, that's everything. I'll wait near the back door for the truck.}}",
+     "speak": "No, that's everything. I'll wait near the back door for the truck.",
+     "start": 36.32,
+     "end": 41.36
+    }
+   ],
+   "questions": [
+    {
+     "question": "Why is the delivery late?",
+     "options": [
+      "The driver took a wrong turn.",
+      "The highway is closed.",
+      "The shelves are damaged.",
+      "The warehouse is closed."
+     ],
+     "answer": 1,
+     "trap": 3,
+     "evidence": "the highway is closed",
+     "paraphrase": {
+      "heard": "the highway is closed",
+      "question": "The highway is closed"
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "直接抓原因",
+     "explain": "聽到「the highway is closed」，對應正確選項「The highway is closed」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    },
+    {
+     "question": "What will the woman do?",
+     "options": [
+      "Cancel the shelf order",
+      "Repair the parking area",
+      "Drive to meet the truck",
+      "Contact the installation team"
+     ],
+     "answer": 3,
+     "trap": 0,
+     "evidence": "Then I'll call the installation team and ask them to start later.",
+     "paraphrase": {
+      "heard": "call the installation team",
+      "question": "Contact the installation team"
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "抓未來行動 I'll",
+     "explain": "聽到「call the installation team」，對應正確選項「Contact the installation team」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    },
+    {
+     "question": "Where should the installation team enter?",
+     "options": [
+      "Through the loading office",
+      "Through the front door",
+      "Through the parking garage",
+      "Through the back entrance"
+     ],
+     "answer": 3,
+     "trap": 1,
+     "evidence": "could you tell them to use the back entrance?",
+     "paraphrase": {
+      "heard": "use the back entrance",
+      "question": "Through the back entrance"
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "注意轉折，排除被否定的地點",
+     "explain": "聽到「use the back entrance」，對應正確選項「Through the back entrance」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    }
+   ],
+   "audio": "audio/p34-001.mp3",
+   "audioVersion": "d4d9691e6216",
+   "duration": 41.36
+  },
+  {
+   "id": "p34-002",
+   "title": "產品包裝",
+   "kind": "Part 3",
+   "script": [
+    {
+     "speaker": "A",
+     "voice": "en-AU-NatashaNeural",
+     "text": "[[I've finished testing the new packaging machine.]]",
+     "speak": "I've finished testing the new packaging machine.",
+     "start": 0.0,
+     "end": 3.46
+    },
+    {
+     "speaker": "B",
+     "voice": "en-CA-LiamNeural",
+     "text": "{{Great. Did it solve the problem with broken boxes?}}",
+     "speak": "Great. Did it solve the problem with broken boxes?",
+     "start": 3.91,
+     "end": 8.27
+    },
+    {
+     "speaker": "A",
+     "voice": "en-AU-NatashaNeural",
+     "text": "{{Mostly. The boxes are much stronger now. }}[[But the machine uses more tape than we expected.]]",
+     "speak": "Mostly. The boxes are much stronger now. But the machine uses more tape than we expected.",
+     "start": 8.72,
+     "end": 16.67
+    },
+    {
+     "speaker": "B",
+     "voice": "en-CA-LiamNeural",
+     "text": "{{How much more?}}",
+     "speak": "How much more?",
+     "start": 17.12,
+     "end": 18.99
+    },
+    {
+     "speaker": "A",
+     "voice": "en-AU-NatashaNeural",
+     "text": "{{About twice as much. At this rate, our tape supply will run out next week.}}",
+     "speak": "About twice as much. At this rate, our tape supply will run out next week.",
+     "start": 19.44,
+     "end": 26.38
+    },
+    {
+     "speaker": "B",
+     "voice": "en-CA-LiamNeural",
+     "text": "{{Could we adjust the settings to use less?}}",
+     "speak": "Could we adjust the settings to use less?",
+     "start": 26.83,
+     "end": 29.56
+    },
+    {
+     "speaker": "A",
+     "voice": "en-AU-NatashaNeural",
+     "text": "{{Possibly. I'll ask the engineer to look at the settings tomorrow morning.}}",
+     "speak": "Possibly. I'll ask the engineer to look at the settings tomorrow morning.",
+     "start": 30.01,
+     "end": 35.77
+    },
+    {
+     "speaker": "B",
+     "voice": "en-CA-LiamNeural",
+     "text": "{{Thanks. }}[[Meanwhile, I'll order an extra supply of tape, just to be safe.]]",
+     "speak": "Thanks. Meanwhile, I'll order an extra supply of tape, just to be safe.",
+     "start": 36.22,
+     "end": 42.05
+    }
+   ],
+   "questions": [
+    {
+     "question": "What were the speakers mainly discussing?",
+     "options": [
+      "A staff training course",
+      "A customer complaint",
+      "A new delivery service",
+      "A packaging machine"
+     ],
+     "answer": 3,
+     "trap": 2,
+     "evidence": "I've finished testing the new packaging machine.",
+     "paraphrase": {
+      "heard": "testing the new packaging machine",
+      "question": "A packaging machine"
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "第一句通常點出主題",
+     "explain": "聽到「testing the new packaging machine」，對應正確選項「A packaging machine」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    },
+    {
+     "question": "What problem remains?",
+     "options": [
+      "The boxes break easily.",
+      "The labels are printed incorrectly.",
+      "The machine is too noisy.",
+      "Too much tape is being used."
+     ],
+     "answer": 3,
+     "trap": 0,
+     "evidence": "But the machine uses more tape than we expected.",
+     "paraphrase": {
+      "heard": "uses more tape than we expected",
+      "question": "Too much tape is being used."
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "But 後面常是重點",
+     "explain": "聽到「uses more tape than we expected」，對應正確選項「Too much tape is being used.」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    },
+    {
+     "question": "What will the second speaker do?",
+     "options": [
+      "Order more tape",
+      "Return some boxes",
+      "Meet the engineer tomorrow",
+      "Change the machine settings"
+     ],
+     "answer": 0,
+     "trap": 3,
+     "evidence": "Meanwhile, I'll order an extra supply of tape, just to be safe.",
+     "paraphrase": {
+      "heard": "order an extra supply of tape",
+      "question": "Order more tape"
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "分清楚每個人的行動",
+     "explain": "聽到「order an extra supply of tape」，對應正確選項「Order more tape」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    }
+   ],
+   "audio": "audio/p34-002.mp3",
+   "audioVersion": "443450c8e02f",
+   "duration": 42.05
+  },
+  {
+   "id": "p34-003",
+   "title": "出差安排",
+   "kind": "Part 3",
+   "script": [
+    {
+     "speaker": "A",
+     "voice": "en-GB-HollieNeural",
+     "text": "{{Are you all set for your business trip to Melbourne?}}",
+     "speak": "Are you all set for your business trip to Melbourne?",
+     "start": 0.0,
+     "end": 3.53
+    },
+    {
+     "speaker": "B",
+     "voice": "en-US-AndrewNeural",
+     "text": "{{Almost. }}[[My flight leaves on Sunday evening.]]",
+     "speak": "Almost. My flight leaves on Sunday evening.",
+     "start": 3.98,
+     "end": 7.1
+    },
+    {
+     "speaker": "A",
+     "voice": "en-GB-HollieNeural",
+     "text": "{{I thought you were leaving on Saturday.}}",
+     "speak": "I thought you were leaving on Saturday.",
+     "start": 7.55,
+     "end": 10.38
+    },
+    {
+     "speaker": "B",
+     "voice": "en-US-AndrewNeural",
+     "text": "{{That was the original plan, but }}[[the client moved our meeting from Monday to Tuesday.]]",
+     "speak": "That was the original plan, but the client moved our meeting from Monday to Tuesday.",
+     "start": 10.83,
+     "end": 15.49
+    },
+    {
+     "speaker": "A",
+     "voice": "en-GB-HollieNeural",
+     "text": "{{Have you changed your hotel reservation too?}}",
+     "speak": "Have you changed your hotel reservation too?",
+     "start": 15.94,
+     "end": 19.3
+    },
+    {
+     "speaker": "B",
+     "voice": "en-US-AndrewNeural",
+     "text": "{{That's what I still need to do. The hotel website isn't working on my computer.}}",
+     "speak": "That's what I still need to do. The hotel website isn't working on my computer.",
+     "start": 19.75,
+     "end": 24.33
+    },
+    {
+     "speaker": "A",
+     "voice": "en-GB-HollieNeural",
+     "text": "{{You could try calling them. I have the number somewhere.}}",
+     "speak": "You could try calling them. I have the number somewhere.",
+     "start": 24.78,
+     "end": 29.29
+    },
+    {
+     "speaker": "B",
+     "voice": "en-US-AndrewNeural",
+     "text": "{{Thanks, but it's fine. }}[[I'll use the hotel's mobile app instead.]]",
+     "speak": "Thanks, but it's fine. I'll use the hotel's mobile app instead.",
+     "start": 29.74,
+     "end": 34.01
+    }
+   ],
+   "questions": [
+    {
+     "question": "When will the man travel?",
+     "options": [
+      "Saturday morning",
+      "Sunday evening",
+      "Monday afternoon",
+      "Tuesday evening"
+     ],
+     "answer": 1,
+     "trap": 0,
+     "evidence": "My flight leaves on Sunday evening.",
+     "paraphrase": {
+      "heard": "My flight leaves on Sunday evening.",
+      "question": "Sunday evening"
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "刪除原先計畫，保留最後時間",
+     "explain": "聽到「My flight leaves on Sunday evening.」，對應正確選項「Sunday evening」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    },
+    {
+     "question": "Why did the travel plan change?",
+     "options": [
+      "The client rescheduled a meeting.",
+      "He became ill.",
+      "The flight was canceled.",
+      "The hotel lost his reservation."
+     ],
+     "answer": 0,
+     "trap": 2,
+     "evidence": "the client moved our meeting from Monday to Tuesday.",
+     "paraphrase": {
+      "heard": "moved our meeting",
+      "question": "The client rescheduled a meeting."
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "找 but 後的原因",
+     "explain": "聽到「moved our meeting」，對應正確選項「The client rescheduled a meeting.」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    },
+    {
+     "question": "How will the man change his hotel booking?",
+     "options": [
+      "Asking his colleague",
+      "Calling the hotel",
+      "Visiting the hotel",
+      "Using a mobile app"
+     ],
+     "answer": 3,
+     "trap": 1,
+     "evidence": "I'll use the hotel's mobile app instead.",
+     "paraphrase": {
+      "heard": "use the hotel's mobile app",
+      "question": "Using a mobile app"
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "instead 後面是最終決定",
+     "explain": "聽到「use the hotel's mobile app」，對應正確選項「Using a mobile app」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    }
+   ],
+   "audio": "audio/p34-003.mp3",
+   "audioVersion": "a438f9179a69",
+   "duration": 34.01
+  },
+  {
+   "id": "p34-004",
+   "title": "辦公室午餐",
+   "kind": "Part 3",
+   "script": [
+    {
+     "speaker": "A",
+     "voice": "en-CA-ClaraNeural",
+     "text": "[[Some of us are going out for lunch to celebrate Nina's promotion.]]{{ Would you like to join us?}}",
+     "speak": "Some of us are going out for lunch to celebrate Nina's promotion. Would you like to join us?",
+     "start": 0.0,
+     "end": 6.5
+    },
+    {
+     "speaker": "B",
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "[[I'd love to, but I brought lunch from home today.]]",
+     "speak": "I'd love to, but I brought lunch from home today.",
+     "start": 6.95,
+     "end": 10.15
+    },
+    {
+     "speaker": "A",
+     "voice": "en-CA-ClaraNeural",
+     "text": "{{That's too bad. We're going to the Italian restaurant across from the bank.}}",
+     "speak": "That's too bad. We're going to the Italian restaurant across from the bank.",
+     "start": 10.6,
+     "end": 16.5
+    },
+    {
+     "speaker": "B",
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "{{I've heard it's good. Is it the one that recently changed owners?}}",
+     "speak": "I've heard it's good. Is it the one that recently changed owners?",
+     "start": 16.95,
+     "end": 21.22
+    },
+    {
+     "speaker": "A",
+     "voice": "en-CA-ClaraNeural",
+     "text": "{{No, that was the restaurant next to the train station. This one has been open for years.}}",
+     "speak": "No, that was the restaurant next to the train station. This one has been open for years.",
+     "start": 21.67,
+     "end": 28.49
+    },
+    {
+     "speaker": "B",
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "{{I see. Well, could I join you for coffee afterward?}}",
+     "speak": "I see. Well, could I join you for coffee afterward?",
+     "start": 28.94,
+     "end": 32.92
+    },
+    {
+     "speaker": "A",
+     "voice": "en-CA-ClaraNeural",
+     "text": "{{Of course. We'll probably be back around one thirty.}}",
+     "speak": "Of course. We'll probably be back around one thirty.",
+     "start": 33.37,
+     "end": 38.29
+    },
+    {
+     "speaker": "B",
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "[[Perfect. I'll bring a cake for everyone to share.]]",
+     "speak": "Perfect. I'll bring a cake for everyone to share.",
+     "start": 38.74,
+     "end": 42.39
+    }
+   ],
+   "questions": [
+    {
+     "question": "Why are the colleagues going out?",
+     "options": [
+      "To meet an important client",
+      "To celebrate a promotion",
+      "To say goodbye to a manager",
+      "To welcome a new employee"
+     ],
+     "answer": 1,
+     "trap": 3,
+     "evidence": "Some of us are going out for lunch to celebrate Nina's promotion.",
+     "paraphrase": {
+      "heard": "celebrate Nina's promotion",
+      "question": "To celebrate a promotion"
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "聽活動原因",
+     "explain": "聽到「celebrate Nina's promotion」，對應正確選項「To celebrate a promotion」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    },
+    {
+     "question": "Why can't the second speaker go to lunch?",
+     "options": [
+      "He dislikes Italian food.",
+      "He is working off-site.",
+      "He has a meeting.",
+      "He already brought food."
+     ],
+     "answer": 3,
+     "trap": 2,
+     "evidence": "I'd love to, but I brought lunch from home today.",
+     "paraphrase": {
+      "heard": "I brought lunch from home",
+      "question": "already brought food"
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "but 後通常給出真正原因",
+     "explain": "聽到「I brought lunch from home」，對應正確選項「already brought food」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    },
+    {
+     "question": "What does the second speaker offer to bring?",
+     "options": [
+      "Flowers",
+      "Coffee",
+      "Drinks",
+      "A cake"
+     ],
+     "answer": 3,
+     "trap": 1,
+     "evidence": "Perfect. I'll bring a cake for everyone to share.",
+     "paraphrase": {
+      "heard": "I'll bring a cake",
+      "question": "A cake"
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "抓最後一句的提議",
+     "explain": "聽到「I'll bring a cake」，對應正確選項「A cake」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    }
+   ],
+   "audio": "audio/p34-004.mp3",
+   "audioVersion": "3a9811ac4bcc",
+   "duration": 42.39
+  },
+  {
+   "id": "p34-005",
+   "title": "工廠廣播",
+   "kind": "Part 4",
+   "script": [
+    {
+     "speaker": "A",
+     "voice": "en-CA-ClaraNeural",
+     "text": "{{Attention, all employees on the morning shift. Starting this Friday, }}[[the assembly area on the second floor will be closed for electrical maintenance.]]",
+     "speak": "Attention, all employees on the morning shift. Starting this Friday, the assembly area on the second floor will be closed for electrical maintenance.",
+     "start": 0.0,
+     "end": 9.74
+    },
+    {
+     "speaker": "A",
+     "voice": "en-CA-ClaraNeural",
+     "text": "{{The work is expected to take three days. During that time, production of our smaller components will move to Building C.}}",
+     "speak": "The work is expected to take three days. During that time, production of our smaller components will move to Building C.",
+     "start": 10.19,
+     "end": 18.57
+    },
+    {
+     "speaker": "A",
+     "voice": "en-CA-ClaraNeural",
+     "text": "[[Please report to your supervisors ten minutes earlier than usual on Friday to receive your temporary assignments.]]",
+     "speak": "Please report to your supervisors ten minutes earlier than usual on Friday to receive your temporary assignments.",
+     "start": 19.02,
+     "end": 26.1
+    },
+    {
+     "speaker": "A",
+     "voice": "en-CA-ClaraNeural",
+     "text": "{{We had planned to provide breakfast in the cafeteria, but due to a scheduling conflict, }}[[breakfast boxes will be delivered directly to Building C.]]",
+     "speak": "We had planned to provide breakfast in the cafeteria, but due to a scheduling conflict, breakfast boxes will be delivered directly to Building C.",
+     "start": 26.55,
+     "end": 35.02
+    },
+    {
+     "speaker": "A",
+     "voice": "en-CA-ClaraNeural",
+     "text": "{{Remember to wear your safety glasses at all times in the new area. Thank you for your cooperation.}}",
+     "speak": "Remember to wear your safety glasses at all times in the new area. Thank you for your cooperation.",
+     "start": 35.47,
+     "end": 42.62
+    }
+   ],
+   "questions": [
+    {
+     "question": "Why will the assembly area close?",
+     "options": [
+      "For a company celebration",
+      "For electrical maintenance",
+      "For an annual inventory",
+      "For new furniture installation"
+     ],
+     "answer": 1,
+     "trap": 0,
+     "evidence": "the assembly area on the second floor will be closed for electrical maintenance.",
+     "paraphrase": {
+      "heard": "closed for electrical maintenance",
+      "question": "For electrical maintenance"
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "聽 for 後面的原因",
+     "explain": "聽到「closed for electrical maintenance」，對應正確選項「For electrical maintenance」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    },
+    {
+     "question": "What should employees do on Friday?",
+     "options": [
+      "Arrive ten minutes early",
+      "Submit a maintenance report",
+      "Complete a safety test",
+      "Go to the cafeteria"
+     ],
+     "answer": 0,
+     "trap": 3,
+     "evidence": "Please report to your supervisors ten minutes earlier than usual on Friday to receive your temporary assignments.",
+     "paraphrase": {
+      "heard": "report ... ten minutes earlier",
+      "question": "Arrive ten minutes early"
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "注意 Please 指示",
+     "explain": "聽到「report ... ten minutes earlier」，對應正確選項「Arrive ten minutes early」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    },
+    {
+     "question": "Where will breakfast be available?",
+     "options": [
+      "At the main entrance",
+      "In Building C",
+      "On the second floor",
+      "In the cafeteria"
+     ],
+     "answer": 1,
+     "trap": 3,
+     "evidence": "breakfast boxes will be delivered directly to Building C.",
+     "paraphrase": {
+      "heard": "delivered directly to Building C",
+      "question": "In Building C"
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "排除被取消的原計畫",
+     "explain": "聽到「delivered directly to Building C」，對應正確選項「In Building C」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    }
+   ],
+   "audio": "audio/p34-005.mp3",
+   "audioVersion": "3d4df4f414a6",
+   "duration": 42.62
+  },
+  {
+   "id": "p34-006",
+   "title": "語音留言：展覽",
+   "kind": "Part 4",
+   "script": [
+    {
+     "speaker": "A",
+     "voice": "en-CA-LiamNeural",
+     "text": "{{Hello, this is Rachel Moore from Brightway Exhibits. }}[[I'm calling about the display stands you ordered for next month's trade show.]]",
+     "speak": "Hello, this is Rachel Moore from Brightway Exhibits. I'm calling about the display stands you ordered for next month's trade show.",
+     "start": 0.0,
+     "end": 7.85
+    },
+    {
+     "speaker": "A",
+     "voice": "en-CA-LiamNeural",
+     "text": "{{Unfortunately, one of the materials you selected is no longer available. }}[[We can use a lighter aluminum frame at the same price, or keep the original design by delaying delivery for two weeks.]]",
+     "speak": "Unfortunately, one of the materials you selected is no longer available. We can use a lighter aluminum frame at the same price, or keep the original design by delaying delivery for two weeks.",
+     "start": 8.3,
+     "end": 19.7
+    },
+    {
+     "speaker": "A",
+     "voice": "en-CA-LiamNeural",
+     "text": "{{If you choose the aluminum frame, everything will arrive on the original date, June twelfth.}}",
+     "speak": "If you choose the aluminum frame, everything will arrive on the original date, June twelfth.",
+     "start": 20.15,
+     "end": 25.81
+    },
+    {
+     "speaker": "A",
+     "voice": "en-CA-LiamNeural",
+     "text": "{{I've sent you some photos of both options by email.}}",
+     "speak": "I've sent you some photos of both options by email.",
+     "start": 26.26,
+     "end": 29.86
+    },
+    {
+     "speaker": "A",
+     "voice": "en-CA-LiamNeural",
+     "text": "[[Please let me know your decision by Wednesday afternoon so we can begin production.]]{{ You can reply to my email or call me at the office. Thanks.}}",
+     "speak": "Please let me know your decision by Wednesday afternoon so we can begin production. You can reply to my email or call me at the office. Thanks.",
+     "start": 30.31,
+     "end": 39.86
+    }
+   ],
+   "questions": [
+    {
+     "question": "What is the message about?",
+     "options": [
+      "A job application",
+      "Display stands for a trade show",
+      "A canceled hotel booking",
+      "Tickets for an exhibition"
+     ],
+     "answer": 1,
+     "trap": 3,
+     "evidence": "I'm calling about the display stands you ordered for next month's trade show.",
+     "paraphrase": {
+      "heard": "display stands you ordered",
+      "question": "Display stands for a trade show"
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "聽 I'm calling about",
+     "explain": "聽到「display stands you ordered」，對應正確選項「Display stands for a trade show」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    },
+    {
+     "question": "What is one option offered to the customer?",
+     "options": [
+      "Using a lighter frame for the same price",
+      "Getting a discount on future orders",
+      "Adding more display stands",
+      "Receiving a full refund"
+     ],
+     "answer": 0,
+     "trap": 3,
+     "evidence": "We can use a lighter aluminum frame at the same price, or keep the original design by delaying delivery for two weeks.",
+     "paraphrase": {
+      "heard": "a lighter aluminum frame at the same price",
+      "question": "Using a lighter frame for the same price"
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "抓同義改寫",
+     "explain": "聽到「a lighter aluminum frame at the same price」，對應正確選項「Using a lighter frame for the same price」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    },
+    {
+     "question": "When should the customer respond?",
+     "options": [
+      "On June twelfth",
+      "In two weeks",
+      "Before Monday morning",
+      "By Wednesday afternoon"
+     ],
+     "answer": 3,
+     "trap": 0,
+     "evidence": "Please let me know your decision by Wednesday afternoon so we can begin production.",
+     "paraphrase": {
+      "heard": "by Wednesday afternoon",
+      "question": "By Wednesday afternoon"
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "分辨交貨日期與回覆期限",
+     "explain": "聽到「by Wednesday afternoon」，對應正確選項「By Wednesday afternoon」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    }
+   ],
+   "audio": "audio/p34-006.mp3",
+   "audioVersion": "9e1181ffe8bb",
+   "duration": 39.86
+  },
+  {
+   "id": "p34-007",
+   "title": "導覽說明",
+   "kind": "Part 4",
+   "script": [
+    {
+     "speaker": "A",
+     "voice": "en-US-EmmaNeural",
+     "text": "{{Good afternoon and welcome aboard. }}[[This boat tour around the harbor will last approximately forty-five minutes.]]",
+     "speak": "Good afternoon and welcome aboard. This boat tour around the harbor will last approximately forty-five minutes.",
+     "start": 0.0,
+     "end": 6.53
+    },
+    {
+     "speaker": "A",
+     "voice": "en-US-EmmaNeural",
+     "text": "{{Our first stop will be the old lighthouse, which you can already see on your left.}}",
+     "speak": "Our first stop will be the old lighthouse, which you can already see on your left.",
+     "start": 6.98,
+     "end": 11.39
+    },
+    {
+     "speaker": "A",
+     "voice": "en-US-EmmaNeural",
+     "text": "[[Normally we also sail past the central bridge, but strong winds today mean we'll stay in the inner harbor.]]",
+     "speak": "Normally we also sail past the central bridge, but strong winds today mean we'll stay in the inner harbor.",
+     "start": 11.84,
+     "end": 17.72
+    },
+    {
+     "speaker": "A",
+     "voice": "en-US-EmmaNeural",
+     "text": "{{Life jackets are under your seats. You don't need to wear them, but please know where they are.}}",
+     "speak": "Life jackets are under your seats. You don't need to wear them, but please know where they are.",
+     "start": 18.17,
+     "end": 23.31
+    },
+    {
+     "speaker": "A",
+     "voice": "en-US-EmmaNeural",
+     "text": "{{The café at the back of the boat is open, and today all hot drinks are free for passengers with a blue ticket.}}",
+     "speak": "The café at the back of the boat is open, and today all hot drinks are free for passengers with a blue ticket.",
+     "start": 23.76,
+     "end": 29.76
+    },
+    {
+     "speaker": "A",
+     "voice": "en-US-EmmaNeural",
+     "text": "[[When we return, please remain seated until the crew announces that it's safe to leave.]]",
+     "speak": "When we return, please remain seated until the crew announces that it's safe to leave.",
+     "start": 30.21,
+     "end": 34.75
+    }
+   ],
+   "questions": [
+    {
+     "question": "How long will the tour last?",
+     "options": [
+      "About 15 minutes",
+      "About an hour",
+      "About 45 minutes",
+      "About two hours"
+     ],
+     "answer": 2,
+     "trap": 0,
+     "evidence": "This boat tour around the harbor will last approximately forty-five minutes.",
+     "paraphrase": {
+      "heard": "approximately forty-five minutes",
+      "question": "About 45 minutes"
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "聽數字和單位",
+     "explain": "聽到「approximately forty-five minutes」，對應正確選項「About 45 minutes」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    },
+    {
+     "question": "Why has the route changed?",
+     "options": [
+      "The wind is strong.",
+      "There are too few passengers.",
+      "The boat needs repairs.",
+      "The lighthouse is closed."
+     ],
+     "answer": 0,
+     "trap": 3,
+     "evidence": "Normally we also sail past the central bridge, but strong winds today mean we'll stay in the inner harbor.",
+     "paraphrase": {
+      "heard": "strong winds today",
+      "question": "The wind is strong."
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "Normal 與 but 對比，取 but 後資訊",
+     "explain": "聽到「strong winds today」，對應正確選項「The wind is strong.」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    },
+    {
+     "question": "What are passengers asked to do at the end?",
+     "options": [
+      "Leave life jackets at the café",
+      "Return their blue tickets",
+      "Stay seated until told otherwise",
+      "Pay before getting off"
+     ],
+     "answer": 2,
+     "trap": 1,
+     "evidence": "When we return, please remain seated until the crew announces that it's safe to leave.",
+     "paraphrase": {
+      "heard": "remain seated",
+      "question": "Stay seated until told otherwise"
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "remain seated = stay seated",
+     "explain": "聽到「remain seated」，對應正確選項「Stay seated until told otherwise」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    }
+   ],
+   "audio": "audio/p34-007.mp3",
+   "audioVersion": "5d743f2c712b",
+   "duration": 34.75
+  },
+  {
+   "id": "p34-008",
+   "title": "客戶服務中心",
+   "kind": "Part 4",
+   "script": [
+    {
+     "speaker": "A",
+     "voice": "en-US-AndrewNeural",
+     "text": "{{Thank you for calling Greenline Internet Support. }}[[Our offices will be closed on Monday for a public holiday.]]",
+     "speak": "Thank you for calling Greenline Internet Support. Our offices will be closed on Monday for a public holiday.",
+     "start": 0.0,
+     "end": 6.05
+    },
+    {
+     "speaker": "A",
+     "voice": "en-US-AndrewNeural",
+     "text": "{{If you're calling about a service interruption, you can check the status page on our website. Most interruptions in the northern district should be resolved by tonight.}}",
+     "speak": "If you're calling about a service interruption, you can check the status page on our website. Most interruptions in the northern district should be resolved by tonight.",
+     "start": 6.5,
+     "end": 15.04
+    },
+    {
+     "speaker": "A",
+     "voice": "en-US-AndrewNeural",
+     "text": "[[Customers who want to change their monthly plan can now do so through our app without speaking to an agent.]]",
+     "speak": "Customers who want to change their monthly plan can now do so through our app without speaking to an agent.",
+     "start": 15.49,
+     "end": 20.87
+    },
+    {
+     "speaker": "A",
+     "voice": "en-US-AndrewNeural",
+     "text": "{{Please note that billing questions still need to be handled by our staff. }}[[Leave your name and account number after the tone, and we'll call you back on Tuesday.]]",
+     "speak": "Please note that billing questions still need to be handled by our staff. Leave your name and account number after the tone, and we'll call you back on Tuesday.",
+     "start": 21.32,
+     "end": 29.72
+    },
+    {
+     "speaker": "A",
+     "voice": "en-US-AndrewNeural",
+     "text": "{{For lost or damaged equipment, visit any of our stores with your identification.}}",
+     "speak": "For lost or damaged equipment, visit any of our stores with your identification.",
+     "start": 30.17,
+     "end": 35.06
+    }
+   ],
+   "questions": [
+    {
+     "question": "Why is the office closed on Monday?",
+     "options": [
+      "The internet is down.",
+      "The office is moving.",
+      "The staff are in training.",
+      "It's a public holiday."
+     ],
+     "answer": 3,
+     "trap": 0,
+     "evidence": "Our offices will be closed on Monday for a public holiday.",
+     "paraphrase": {
+      "heard": "for a public holiday",
+      "question": "It's a public holiday."
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "聽 for 後的原因",
+     "explain": "聽到「for a public holiday」，對應正確選項「It's a public holiday.」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    },
+    {
+     "question": "How can customers change their plan?",
+     "options": [
+      "By visiting a store",
+      "By waiting for a call",
+      "By sending a letter",
+      "Through the mobile app"
+     ],
+     "answer": 3,
+     "trap": 0,
+     "evidence": "Customers who want to change their monthly plan can now do so through our app without speaking to an agent.",
+     "paraphrase": {
+      "heard": "through our app",
+      "question": "Through the mobile app"
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "先看題目關鍵字 change plan",
+     "explain": "聽到「through our app」，對應正確選項「Through the mobile app」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    },
+    {
+     "question": "What should customers leave for billing questions?",
+     "options": [
+      "Their damaged equipment",
+      "Their email password",
+      "Their identification card",
+      "Their name and account number"
+     ],
+     "answer": 3,
+     "trap": 2,
+     "evidence": "Leave your name and account number after the tone, and we'll call you back on Tuesday.",
+     "paraphrase": {
+      "heard": "your name and account number",
+      "question": "Their name and account number"
+     },
+     "trapType": "原文出現過但不符合題意的細節",
+     "technique": "依問題類型分段定位",
+     "explain": "聽到「your name and account number」，對應正確選項「Their name and account number」。其他選項多半利用原文出現的時間、地點或人物來干擾。"
+    }
+   ],
+   "audio": "audio/p34-008.mp3",
+   "audioVersion": "1184c292b396",
+   "duration": 35.06
+  }
+ ]
+}

@@ -1,0 +1,845 @@
+{
+ "module": "linked",
+ "items": [
+  {
+   "id": "lk-001",
+   "script": [
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "[[Would you like me to send it?]]",
+     "speak": "Would you like me to send it?",
+     "start": 0.0,
+     "end": 1.87
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "Would he like me to send it?",
+    "Would you like to send it yourself?",
+    "Would you like me to check it?",
+    "Would you like me to send it?"
+   ],
+   "answer": 3,
+   "trap": 2,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "Would you → ㄨㄡˋ-ju，d + y 連成 /dʒ/",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "would 的 d 和 you 的 y 合成類似「居」的 /dʒ/ 音。",
+   "audio": "audio/lk-001.mp3",
+   "audioVersion": "b2308a4d0a58",
+   "duration": 1.87
+  },
+  {
+   "id": "lk-002",
+   "script": [
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "[[I'll have to check the schedule.]]",
+     "speak": "I'll have to check the schedule.",
+     "start": 0.0,
+     "end": 1.87
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "I'll have to change the schedule.",
+    "I'll have to check the schedule.",
+    "I don't have to check the schedule.",
+    "I had to check the schedule."
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "have to → /hæf tə/",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "have to 中的 v 受後面 t 影響，讀成 /f/，to 弱讀成 /tə/。",
+   "audio": "audio/lk-002.mp3",
+   "audioVersion": "b54a4e073341",
+   "duration": 1.87
+  },
+  {
+   "id": "lk-003",
+   "script": [
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "[[What do you want to order?]]",
+     "speak": "What do you want to order?",
+     "start": 0.0,
+     "end": 2.23
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "What did you want to order?",
+    "What do you want to order?",
+    "What do you want me to order?",
+    "When do you want to order?"
+   ],
+   "answer": 1,
+   "trap": 2,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "what do you → 快速連讀；want to → wanna",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "口語中 t 常不明顯，want to 會接近 wanna。",
+   "audio": "audio/lk-003.mp3",
+   "audioVersion": "f8c45ae1d23a",
+   "duration": 2.23
+  },
+  {
+   "id": "lk-004",
+   "script": [
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "[[Could you pick it up later?]]",
+     "speak": "Could you pick it up later?",
+     "start": 0.0,
+     "end": 2.14
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "Could you put it up later?",
+    "Could you pick it out later?",
+    "Could you pick it up later?",
+    "Could he pick it up later?"
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "Could you → /kʊdʒu/；pick it up → pi-ki-tup",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "子音後面遇到母音會連過去，pick it up 聽起來像一串。",
+   "audio": "audio/lk-004.mp3",
+   "audioVersion": "337fbba62950",
+   "duration": 2.14
+  },
+  {
+   "id": "lk-005",
+   "script": [
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "[[We need to look into it.]]",
+     "speak": "We need to look into it.",
+     "start": 0.0,
+     "end": 2.33
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "We need to look into it.",
+    "We needed to look into it.",
+    "We don't need to look into it.",
+    "We need to look at it."
+   ],
+   "answer": 0,
+   "trap": 3,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "look into it → loo-kin-too-it",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "look 的 k 接到 into，into 和 it 也連在一起。",
+   "audio": "audio/lk-005.mp3",
+   "audioVersion": "4bc466c7db2b",
+   "duration": 2.33
+  },
+  {
+   "id": "lk-006",
+   "script": [
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "[[Turn it off before you leave.]]",
+     "speak": "Turn it off before you leave.",
+     "start": 0.0,
+     "end": 2.02
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "Turn it on before you leave.",
+    "Turn off the light before you leave.",
+    "Turned it off before you left.",
+    "Turn it off before you leave."
+   ],
+   "answer": 3,
+   "trap": 0,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "turn it off → tur-ni-toff",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "turn、it、off 之間的子音和母音相連，幾乎沒有停頓。",
+   "audio": "audio/lk-006.mp3",
+   "audioVersion": "1ed592ed8d46",
+   "duration": 2.02
+  },
+  {
+   "id": "lk-007",
+   "script": [
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "[[Let me get back to you tomorrow.]]",
+     "speak": "Let me get back to you tomorrow.",
+     "start": 0.0,
+     "end": 2.78
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "Let me give it back to you tomorrow.",
+    "Let me get back to you tomorrow.",
+    "Let me come back here tomorrow.",
+    "Let me get back to them tomorrow."
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "get back to → get-back-tə",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "get 的 t 在 b 前常不明顯，to 弱讀。",
+   "audio": "audio/lk-007.mp3",
+   "audioVersion": "01d8ce4430bc",
+   "duration": 2.78
+  },
+  {
+   "id": "lk-008",
+   "script": [
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "[[Did you hear about the update?]]",
+     "speak": "Did you hear about the update?",
+     "start": 0.0,
+     "end": 2.26
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "Do you hear about the update?",
+    "Did he hear about the update?",
+    "Did you write about the update?",
+    "Did you hear about the update?"
+   ],
+   "answer": 3,
+   "trap": 1,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "Did you → /dɪdʒu/；hear about 連音",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "did + you 合成 /dɪdʒu/，hear 的尾音接到 about。",
+   "audio": "audio/lk-008.mp3",
+   "audioVersion": "4ff1ce0ab668",
+   "duration": 2.26
+  },
+  {
+   "id": "lk-009",
+   "script": [
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "[[I'm going to put it away.]]",
+     "speak": "I'm going to put it away.",
+     "start": 0.0,
+     "end": 1.87
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "I'm going to throw it away.",
+    "I'm going to put it on.",
+    "I wanted to put it away.",
+    "I'm going to put it away."
+   ],
+   "answer": 3,
+   "trap": 1,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "going to → gonna；put it away 連音",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "going to 常弱化成 gonna；put it away 的尾音會接到下一個母音。",
+   "audio": "audio/lk-009.mp3",
+   "audioVersion": "2edabde6ab4e",
+   "duration": 1.87
+  },
+  {
+   "id": "lk-010",
+   "script": [
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "[[Can I take a look at that?]]",
+     "speak": "Can I take a look at that?",
+     "start": 0.0,
+     "end": 1.87
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "Can I take a lot of that?",
+    "Can I take a walk after that?",
+    "Can I make a copy of that?",
+    "Can I take a look at that?"
+   ],
+   "answer": 3,
+   "trap": 0,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "take a look at → tei-kə-loo-kət",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "a 弱讀，take 的 k 接 a，look 的 k 接 at。",
+   "audio": "audio/lk-010.mp3",
+   "audioVersion": "af5e6bc478c6",
+   "duration": 1.87
+  },
+  {
+   "id": "lk-011",
+   "script": [
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "[[She asked me to fill it out.]]",
+     "speak": "She asked me to fill it out.",
+     "start": 0.0,
+     "end": 2.54
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "She asked me to fill it out.",
+    "She asked me to find it out.",
+    "She asked him to fill it out.",
+    "She'll ask me to fill it out."
+   ],
+   "answer": 0,
+   "trap": 1,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "fill it out → fi-li-tout",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "fill 的 l 接 it，it 的 t 接 out。美式英語中間的 t 常像輕快的 d。",
+   "audio": "audio/lk-011.mp3",
+   "audioVersion": "9fc62d638789",
+   "duration": 2.54
+  },
+  {
+   "id": "lk-012",
+   "script": [
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "[[We ought to leave early.]]",
+     "speak": "We ought to leave early.",
+     "start": 0.0,
+     "end": 2.14
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "We ought to leave really.",
+    "We thought we'd leave early.",
+    "We ought to leave early.",
+    "We have to leave early."
+   ],
+   "answer": 2,
+   "trap": 3,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "ought to → /ɔːtə/",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "ought 的 t 和 to 相連，聽起來較短。",
+   "audio": "audio/lk-012.mp3",
+   "audioVersion": "b7d6c59c1ba1",
+   "duration": 2.14
+  },
+  {
+   "id": "lk-013",
+   "script": [
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "[[It's all set for the morning.]]",
+     "speak": "It's all set for the morning.",
+     "start": 0.0,
+     "end": 2.59
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "It's all sent this morning.",
+    "It was set for the morning.",
+    "It's also for the morning.",
+    "It's all set for the morning."
+   ],
+   "answer": 3,
+   "trap": 2,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "It's all → i-tsall；set for 的 t 弱化",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "it's 和 all 連讀；set 後面遇到子音，t 可能不爆破。",
+   "audio": "audio/lk-013.mp3",
+   "audioVersion": "0c80c5923bcd",
+   "duration": 2.59
+  },
+  {
+   "id": "lk-014",
+   "script": [
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "[[Can you hold on a second?]]",
+     "speak": "Can you hold on a second?",
+     "start": 0.0,
+     "end": 1.87
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "Can you call on a second?",
+    "Can you hold on a second?",
+    "Could you hold the next second?",
+    "Can you hold it a second?"
+   ],
+   "answer": 1,
+   "trap": 3,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "hold on → hol-don",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "hold 的 d 接到 on。",
+   "audio": "audio/lk-014.mp3",
+   "audioVersion": "10f33b9499cc",
+   "duration": 1.87
+  },
+  {
+   "id": "lk-015",
+   "script": [
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "[[I'll meet you at the entrance.]]",
+     "speak": "I'll meet you at the entrance.",
+     "start": 0.0,
+     "end": 2.54
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "I'll meet you at the end.",
+    "I met you at the entrance.",
+    "I'll meet them at the entrance.",
+    "I'll meet you at the entrance."
+   ],
+   "answer": 3,
+   "trap": 0,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "meet you → /miːtʃu/",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "meet 的 t 和 you 的 y 合成類似「丘」的 /tʃ/。",
+   "audio": "audio/lk-015.mp3",
+   "audioVersion": "5a2b0134b2e7",
+   "duration": 2.54
+  },
+  {
+   "id": "lk-016",
+   "script": [
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "[[There's a lot of work to finish.]]",
+     "speak": "There's a lot of work to finish.",
+     "start": 0.0,
+     "end": 2.3
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "There's a lot of work to finish.",
+    "There's a little work to finish.",
+    "There's a lot of words to finish.",
+    "There was a lot of work to finish."
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "a lot of → /ə lɑːɾəv/；of 弱讀",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "a 和 of 都弱讀，lot 的 t 在美式口音中常輕輕帶過。",
+   "audio": "audio/lk-016.mp3",
+   "audioVersion": "d29ec387d02e",
+   "duration": 2.3
+  },
+  {
+   "id": "lk-017",
+   "script": [
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "[[Please write down your address.]]",
+     "speak": "Please write down your address.",
+     "start": 0.0,
+     "end": 2.02
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "Please write down our address.",
+    "Please write down your answer.",
+    "Please write down your address.",
+    "Please ride down your address."
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "write down：t 在 d 前不明顯；down your 連音",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "write 後面接 down 時，t 常不完整發出；注意區分 your 和 our。",
+   "audio": "audio/lk-017.mp3",
+   "audioVersion": "b9cda49a63ca",
+   "duration": 2.02
+  },
+  {
+   "id": "lk-018",
+   "script": [
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "[[We're out of paper again.]]",
+     "speak": "We're out of paper again.",
+     "start": 0.0,
+     "end": 1.87
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "We're out of paper again.",
+    "We're out of tape again.",
+    "We're out for paper again.",
+    "We ran out of paper yesterday."
+   ],
+   "answer": 0,
+   "trap": 1,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "out of → /aʊɾəv/",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "out of 常連成一個短短的音，像「奧德夫」。",
+   "audio": "audio/lk-018.mp3",
+   "audioVersion": "75662b7fe27d",
+   "duration": 1.87
+  },
+  {
+   "id": "lk-019",
+   "script": [
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "[[Do you want some water?]]",
+     "speak": "Do you want some water?",
+     "start": 0.0,
+     "end": 2.18
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "Do you want warm water?",
+    "Do you want some water?",
+    "Do you want something else?",
+    "Did you want some water?"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "Do you → /dʒu/ 或 /dəju/",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "Do you 快速說時會縮短，部分音會合在一起。",
+   "audio": "audio/lk-019.mp3",
+   "audioVersion": "c176fda8bc41",
+   "duration": 2.18
+  },
+  {
+   "id": "lk-020",
+   "script": [
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "[[He'll be here in an hour.]]",
+     "speak": "He'll be here in an hour.",
+     "start": 0.0,
+     "end": 2.28
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "He'll be here after an hour.",
+    "He was here an hour ago.",
+    "He'll be here in an hour.",
+    "He'll be here in half an hour."
+   ],
+   "answer": 2,
+   "trap": 3,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "in an hour → i-nə-naur",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "hour 的 h 不發音，所以 an 和 hour 直接相連。",
+   "audio": "audio/lk-020.mp3",
+   "audioVersion": "b59462ad9066",
+   "duration": 2.28
+  },
+  {
+   "id": "lk-021",
+   "script": [
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "[[Let us know if it works.]]",
+     "speak": "Let us know if it works.",
+     "start": 0.0,
+     "end": 2.45
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "Let us know if it works.",
+    "Let us know what works.",
+    "Let us know if it doesn't work.",
+    "Let him know if it works."
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "Let us → le-tus；know if it 連讀",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "us 接在 let 後面，if it 也會連成一串。",
+   "audio": "audio/lk-021.mp3",
+   "audioVersion": "e8101901f3d7",
+   "duration": 2.45
+  },
+  {
+   "id": "lk-022",
+   "script": [
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "[[I should have called you first.]]",
+     "speak": "I should have called you first.",
+     "start": 0.0,
+     "end": 2.02
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "I should have called you first.",
+    "I could have called you first.",
+    "I would have called you first.",
+    "I should call you first."
+   ],
+   "answer": 0,
+   "trap": 3,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "should have → /ʃʊdəv/",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "should have 中的 have 弱讀成 /əv/，聽起來不像完整的 have。",
+   "audio": "audio/lk-022.mp3",
+   "audioVersion": "041657f408c0",
+   "duration": 2.02
+  },
+  {
+   "id": "lk-023",
+   "script": [
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "[[Bring it over to my office.]]",
+     "speak": "Bring it over to my office.",
+     "start": 0.0,
+     "end": 2.62
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "Bring it over to the office.",
+    "Bring it over to my office.",
+    "Bring it back to my office.",
+    "Bring them over to my office."
+   ],
+   "answer": 1,
+   "trap": 2,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "bring it over → brin-gi-toh-ver",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "子音與母音連續相連，整段像一個長詞。",
+   "audio": "audio/lk-023.mp3",
+   "audioVersion": "e4bfb2b7e0d8",
+   "duration": 2.62
+  },
+  {
+   "id": "lk-024",
+   "script": [
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "[[What are you looking for?]]",
+     "speak": "What are you looking for?",
+     "start": 0.0,
+     "end": 2.09
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "What are you working for?",
+    "What are you looking for?",
+    "What were you looking for?",
+    "Where are you looking for it?"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "What are you → wha-də-you",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "are you 常快速弱化，what 的 t 也可能變輕。",
+   "audio": "audio/lk-024.mp3",
+   "audioVersion": "0e30381572cb",
+   "duration": 2.09
+  },
+  {
+   "id": "lk-025",
+   "script": [
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "[[I'll set it up after lunch.]]",
+     "speak": "I'll set it up after lunch.",
+     "start": 0.0,
+     "end": 1.87
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "I'll shut it up after lunch.",
+    "I'll set it up after lunch.",
+    "I set it up after lunch.",
+    "I'll set it out after lunch."
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "set it up → se-di-tup",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "set 和 it 的 t 在母音之間常變成輕快的閃音。",
+   "audio": "audio/lk-025.mp3",
+   "audioVersion": "ed98e39b4b7b",
+   "duration": 1.87
+  },
+  {
+   "id": "lk-026",
+   "script": [
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "[[Tell him to come in and sit down.]]",
+     "speak": "Tell him to come in and sit down.",
+     "start": 0.0,
+     "end": 2.23
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "Tell them to come in and sit down.",
+    "Tell him to come in and sit down.",
+    "Tell him to come and sit down.",
+    "Tell him to come in and stand down."
+   ],
+   "answer": 1,
+   "trap": 2,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "Tell him → tel-im；come in and 連讀",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "him 在語流中 h 常消失，come in and 會連在一起。",
+   "audio": "audio/lk-026.mp3",
+   "audioVersion": "ff6fc2f46fe4",
+   "duration": 2.23
+  },
+  {
+   "id": "lk-027",
+   "script": [
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "[[It's not as easy as it looks.]]",
+     "speak": "It's not as easy as it looks.",
+     "start": 0.0,
+     "end": 2.71
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "It's as easy as it looks.",
+    "It wasn't as easy as it looks.",
+    "It's not as easy as it sounds.",
+    "It's not as easy as it looks."
+   ],
+   "answer": 3,
+   "trap": 2,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "not as easy as it → 連續連音",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "多個子音接母音，句子會形成連續的音節。",
+   "audio": "audio/lk-027.mp3",
+   "audioVersion": "de55aca8cbb4",
+   "duration": 2.71
+  },
+  {
+   "id": "lk-028",
+   "script": [
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "[[Can we move it to next week?]]",
+     "speak": "Can we move it to next week?",
+     "start": 0.0,
+     "end": 2.4
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "Can we remove it next week?",
+    "Can we move it to next week?",
+    "Can we move on to next week?",
+    "Can we move it to this week?"
+   ],
+   "answer": 1,
+   "trap": 3,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "move it → moo-vit；next week 的 t 弱化",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "move 的 v 接 it；next 在 week 前，t 常不明顯。",
+   "audio": "audio/lk-028.mp3",
+   "audioVersion": "e3d460cf0424",
+   "duration": 2.4
+  },
+  {
+   "id": "lk-029",
+   "script": [
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "[[I don't know where to put this.]]",
+     "speak": "I don't know where to put this.",
+     "start": 0.0,
+     "end": 2.66
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "I don't know what to put here.",
+    "I don't know where to put this.",
+    "I didn't know where to put this.",
+    "I know where to put this."
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "don't know → do(n)-know；where to 弱讀",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "don't 後面接 know，t 常不發音，但 n 音仍保留否定的線索。",
+   "audio": "audio/lk-029.mp3",
+   "audioVersion": "b041c52f0cfc",
+   "duration": 2.66
+  },
+  {
+   "id": "lk-030",
+   "script": [
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "[[Are you ready to head out?]]",
+     "speak": "Are you ready to head out?",
+     "start": 0.0,
+     "end": 1.87
+    }
+   ],
+   "question": "你聽到的是哪一句？",
+   "options": [
+    "Are we ready to head out?",
+    "Are you ready to head home?",
+    "Are you ready to head out?",
+    "Were you ready to head out?"
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "相近發音或刪減字詞",
+   "pattern": "head out → hea-dout",
+   "technique": "聽重音與連音後的音節數，再對照選項",
+   "explain": "head 的 d 直接連到 out。",
+   "audio": "audio/lk-030.mp3",
+   "audioVersion": "f17ffdc2629e",
+   "duration": 1.87
+  }
+ ]
+}

@@ -1,0 +1,2045 @@
+{
+ "module": "part2",
+ "items": [
+  {
+   "id": "p2-001",
+   "script": [
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "[[Where did you leave the delivery boxes?]]",
+     "speak": "Where did you leave the delivery boxes?",
+     "start": 0.0,
+     "end": 2.33
+    },
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "{{Just before lunch.}}",
+     "speak": "A. Just before lunch.",
+     "option": 0,
+     "start": 2.88,
+     "end": 5.21
+    },
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "{{Yes, I delivered them myself.}}",
+     "speak": "B. Yes, I delivered them myself.",
+     "option": 1,
+     "start": 5.76,
+     "end": 8.76
+    },
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "[[Next to the loading entrance.]]",
+     "speak": "C. Next to the loading entrance.",
+     "option": 2,
+     "start": 9.31,
+     "end": 12.14
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "Just before lunch.",
+    "Yes, I delivered them myself.",
+    "Next to the loading entrance."
+   ],
+   "answer": 2,
+   "trap": 0,
+   "trapType": "答非所問（Where 問地點）",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "Where 問地點，只聽表示位置的答案。lunch 是時間，deliver 是同字根干擾。",
+   "hideOptions": true,
+   "audio": "audio/p2-001.mp3",
+   "audioVersion": "245018f29d68",
+   "duration": 12.14
+  },
+  {
+   "id": "p2-002",
+   "script": [
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "[[When is the new manager starting?]]",
+     "speak": "When is the new manager starting?",
+     "start": 0.0,
+     "end": 2.69
+    },
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "[[The first Monday of next month.]]",
+     "speak": "A. The first Monday of next month.",
+     "option": 0,
+     "start": 3.24,
+     "end": 6.09
+    },
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "{{In the office on the third floor.}}",
+     "speak": "B. In the office on the third floor.",
+     "option": 1,
+     "start": 6.64,
+     "end": 9.6
+    },
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "{{He manages a large team.}}",
+     "speak": "C. He manages a large team.",
+     "option": 2,
+     "start": 10.15,
+     "end": 13.17
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "The first Monday of next month.",
+    "In the office on the third floor.",
+    "He manages a large team."
+   ],
+   "answer": 0,
+   "trap": 1,
+   "trapType": "答非所問（When 問時間）",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "When 找時間。樓層是地點，manages 重複原句字詞。",
+   "hideOptions": true,
+   "audio": "audio/p2-002.mp3",
+   "audioVersion": "c4146adaecb3",
+   "duration": 13.17
+  },
+  {
+   "id": "p2-003",
+   "script": [
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "[[Who's going to present at tomorrow's meeting?]]",
+     "speak": "Who's going to present at tomorrow's meeting?",
+     "start": 0.0,
+     "end": 3.17
+    },
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "{{In the main conference room.}}",
+     "speak": "A. In the main conference room.",
+     "option": 0,
+     "start": 3.72,
+     "end": 6.21
+    },
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "[[Julia volunteered this morning.]]",
+     "speak": "B. Julia volunteered this morning.",
+     "option": 1,
+     "start": 6.76,
+     "end": 9.43
+    },
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "{{Yes, the meeting was long.}}",
+     "speak": "C. Yes, the meeting was long.",
+     "option": 2,
+     "start": 9.98,
+     "end": 12.83
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "In the main conference room.",
+    "Julia volunteered this morning.",
+    "Yes, the meeting was long."
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "答非所問（Who 問人物）",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "Who 找人。Julia 是人物；會議室是地點。",
+   "hideOptions": true,
+   "audio": "audio/p2-003.mp3",
+   "audioVersion": "dcfe49647338",
+   "duration": 12.83
+  },
+  {
+   "id": "p2-004",
+   "script": [
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "[[Why was the production line stopped?]]",
+     "speak": "Why was the production line stopped?",
+     "start": 0.0,
+     "end": 2.9
+    },
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "{{At the end of the afternoon shift.}}",
+     "speak": "A. At the end of the afternoon shift.",
+     "option": 0,
+     "start": 3.45,
+     "end": 5.9
+    },
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "[[A sensor needed to be replaced.]]",
+     "speak": "B. A sensor needed to be replaced.",
+     "option": 1,
+     "start": 6.45,
+     "end": 9.07
+    },
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "{{No, I didn't stop by the store.}}",
+     "speak": "C. No, I didn't stop by the store.",
+     "option": 2,
+     "start": 9.62,
+     "end": 12.62
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "At the end of the afternoon shift.",
+    "A sensor needed to be replaced.",
+    "No, I didn't stop by the store."
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "答非所問（Why 問原因）",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "Why 找原因。stop by 使用相同的 stop，但意思不同。",
+   "hideOptions": true,
+   "audio": "audio/p2-004.mp3",
+   "audioVersion": "55369462b487",
+   "duration": 12.62
+  },
+  {
+   "id": "p2-005",
+   "script": [
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "[[How did you get to the airport?]]",
+     "speak": "How did you get to the airport?",
+     "start": 0.0,
+     "end": 1.87
+    },
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "[[My colleague gave me a ride.]]",
+     "speak": "A. My colleague gave me a ride.",
+     "option": 0,
+     "start": 2.42,
+     "end": 5.25
+    },
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "{{About an hour before the flight.}}",
+     "speak": "B. About an hour before the flight.",
+     "option": 1,
+     "start": 5.8,
+     "end": 8.85
+    },
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "{{The airport is quite far.}}",
+     "speak": "C. The airport is quite far.",
+     "option": 2,
+     "start": 9.4,
+     "end": 12.23
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "My colleague gave me a ride.",
+    "About an hour before the flight.",
+    "The airport is quite far."
+   ],
+   "answer": 0,
+   "trap": 1,
+   "trapType": "答非所問（How 問方式）",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "How did you get to 問交通方式，搭同事的車是方式。",
+   "hideOptions": true,
+   "audio": "audio/p2-005.mp3",
+   "audioVersion": "b1cdef321a0a",
+   "duration": 12.23
+  },
+  {
+   "id": "p2-006",
+   "script": [
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "[[Did you send the invoice to Mr. Price?]]",
+     "speak": "Did you send the invoice to Mr. Price?",
+     "start": 0.0,
+     "end": 2.9
+    },
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "[[Yes, I emailed it yesterday.]]",
+     "speak": "A. Yes, I emailed it yesterday.",
+     "option": 0,
+     "start": 3.45,
+     "end": 6.81
+    },
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "{{He's the new sales director.}}",
+     "speak": "B. He's the new sales director.",
+     "option": 1,
+     "start": 7.36,
+     "end": 10.46
+    },
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "{{The price of the printer went up.}}",
+     "speak": "C. The price of the printer went up.",
+     "option": 2,
+     "start": 11.01,
+     "end": 14.13
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "Yes, I emailed it yesterday.",
+    "He's the new sales director.",
+    "The price of the printer went up."
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "重複單字或同音干擾",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "問的是有沒有寄出發票。price 只是和人名 Price 同音。",
+   "hideOptions": true,
+   "audio": "audio/p2-006.mp3",
+   "audioVersion": "1b5bdbe366d5",
+   "duration": 14.13
+  },
+  {
+   "id": "p2-007",
+   "script": [
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "[[Could you check the printer on the second floor?]]",
+     "speak": "Could you check the printer on the second floor?",
+     "start": 0.0,
+     "end": 2.86
+    },
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "[[Sure, I'll go look at it now.]]",
+     "speak": "A. Sure, I'll go look at it now.",
+     "option": 0,
+     "start": 3.41,
+     "end": 6.36
+    },
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "{{I printed four copies yesterday.}}",
+     "speak": "B. I printed four copies yesterday.",
+     "option": 1,
+     "start": 6.91,
+     "end": 9.81
+    },
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "{{The floor was cleaned this morning.}}",
+     "speak": "C. The floor was cleaned this morning.",
+     "option": 2,
+     "start": 10.36,
+     "end": 13.07
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "Sure, I'll go look at it now.",
+    "I printed four copies yesterday.",
+    "The floor was cleaned this morning."
+   ],
+   "answer": 0,
+   "trap": 1,
+   "trapType": "重複單字陷阱",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "Could you 是請求，正確答案表示答應或拒絕。重複 printer、floor 的選項沒有回應該請求。",
+   "hideOptions": true,
+   "audio": "audio/p2-007.mp3",
+   "audioVersion": "ab9525baedb5",
+   "duration": 13.07
+  },
+  {
+   "id": "p2-008",
+   "script": [
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "[[Should we order more packing tape today?]]",
+     "speak": "Should we order more packing tape today?",
+     "start": 0.0,
+     "end": 2.59
+    },
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "{{I ordered a sandwich for lunch.}}",
+     "speak": "A. I ordered a sandwich for lunch.",
+     "option": 0,
+     "start": 3.14,
+     "end": 6.36
+    },
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "{{The packing room is downstairs.}}",
+     "speak": "B. The packing room is downstairs.",
+     "option": 1,
+     "start": 6.91,
+     "end": 10.17
+    },
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "[[We're fine; there are still ten rolls.]]",
+     "speak": "C. We're fine; there are still ten rolls.",
+     "option": 2,
+     "start": 10.72,
+     "end": 14.63
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "I ordered a sandwich for lunch.",
+    "The packing room is downstairs.",
+    "We're fine; there are still ten rolls."
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "重複單字陷阱",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "應回答是否需要再訂購。ten rolls 間接表示不用訂。",
+   "hideOptions": true,
+   "audio": "audio/p2-008.mp3",
+   "audioVersion": "99cca2b6d5fe",
+   "duration": 14.63
+  },
+  {
+   "id": "p2-009",
+   "script": [
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "[[Would you like tea or coffee with your breakfast?]]",
+     "speak": "Would you like tea or coffee with your breakfast?",
+     "start": 0.0,
+     "end": 2.81
+    },
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "{{I had breakfast at home.}}",
+     "speak": "A. I had breakfast at home.",
+     "option": 0,
+     "start": 3.36,
+     "end": 5.95
+    },
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "[[Tea, please, without sugar.]]",
+     "speak": "B. Tea, please, without sugar.",
+     "option": 1,
+     "start": 6.5,
+     "end": 9.57
+    },
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "{{Yes, I'd like that very much.}}",
+     "speak": "C. Yes, I'd like that very much.",
+     "option": 2,
+     "start": 10.12,
+     "end": 13.12
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "I had breakfast at home.",
+    "Tea, please, without sugar.",
+    "Yes, I'd like that very much."
+   ],
+   "answer": 1,
+   "trap": 2,
+   "trapType": "選擇題誤用 Yes 回答",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "A or B 的選擇題不能只回答 Yes，要選其中一個或提出替代方案。",
+   "hideOptions": true,
+   "audio": "audio/p2-009.mp3",
+   "audioVersion": "4d4e600a1330",
+   "duration": 13.12
+  },
+  {
+   "id": "p2-010",
+   "script": [
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "[[Is the workshop on Tuesday or Thursday?]]",
+     "speak": "Is the workshop on Tuesday or Thursday?",
+     "start": 0.0,
+     "end": 3.58
+    },
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "{{Yes, it is.}}",
+     "speak": "A. Yes, it is.",
+     "option": 0,
+     "start": 4.13,
+     "end": 6.55
+    },
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "{{In workshop B.}}",
+     "speak": "B. In workshop B.",
+     "option": 1,
+     "start": 7.1,
+     "end": 9.45
+    },
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "[[Thursday afternoon, I believe.]]",
+     "speak": "C. Thursday afternoon, I believe.",
+     "option": 2,
+     "start": 10.0,
+     "end": 13.34
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "Yes, it is.",
+    "In workshop B.",
+    "Thursday afternoon, I believe."
+   ],
+   "answer": 2,
+   "trap": 0,
+   "trapType": "選擇題誤用 Yes 回答",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "A or B 的選擇題要直接選其中一個。只回答 Yes 無法說明是星期二還是星期四。",
+   "hideOptions": true,
+   "audio": "audio/p2-010.mp3",
+   "audioVersion": "c7e678e1358f",
+   "duration": 13.34
+  },
+  {
+   "id": "p2-011",
+   "script": [
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "[[How many people signed up for the training?]]",
+     "speak": "How many people signed up for the training?",
+     "start": 0.0,
+     "end": 3.22
+    },
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "{{The training room has new chairs.}}",
+     "speak": "A. The training room has new chairs.",
+     "option": 0,
+     "start": 3.77,
+     "end": 6.57
+    },
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "[[I think twenty people have joined.]]",
+     "speak": "B. I think twenty people have joined.",
+     "option": 1,
+     "start": 7.12,
+     "end": 9.69
+    },
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "{{You need to sign here.}}",
+     "speak": "C. You need to sign here.",
+     "option": 2,
+     "start": 10.24,
+     "end": 12.31
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "The training room has new chairs.",
+    "I think twenty people have joined.",
+    "You need to sign here."
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "答非所問（How many 問數量）",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "How many 找數量。signed 和 sign 只是字面相關。",
+   "hideOptions": true,
+   "audio": "audio/p2-011.mp3",
+   "audioVersion": "b70d59aa7938",
+   "duration": 12.31
+  },
+  {
+   "id": "p2-012",
+   "script": [
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "[[How long does the flight to Sydney take?]]",
+     "speak": "How long does the flight to Sydney take?",
+     "start": 0.0,
+     "end": 2.95
+    },
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "{{Once a week.}}",
+     "speak": "A. Once a week.",
+     "option": 0,
+     "start": 3.5,
+     "end": 5.37
+    },
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "{{By the long bridge.}}",
+     "speak": "B. By the long bridge.",
+     "option": 1,
+     "start": 5.92,
+     "end": 7.8
+    },
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "[[Around eight hours.]]",
+     "speak": "C. Around eight hours.",
+     "option": 2,
+     "start": 8.35,
+     "end": 10.34
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "Once a week.",
+    "By the long bridge.",
+    "Around eight hours."
+   ],
+   "answer": 2,
+   "trap": 0,
+   "trapType": "答非所問（How long 問時間長度）",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "How long 問持續多久。once a week 是頻率，回答的是 how often。",
+   "hideOptions": true,
+   "audio": "audio/p2-012.mp3",
+   "audioVersion": "8695f2fbefae",
+   "duration": 10.34
+  },
+  {
+   "id": "p2-013",
+   "script": [
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "[[How often do you inspect these machines?]]",
+     "speak": "How often do you inspect these machines?",
+     "start": 0.0,
+     "end": 2.26
+    },
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "[[Every two weeks.]]",
+     "speak": "A. Every two weeks.",
+     "option": 0,
+     "start": 2.81,
+     "end": 5.16
+    },
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "{{With a special tool.}}",
+     "speak": "B. With a special tool.",
+     "option": 1,
+     "start": 5.71,
+     "end": 8.2
+    },
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "{{Two of them are broken.}}",
+     "speak": "C. Two of them are broken.",
+     "option": 2,
+     "start": 8.75,
+     "end": 11.37
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "Every two weeks.",
+    "With a special tool.",
+    "Two of them are broken."
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "答非所問（How often 問頻率）",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "How often 找頻率。every two weeks 表示頻率。",
+   "hideOptions": true,
+   "audio": "audio/p2-013.mp3",
+   "audioVersion": "d45cb4e4b0f0",
+   "duration": 11.37
+  },
+  {
+   "id": "p2-014",
+   "script": [
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "[[Haven't you finished the safety report yet?]]",
+     "speak": "Haven't you finished the safety report yet?",
+     "start": 0.0,
+     "end": 2.98
+    },
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "{{Yes, the report room is safe.}}",
+     "speak": "A. Yes, the report room is safe.",
+     "option": 0,
+     "start": 3.53,
+     "end": 6.91
+    },
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "{{I reported the problem to security.}}",
+     "speak": "B. I reported the problem to security.",
+     "option": 1,
+     "start": 7.46,
+     "end": 11.11
+    },
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "[[Almost. I'll send it in ten minutes.]]",
+     "speak": "C. Almost. I'll send it in ten minutes.",
+     "option": 2,
+     "start": 11.66,
+     "end": 16.43
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "Yes, the report room is safe.",
+    "I reported the problem to security.",
+    "Almost. I'll send it in ten minutes."
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "否定問句",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "否定問句仍在問報告是否完成。聽實際進度，不必被 haven't 影響。",
+   "hideOptions": true,
+   "audio": "audio/p2-014.mp3",
+   "audioVersion": "366045f1474c",
+   "duration": 16.43
+  },
+  {
+   "id": "p2-015",
+   "script": [
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "[[Let's take the earlier train to the conference.]]",
+     "speak": "Let's take the earlier train to the conference.",
+     "start": 0.0,
+     "end": 2.98
+    },
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "[[Good idea. That gives us more time.]]",
+     "speak": "A. Good idea. That gives us more time.",
+     "option": 0,
+     "start": 3.53,
+     "end": 6.86
+    },
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "{{The conference was held last year.}}",
+     "speak": "B. The conference was held last year.",
+     "option": 1,
+     "start": 7.41,
+     "end": 10.03
+    },
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "{{I trained for the race.}}",
+     "speak": "C. I trained for the race.",
+     "option": 2,
+     "start": 10.58,
+     "end": 12.88
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "Good idea. That gives us more time.",
+    "The conference was held last year.",
+    "I trained for the race."
+   ],
+   "answer": 0,
+   "trap": 1,
+   "trapType": "相似發音干擾",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "提出建議時，聽對方同意或拒絕。train 和 trained 聲音相近但無關。",
+   "hideOptions": true,
+   "audio": "audio/p2-015.mp3",
+   "audioVersion": "d75af8ec8c4e",
+   "duration": 12.88
+  },
+  {
+   "id": "p2-016",
+   "script": [
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "[[Would you mind closing the window?]]",
+     "speak": "Would you mind closing the window?",
+     "start": 0.0,
+     "end": 2.21
+    },
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "[[Not at all.]]",
+     "speak": "A. Not at all.",
+     "option": 0,
+     "start": 2.76,
+     "end": 5.04
+    },
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "{{Yes, it's a closed road.}}",
+     "speak": "B. Yes, it's a closed road.",
+     "option": 1,
+     "start": 5.59,
+     "end": 8.59
+    },
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "{{I don't mind the window seats.}}",
+     "speak": "C. I don't mind the window seats.",
+     "option": 2,
+     "start": 9.14,
+     "end": 12.43
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "Not at all.",
+    "Yes, it's a closed road.",
+    "I don't mind the window seats."
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "Would you mind 否定回答",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "Would you mind 問介不介意。Not at all 表示不介意，也就是願意幫忙。",
+   "hideOptions": true,
+   "audio": "audio/p2-016.mp3",
+   "audioVersion": "759fc27d7aa5",
+   "duration": 12.43
+  },
+  {
+   "id": "p2-017",
+   "script": [
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "[[Do you know where the spare keys are?]]",
+     "speak": "Do you know where the spare keys are?",
+     "start": 0.0,
+     "end": 1.94
+    },
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "[[Try asking the receptionist.]]",
+     "speak": "A. Try asking the receptionist.",
+     "option": 0,
+     "start": 2.49,
+     "end": 5.37
+    },
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "{{I've got some spare time.}}",
+     "speak": "B. I've got some spare time.",
+     "option": 1,
+     "start": 5.92,
+     "end": 8.76
+    },
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "{{Yes, I know her well.}}",
+     "speak": "C. Yes, I know her well.",
+     "option": 2,
+     "start": 9.31,
+     "end": 12.11
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "Try asking the receptionist.",
+    "I've got some spare time.",
+    "Yes, I know her well."
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "間接回答與重複單字",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "這句實際在問鑰匙位置。叫你問櫃台是有效的間接回答。",
+   "hideOptions": true,
+   "audio": "audio/p2-017.mp3",
+   "audioVersion": "92dd6b97602b",
+   "duration": 12.11
+  },
+  {
+   "id": "p2-018",
+   "script": [
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "[[The meeting starts at nine, right?]]",
+     "speak": "The meeting starts at nine, right?",
+     "start": 0.0,
+     "end": 3.14
+    },
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "{{Turn right after the elevator.}}",
+     "speak": "A. Turn right after the elevator.",
+     "option": 0,
+     "start": 3.69,
+     "end": 6.5
+    },
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "[[Actually, it was moved to ten.]]",
+     "speak": "B. Actually, it was moved to ten.",
+     "option": 1,
+     "start": 7.05,
+     "end": 10.2
+    },
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "{{I met him at the station.}}",
+     "speak": "C. I met him at the station.",
+     "option": 2,
+     "start": 10.75,
+     "end": 13.31
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "Turn right after the elevator.",
+    "Actually, it was moved to ten.",
+    "I met him at the station."
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "相似發音干擾",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "right 在句尾是確認。right 也被用來表示右轉，是同字不同意思的陷阱。",
+   "hideOptions": true,
+   "audio": "audio/p2-018.mp3",
+   "audioVersion": "0949757a966b",
+   "duration": 13.31
+  },
+  {
+   "id": "p2-019",
+   "script": [
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "[[Why don't we eat lunch at the new café?]]",
+     "speak": "Why don't we eat lunch at the new café?",
+     "start": 0.0,
+     "end": 3.14
+    },
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "[[Sounds great. I'll get my coat.]]",
+     "speak": "A. Sounds great. I'll get my coat.",
+     "option": 0,
+     "start": 3.69,
+     "end": 7.03
+    },
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "{{Two years ago, at the hotel.}}",
+     "speak": "B. Two years ago, at the hotel.",
+     "option": 1,
+     "start": 7.58,
+     "end": 10.32
+    },
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "{{Because the café opened recently.}}",
+     "speak": "C. Because the café opened recently.",
+     "option": 2,
+     "start": 10.87,
+     "end": 13.6
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "Sounds great. I'll get my coat.",
+    "Two years ago, at the hotel.",
+    "Because the café opened recently."
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "建議被誤當成 Why 問句",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "Why don't we 是在提建議，不是問原因。正確選項表示接受建議。",
+   "hideOptions": true,
+   "audio": "audio/p2-019.mp3",
+   "audioVersion": "76735da7ff35",
+   "duration": 13.6
+  },
+  {
+   "id": "p2-020",
+   "script": [
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "[[Who wrote this email about the budget?]]",
+     "speak": "Who wrote this email about the budget?",
+     "start": 0.0,
+     "end": 2.93
+    },
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "{{It's written in English.}}",
+     "speak": "A. It's written in English.",
+     "option": 0,
+     "start": 3.48,
+     "end": 5.57
+    },
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "[[I think it was Anna from finance.]]",
+     "speak": "B. I think it was Anna from finance.",
+     "option": 1,
+     "start": 6.12,
+     "end": 8.88
+    },
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "{{Yesterday evening.}}",
+     "speak": "C. Yesterday evening.",
+     "option": 2,
+     "start": 9.43,
+     "end": 11.51
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "It's written in English.",
+    "I think it was Anna from finance.",
+    "Yesterday evening."
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "答非所問（Who 問人物）",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "Who 問是誰。written 與 wrote 相關，但沒有說出人物。",
+   "hideOptions": true,
+   "audio": "audio/p2-020.mp3",
+   "audioVersion": "da0a9de9eb27",
+   "duration": 11.51
+  },
+  {
+   "id": "p2-021",
+   "script": [
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "[[When will the repaired elevator be working again?]]",
+     "speak": "When will the repaired elevator be working again?",
+     "start": 0.0,
+     "end": 2.83
+    },
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "[[The technician expects to finish by Friday.]]",
+     "speak": "A. The technician expects to finish by Friday.",
+     "option": 0,
+     "start": 3.38,
+     "end": 7.22
+    },
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "{{It works very well.}}",
+     "speak": "B. It works very well.",
+     "option": 1,
+     "start": 7.77,
+     "end": 10.44
+    },
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "{{Take the stairs to the second floor.}}",
+     "speak": "C. Take the stairs to the second floor.",
+     "option": 2,
+     "start": 10.99,
+     "end": 14.3
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "The technician expects to finish by Friday.",
+    "It works very well.",
+    "Take the stairs to the second floor."
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "答非所問（When 問時間）",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "When will 問未來時間，Friday 是時間。",
+   "hideOptions": true,
+   "audio": "audio/p2-021.mp3",
+   "audioVersion": "5c165dc3996c",
+   "duration": 14.3
+  },
+  {
+   "id": "p2-022",
+   "script": [
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "[[Did you call the supplier or the shipping company?]]",
+     "speak": "Did you call the supplier or the shipping company?",
+     "start": 0.0,
+     "end": 3.14
+    },
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "{{Yes, I called this morning.}}",
+     "speak": "A. Yes, I called this morning.",
+     "option": 0,
+     "start": 3.69,
+     "end": 6.81
+    },
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "{{The company ships internationally.}}",
+     "speak": "B. The company ships internationally.",
+     "option": 1,
+     "start": 7.36,
+     "end": 10.65
+    },
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "[[The shipping company. The supplier was closed.]]",
+     "speak": "C. The shipping company. The supplier was closed.",
+     "option": 2,
+     "start": 11.2,
+     "end": 16.15
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "Yes, I called this morning.",
+    "The company ships internationally.",
+    "The shipping company. The supplier was closed."
+   ],
+   "answer": 2,
+   "trap": 0,
+   "trapType": "選擇題誤用 Yes 回答",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "or 連接兩個選擇，答案應指出其中一個。",
+   "hideOptions": true,
+   "audio": "audio/p2-022.mp3",
+   "audioVersion": "10a828772df4",
+   "duration": 16.15
+  },
+  {
+   "id": "p2-023",
+   "script": [
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "[[Can I borrow your calculator for a moment?]]",
+     "speak": "Can I borrow your calculator for a moment?",
+     "start": 0.0,
+     "end": 2.9
+    },
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "[[Of course. It's on my desk.]]",
+     "speak": "A. Of course. It's on my desk.",
+     "option": 0,
+     "start": 3.45,
+     "end": 6.5
+    },
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "{{The moment I arrived, it rang.}}",
+     "speak": "B. The moment I arrived, it rang.",
+     "option": 1,
+     "start": 7.05,
+     "end": 9.67
+    },
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "{{I calculated the total twice.}}",
+     "speak": "C. I calculated the total twice.",
+     "option": 2,
+     "start": 10.22,
+     "end": 13.1
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "Of course. It's on my desk.",
+    "The moment I arrived, it rang.",
+    "I calculated the total twice."
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "請求句陷阱",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "Can I borrow 是請求借用，聽借或不借。calculated 是相似字。",
+   "hideOptions": true,
+   "audio": "audio/p2-023.mp3",
+   "audioVersion": "6aac659d3858",
+   "duration": 13.1
+  },
+  {
+   "id": "p2-024",
+   "script": [
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "[[Where should I put these extra chairs?]]",
+     "speak": "Where should I put these extra chairs?",
+     "start": 0.0,
+     "end": 2.4
+    },
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "[[Leave them in the storage room.]]",
+     "speak": "A. Leave them in the storage room.",
+     "option": 0,
+     "start": 2.95,
+     "end": 6.05
+    },
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "{{There are twelve extra chairs.}}",
+     "speak": "B. There are twelve extra chairs.",
+     "option": 1,
+     "start": 6.6,
+     "end": 9.96
+    },
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "{{After the event ends.}}",
+     "speak": "C. After the event ends.",
+     "option": 2,
+     "start": 10.51,
+     "end": 13.43
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "Leave them in the storage room.",
+    "There are twelve extra chairs.",
+    "After the event ends."
+   ],
+   "answer": 0,
+   "trap": 1,
+   "trapType": "答非所問（Where 問地點）",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "Where 找地點。數量和時間都不是位置。",
+   "hideOptions": true,
+   "audio": "audio/p2-024.mp3",
+   "audioVersion": "6d07ff27c874",
+   "duration": 13.43
+  },
+  {
+   "id": "p2-025",
+   "script": [
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "[[How was your trip to Canada?]]",
+     "speak": "How was your trip to Canada?",
+     "start": 0.0,
+     "end": 1.87
+    },
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "{{I flew there with my sister.}}",
+     "speak": "A. I flew there with my sister.",
+     "option": 0,
+     "start": 2.42,
+     "end": 5.01
+    },
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "{{Next summer, probably.}}",
+     "speak": "B. Next summer, probably.",
+     "option": 1,
+     "start": 5.56,
+     "end": 8.16
+    },
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "[[It was great, though a little cold.]]",
+     "speak": "C. It was great, though a little cold.",
+     "option": 2,
+     "start": 8.71,
+     "end": 12.02
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "I flew there with my sister.",
+    "Next summer, probably.",
+    "It was great, though a little cold."
+   ],
+   "answer": 2,
+   "trap": 0,
+   "trapType": "How 問感受",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "How was 問經驗或感受，great 是在描述感受。飛行方式回答的是 How did you go。",
+   "hideOptions": true,
+   "audio": "audio/p2-025.mp3",
+   "audioVersion": "c695c85cb7a5",
+   "duration": 12.02
+  },
+  {
+   "id": "p2-026",
+   "script": [
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "[[What time does the store close?]]",
+     "speak": "What time does the store close?",
+     "start": 0.0,
+     "end": 2.81
+    },
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "{{A store for office supplies.}}",
+     "speak": "A. A store for office supplies.",
+     "option": 0,
+     "start": 3.36,
+     "end": 6.26
+    },
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "[[At eight on weekdays.]]",
+     "speak": "B. At eight on weekdays.",
+     "option": 1,
+     "start": 6.81,
+     "end": 9.45
+    },
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "{{It's close to the bus stop.}}",
+     "speak": "C. It's close to the bus stop.",
+     "option": 2,
+     "start": 10.0,
+     "end": 12.74
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "A store for office supplies.",
+    "At eight on weekdays.",
+    "It's close to the bus stop."
+   ],
+   "answer": 1,
+   "trap": 2,
+   "trapType": "同字不同義陷阱",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "問打烊時間。close to 的 close 發音和意思都不同。",
+   "hideOptions": true,
+   "audio": "audio/p2-026.mp3",
+   "audioVersion": "ee770e2d8b4d",
+   "duration": 12.74
+  },
+  {
+   "id": "p2-027",
+   "script": [
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "[[You remembered to book the hotel, didn't you?]]",
+     "speak": "You remembered to book the hotel, didn't you?",
+     "start": 0.0,
+     "end": 3.46
+    },
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "{{The hotel book is on the shelf.}}",
+     "speak": "A. The hotel book is on the shelf.",
+     "option": 0,
+     "start": 4.01,
+     "end": 6.74
+    },
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "{{No, the hotel is very expensive.}}",
+     "speak": "B. No, the hotel is very expensive.",
+     "option": 1,
+     "start": 7.29,
+     "end": 10.63
+    },
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "[[Yes, I made the reservation last week.]]",
+     "speak": "C. Yes, I made the reservation last week.",
+     "option": 2,
+     "start": 11.18,
+     "end": 14.68
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "The hotel book is on the shelf.",
+    "No, the hotel is very expensive.",
+    "Yes, I made the reservation last week."
+   ],
+   "answer": 2,
+   "trap": 0,
+   "trapType": "附加問句",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "附加問句在確認是否訂了飯店。reservation 是 book 的同義說法。",
+   "hideOptions": true,
+   "audio": "audio/p2-027.mp3",
+   "audioVersion": "201934576a58",
+   "duration": 14.68
+  },
+  {
+   "id": "p2-028",
+   "script": [
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "[[Whose laptop is this on the table?]]",
+     "speak": "Whose laptop is this on the table?",
+     "start": 0.0,
+     "end": 2.78
+    },
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "{{It's a very fast laptop.}}",
+     "speak": "A. It's a very fast laptop.",
+     "option": 0,
+     "start": 3.33,
+     "end": 5.57
+    },
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "[[I believe it belongs to Kevin.]]",
+     "speak": "B. I believe it belongs to Kevin.",
+     "option": 1,
+     "start": 6.12,
+     "end": 8.56
+    },
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "{{On the table near the door.}}",
+     "speak": "C. On the table near the door.",
+     "option": 2,
+     "start": 9.11,
+     "end": 11.37
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "It's a very fast laptop.",
+    "I believe it belongs to Kevin.",
+    "On the table near the door."
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "答非所問（Whose 問所有者）",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "Whose 問東西屬於誰。",
+   "hideOptions": true,
+   "audio": "audio/p2-028.mp3",
+   "audioVersion": "aaff119a3794",
+   "duration": 11.37
+  },
+  {
+   "id": "p2-029",
+   "script": [
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "[[Which bus goes to the exhibition center?]]",
+     "speak": "Which bus goes to the exhibition center?",
+     "start": 0.0,
+     "end": 2.42
+    },
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "{{I went there last week.}}",
+     "speak": "A. I went there last week.",
+     "option": 0,
+     "start": 2.97,
+     "end": 5.59
+    },
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "[[Number twelve, across the street.]]",
+     "speak": "B. Number twelve, across the street.",
+     "option": 1,
+     "start": 6.14,
+     "end": 9.43
+    },
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "{{The exhibition was busy.}}",
+     "speak": "C. The exhibition was busy.",
+     "option": 2,
+     "start": 9.98,
+     "end": 12.74
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "I went there last week.",
+    "Number twelve, across the street.",
+    "The exhibition was busy."
+   ],
+   "answer": 1,
+   "trap": 2,
+   "trapType": "相似發音干擾",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "Which bus 問哪一路公車。bus 和 busy 開頭相似，但 busy 無關。",
+   "hideOptions": true,
+   "audio": "audio/p2-029.mp3",
+   "audioVersion": "2a3f6f546b6b",
+   "duration": 12.74
+  },
+  {
+   "id": "p2-030",
+   "script": [
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "[[Shall I print another copy of the contract?]]",
+     "speak": "Shall I print another copy of the contract?",
+     "start": 0.0,
+     "end": 3.07
+    },
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "[[No need. We already have enough.]]",
+     "speak": "A. No need. We already have enough.",
+     "option": 0,
+     "start": 3.62,
+     "end": 7.99
+    },
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "{{The contract was signed in blue ink.}}",
+     "speak": "B. The contract was signed in blue ink.",
+     "option": 1,
+     "start": 8.54,
+     "end": 12.07
+    },
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "{{I signed the contract.}}",
+     "speak": "C. I signed the contract.",
+     "option": 2,
+     "start": 12.62,
+     "end": 15.4
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "No need. We already have enough.",
+    "The contract was signed in blue ink.",
+    "I signed the contract."
+   ],
+   "answer": 0,
+   "trap": 1,
+   "trapType": "建議與提議",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "Shall I 是主動提議幫忙，回答需表示需要或不需要。",
+   "hideOptions": true,
+   "audio": "audio/p2-030.mp3",
+   "audioVersion": "12f55d15a726",
+   "duration": 15.4
+  },
+  {
+   "id": "p2-031",
+   "script": [
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "[[Why didn't Kevin attend the orientation?]]",
+     "speak": "Why didn't Kevin attend the orientation?",
+     "start": 0.0,
+     "end": 2.95
+    },
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "{{In the orientation hall.}}",
+     "speak": "A. In the orientation hall.",
+     "option": 0,
+     "start": 3.5,
+     "end": 5.85
+    },
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "[[He had to visit a customer.]]",
+     "speak": "B. He had to visit a customer.",
+     "option": 1,
+     "start": 6.4,
+     "end": 8.83
+    },
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "{{He attended a webinar yesterday.}}",
+     "speak": "C. He attended a webinar yesterday.",
+     "option": 2,
+     "start": 9.38,
+     "end": 12.31
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "In the orientation hall.",
+    "He had to visit a customer.",
+    "He attended a webinar yesterday."
+   ],
+   "answer": 1,
+   "trap": 2,
+   "trapType": "答非所問（Why 問原因）",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "Why 找原因。重複 attended 或 orientation 不代表回答了原因。",
+   "hideOptions": true,
+   "audio": "audio/p2-031.mp3",
+   "audioVersion": "67a063c353a5",
+   "duration": 12.31
+  },
+  {
+   "id": "p2-032",
+   "script": [
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "[[Is there any milk left in the break room?]]",
+     "speak": "Is there any milk left in the break room?",
+     "start": 0.0,
+     "end": 2.52
+    },
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "[[Let me check the refrigerator.]]",
+     "speak": "A. Let me check the refrigerator.",
+     "option": 0,
+     "start": 3.07,
+     "end": 6.09
+    },
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "{{I left the room at five.}}",
+     "speak": "B. I left the room at five.",
+     "option": 1,
+     "start": 6.64,
+     "end": 9.64
+    },
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "{{Turn left at the corner.}}",
+     "speak": "C. Turn left at the corner.",
+     "option": 2,
+     "start": 10.19,
+     "end": 12.98
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "Let me check the refrigerator.",
+    "I left the room at five.",
+    "Turn left at the corner."
+   ],
+   "answer": 0,
+   "trap": 1,
+   "trapType": "同字不同義陷阱",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "left 在這裡是剩下。另外兩個選項把 left 當成離開或左邊。",
+   "hideOptions": true,
+   "audio": "audio/p2-032.mp3",
+   "audioVersion": "c6cf3961251b",
+   "duration": 12.98
+  },
+  {
+   "id": "p2-033",
+   "script": [
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "[[How much does shipping this package cost?]]",
+     "speak": "How much does shipping this package cost?",
+     "start": 0.0,
+     "end": 2.47
+    },
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "{{The package is on the counter.}}",
+     "speak": "A. The package is on the counter.",
+     "option": 0,
+     "start": 3.02,
+     "end": 5.66
+    },
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "{{It weighs fifteen kilograms.}}",
+     "speak": "B. It weighs fifteen kilograms.",
+     "option": 1,
+     "start": 6.21,
+     "end": 9.21
+    },
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "[[Fifteen dollars for standard delivery.]]",
+     "speak": "C. Fifteen dollars for standard delivery.",
+     "option": 2,
+     "start": 9.76,
+     "end": 13.07
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "The package is on the counter.",
+    "It weighs fifteen kilograms.",
+    "Fifteen dollars for standard delivery."
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "數字類型混淆",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "How much 問價錢，要找金額。公斤數是重量。",
+   "hideOptions": true,
+   "audio": "audio/p2-033.mp3",
+   "audioVersion": "d0ccbbc6362f",
+   "duration": 13.07
+  },
+  {
+   "id": "p2-034",
+   "script": [
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "[[When did you last speak with the director?]]",
+     "speak": "When did you last speak with the director?",
+     "start": 0.0,
+     "end": 3.1
+    },
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "[[During Monday's meeting.]]",
+     "speak": "A. During Monday's meeting.",
+     "option": 0,
+     "start": 3.65,
+     "end": 6.17
+    },
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "{{He's in his office now.}}",
+     "speak": "B. He's in his office now.",
+     "option": 1,
+     "start": 6.72,
+     "end": 9.28
+    },
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "{{Yes, I speak English.}}",
+     "speak": "C. Yes, I speak English.",
+     "option": 2,
+     "start": 9.83,
+     "end": 12.88
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "During Monday's meeting.",
+    "He's in his office now.",
+    "Yes, I speak English."
+   ],
+   "answer": 0,
+   "trap": 1,
+   "trapType": "答非所問（When 問時間）",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "過去式 When did 要找過去的時間。now 是現在。",
+   "hideOptions": true,
+   "audio": "audio/p2-034.mp3",
+   "audioVersion": "fbc9fd21c905",
+   "duration": 12.88
+  },
+  {
+   "id": "p2-035",
+   "script": [
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "[[Would you prefer to sit here or by the window?]]",
+     "speak": "Would you prefer to sit here or by the window?",
+     "start": 0.0,
+     "end": 3.48
+    },
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "{{Yes, I prefer it.}}",
+     "speak": "A. Yes, I prefer it.",
+     "option": 0,
+     "start": 4.03,
+     "end": 6.62
+    },
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "[[By the window would be nice.]]",
+     "speak": "B. By the window would be nice.",
+     "option": 1,
+     "start": 7.17,
+     "end": 9.62
+    },
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "{{I sat here yesterday.}}",
+     "speak": "C. I sat here yesterday.",
+     "option": 2,
+     "start": 10.17,
+     "end": 12.4
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "Yes, I prefer it.",
+    "By the window would be nice.",
+    "I sat here yesterday."
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "選擇題誤用 Yes 回答",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "prefer A or B 是選擇題，直接選一個位置。",
+   "hideOptions": true,
+   "audio": "audio/p2-035.mp3",
+   "audioVersion": "24fe45e2959a",
+   "duration": 12.4
+  },
+  {
+   "id": "p2-036",
+   "script": [
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "[[Did anyone see my blue folder?]]",
+     "speak": "Did anyone see my blue folder?",
+     "start": 0.0,
+     "end": 2.74
+    },
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "{{The folder is missing a label.}}",
+     "speak": "A. The folder is missing a label.",
+     "option": 0,
+     "start": 3.29,
+     "end": 6.0
+    },
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "{{No, I don't like blue.}}",
+     "speak": "B. No, I don't like blue.",
+     "option": 1,
+     "start": 6.55,
+     "end": 9.07
+    },
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "[[I saw something blue near the copier.]]",
+     "speak": "C. I saw something blue near the copier.",
+     "option": 2,
+     "start": 9.62,
+     "end": 12.45
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "The folder is missing a label.",
+    "No, I don't like blue.",
+    "I saw something blue near the copier."
+   ],
+   "answer": 2,
+   "trap": 0,
+   "trapType": "重複單字陷阱",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "問題在找資料夾。提到在影印機旁看到藍色物品是有用的回答。",
+   "hideOptions": true,
+   "audio": "audio/p2-036.mp3",
+   "audioVersion": "1ad4f88e8c32",
+   "duration": 12.45
+  },
+  {
+   "id": "p2-037",
+   "script": [
+    {
+     "voice": "en-US-AndrewNeural",
+     "text": "[[What's the weather like for the outdoor event?]]",
+     "speak": "What's the weather like for the outdoor event?",
+     "start": 0.0,
+     "end": 2.3
+    },
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "[[They say it will rain this afternoon.]]",
+     "speak": "A. They say it will rain this afternoon.",
+     "option": 0,
+     "start": 2.85,
+     "end": 6.14
+    },
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "{{We're having it in the garden.}}",
+     "speak": "B. We're having it in the garden.",
+     "option": 1,
+     "start": 6.69,
+     "end": 9.52
+    },
+    {
+     "voice": "en-GB-HollieNeural",
+     "text": "{{Like the one we had before.}}",
+     "speak": "C. Like the one we had before.",
+     "option": 2,
+     "start": 10.07,
+     "end": 13.05
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "They say it will rain this afternoon.",
+    "We're having it in the garden.",
+    "Like the one we had before."
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "片語誤解",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "What is the weather like 問天氣。like 不是喜歡或相似。",
+   "hideOptions": true,
+   "audio": "audio/p2-037.mp3",
+   "audioVersion": "9814869b55a9",
+   "duration": 13.05
+  },
+  {
+   "id": "p2-038",
+   "script": [
+    {
+     "voice": "en-GB-OliverNeural",
+     "text": "[[Have you decided where to hold the company dinner?]]",
+     "speak": "Have you decided where to hold the company dinner?",
+     "start": 0.0,
+     "end": 3.19
+    },
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "{{The dinner was delicious.}}",
+     "speak": "A. The dinner was delicious.",
+     "option": 0,
+     "start": 3.74,
+     "end": 6.5
+    },
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "{{I decided to go home early.}}",
+     "speak": "B. I decided to go home early.",
+     "option": 1,
+     "start": 7.05,
+     "end": 10.53
+    },
+    {
+     "voice": "en-AU-NatashaNeural",
+     "text": "[[We're choosing between two restaurants.]]",
+     "speak": "C. We're choosing between two restaurants.",
+     "option": 2,
+     "start": 11.08,
+     "end": 14.97
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "The dinner was delicious.",
+    "I decided to go home early.",
+    "We're choosing between two restaurants."
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "嵌套問句",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "句子表面是 Have you decided，核心是在問 where，地點。",
+   "hideOptions": true,
+   "audio": "audio/p2-038.mp3",
+   "audioVersion": "f34b99b243d8",
+   "duration": 14.97
+  },
+  {
+   "id": "p2-039",
+   "script": [
+    {
+     "voice": "en-CA-LiamNeural",
+     "text": "[[Could the supplier deliver the parts earlier?]]",
+     "speak": "Could the supplier deliver the parts earlier?",
+     "start": 0.0,
+     "end": 2.9
+    },
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "{{The parts are quite small.}}",
+     "speak": "A. The parts are quite small.",
+     "option": 0,
+     "start": 3.45,
+     "end": 5.85
+    },
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "{{He supplied us with labels.}}",
+     "speak": "B. He supplied us with labels.",
+     "option": 1,
+     "start": 6.4,
+     "end": 8.9
+    },
+    {
+     "voice": "en-US-EmmaNeural",
+     "text": "[[I'll call and ask them.]]",
+     "speak": "C. I'll call and ask them.",
+     "option": 2,
+     "start": 9.45,
+     "end": 11.78
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "The parts are quite small.",
+    "He supplied us with labels.",
+    "I'll call and ask them."
+   ],
+   "answer": 2,
+   "trap": 0,
+   "trapType": "請求句陷阱與相似字",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "Could 提出請求，回答是否能協助。supplied 只是相似字。",
+   "hideOptions": true,
+   "audio": "audio/p2-039.mp3",
+   "audioVersion": "39ab98a3855d",
+   "duration": 11.78
+  },
+  {
+   "id": "p2-040",
+   "script": [
+    {
+     "voice": "en-AU-WilliamMultilingualNeural",
+     "text": "[[Why is everyone waiting outside?]]",
+     "speak": "Why is everyone waiting outside?",
+     "start": 0.0,
+     "end": 2.59
+    },
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "[[The building alarm went off.]]",
+     "speak": "A. The building alarm went off.",
+     "option": 0,
+     "start": 3.14,
+     "end": 6.0
+    },
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "{{Since half past eight.}}",
+     "speak": "B. Since half past eight.",
+     "option": 1,
+     "start": 6.55,
+     "end": 9.43
+    },
+    {
+     "voice": "en-CA-ClaraNeural",
+     "text": "{{Outside the main entrance.}}",
+     "speak": "C. Outside the main entrance.",
+     "option": 2,
+     "start": 9.98,
+     "end": 13.1
+    }
+   ],
+   "question": "選出最適合的回答",
+   "options": [
+    "The building alarm went off.",
+    "Since half past eight.",
+    "Outside the main entrance."
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "重複單字與問句類型",
+   "technique": "先抓疑問詞或句型，再比較回答是否切題",
+   "explain": "Why 問原因。重複 outside 回答了地點，而不是原因。",
+   "hideOptions": true,
+   "audio": "audio/p2-040.mp3",
+   "audioVersion": "2c840bbca480",
+   "duration": 13.1
+  }
+ ]
+}

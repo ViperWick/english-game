@@ -1,0 +1,3005 @@
+{
+ "module": "vocab",
+ "items": [
+  {
+   "id": "vo-001",
+   "word": "negotiate",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[negotiate]]",
+   "example": "negotiate a contract",
+   "options": [
+    "協商；談判",
+    "贊助",
+    "刊登廣告",
+    "利潤"
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "negotiate = 協商；談判。常見搭配：negotiate a contract。其他選項：advertise = 刊登廣告；profit = 利潤；sponsor = 贊助。"
+  },
+  {
+   "id": "vo-002",
+   "word": "revenue",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[revenue]]",
+   "example": "annual revenue",
+   "options": [
+    "債務",
+    "推出；上市",
+    "營收",
+    "估計"
+   ],
+   "answer": 2,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "revenue = 營收。常見搭配：annual revenue。其他選項：estimate = 估計；debt = 債務；launch = 推出；上市。"
+  },
+  {
+   "id": "vo-003",
+   "word": "profit",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[profit]]",
+   "example": "make a profit",
+   "options": [
+    "投標；出價",
+    "合約",
+    "利潤",
+    "投資"
+   ],
+   "answer": 2,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "profit = 利潤。常見搭配：make a profit。其他選項：invest = 投資；bid = 投標；出價；contract = 合約。"
+  },
+  {
+   "id": "vo-004",
+   "word": "expense",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[expense]]",
+   "example": "travel expenses",
+   "options": [
+    "交易",
+    "支出；費用",
+    "推出；上市",
+    "預算"
+   ],
+   "answer": 1,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "expense = 支出；費用。常見搭配：travel expenses。其他選項：launch = 推出；上市；budget = 預算；transaction = 交易。"
+  },
+  {
+   "id": "vo-005",
+   "word": "budget",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[budget]]",
+   "example": "stay within the budget",
+   "options": [
+    "刊登廣告",
+    "預算",
+    "投資",
+    "續約；更新"
+   ],
+   "answer": 1,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "budget = 預算。常見搭配：stay within the budget。其他選項：invest = 投資；advertise = 刊登廣告；renew = 續約；更新。"
+  },
+  {
+   "id": "vo-006",
+   "word": "invoice",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[invoice]]",
+   "example": "pay an invoice",
+   "options": [
+    "合約",
+    "發票；請款單",
+    "折扣",
+    "營收"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "invoice = 發票；請款單。常見搭配：pay an invoice。其他選項：contract = 合約；revenue = 營收；discount = 折扣。"
+  },
+  {
+   "id": "vo-007",
+   "word": "receipt",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[receipt]]",
+   "example": "keep the receipt",
+   "options": [
+    "收據",
+    "刊登廣告",
+    "營收",
+    "報價"
+   ],
+   "answer": 0,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "receipt = 收據。常見搭配：keep the receipt。其他選項：quote = 報價；revenue = 營收；advertise = 刊登廣告。"
+  },
+  {
+   "id": "vo-008",
+   "word": "refund",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[refund]]",
+   "example": "request a refund",
+   "options": [
+    "需求",
+    "估計",
+    "退款",
+    "競爭對手"
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "refund = 退款。常見搭配：request a refund。其他選項：estimate = 估計；demand = 需求；competitor = 競爭對手。"
+  },
+  {
+   "id": "vo-009",
+   "word": "discount",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[discount]]",
+   "example": "offer a discount",
+   "options": [
+    "發票；請款單",
+    "折扣",
+    "協商；談判",
+    "投資"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "discount = 折扣。常見搭配：offer a discount。其他選項：invoice = 發票；請款單；negotiate = 協商；談判；invest = 投資。"
+  },
+  {
+   "id": "vo-010",
+   "word": "purchase",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[purchase]]",
+   "example": "purchase new equipment",
+   "options": [
+    "購買",
+    "債務",
+    "批發",
+    "報價"
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "purchase = 購買。常見搭配：purchase new equipment。其他選項：wholesale = 批發；debt = 債務；quote = 報價。"
+  },
+  {
+   "id": "vo-011",
+   "word": "customer",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[customer]]",
+   "example": "a loyal customer",
+   "options": [
+    "顧客",
+    "協商；談判",
+    "合約",
+    "折扣"
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "customer = 顧客。常見搭配：a loyal customer。其他選項：contract = 合約；discount = 折扣；negotiate = 協商；談判。"
+  },
+  {
+   "id": "vo-012",
+   "word": "competitor",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[competitor]]",
+   "example": "a major competitor",
+   "options": [
+    "發票；請款單",
+    "顧客",
+    "競爭對手",
+    "預算"
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "competitor = 競爭對手。常見搭配：a major competitor。其他選項：customer = 顧客；invoice = 發票；請款單；budget = 預算。"
+  },
+  {
+   "id": "vo-013",
+   "word": "contract",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[contract]]",
+   "example": "sign a contract",
+   "options": [
+    "投資",
+    "續約；更新",
+    "贊助",
+    "合約"
+   ],
+   "answer": 3,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "contract = 合約。常見搭配：sign a contract。其他選項：renew = 續約；更新；invest = 投資；sponsor = 贊助。"
+  },
+  {
+   "id": "vo-014",
+   "word": "merge",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[merge]]",
+   "example": "merge two companies",
+   "options": [
+    "估計",
+    "退款",
+    "合併",
+    "協商；談判"
+   ],
+   "answer": 2,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "merge = 合併。常見搭配：merge two companies。其他選項：estimate = 估計；negotiate = 協商；談判；refund = 退款。"
+  },
+  {
+   "id": "vo-015",
+   "word": "launch",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[launch]]",
+   "example": "launch a new product",
+   "options": [
+    "購買",
+    "支出；費用",
+    "贊助",
+    "推出；上市"
+   ],
+   "answer": 3,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "launch = 推出；上市。常見搭配：launch a new product。其他選項：expense = 支出；費用；sponsor = 贊助；purchase = 購買。"
+  },
+  {
+   "id": "vo-016",
+   "word": "demand",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[demand]]",
+   "example": "increase in demand",
+   "options": [
+    "交易",
+    "競爭對手",
+    "需求",
+    "合約"
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "demand = 需求。常見搭配：increase in demand。其他選項：competitor = 競爭對手；transaction = 交易；contract = 合約。"
+  },
+  {
+   "id": "vo-017",
+   "word": "invest",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[invest]]",
+   "example": "invest in technology",
+   "options": [
+    "合併",
+    "需求",
+    "利潤率",
+    "投資"
+   ],
+   "answer": 3,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "invest = 投資。常見搭配：invest in technology。其他選項：demand = 需求；profit margin = 利潤率；merge = 合併。"
+  },
+  {
+   "id": "vo-018",
+   "word": "estimate",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[estimate]]",
+   "example": "estimate the cost",
+   "options": [
+    "合約",
+    "估計",
+    "利潤率",
+    "贊助"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "estimate = 估計。常見搭配：estimate the cost。其他選項：contract = 合約；profit margin = 利潤率；sponsor = 贊助。"
+  },
+  {
+   "id": "vo-019",
+   "word": "bid",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[bid]]",
+   "example": "submit a bid",
+   "options": [
+    "營收",
+    "顧客",
+    "收據",
+    "投標；出價"
+   ],
+   "answer": 3,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "bid = 投標；出價。常見搭配：submit a bid。其他選項：revenue = 營收；customer = 顧客；receipt = 收據。"
+  },
+  {
+   "id": "vo-020",
+   "word": "asset",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[asset]]",
+   "example": "company assets",
+   "options": [
+    "支出；費用",
+    "資產",
+    "推出；上市",
+    "協商；談判"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "asset = 資產。常見搭配：company assets。其他選項：expense = 支出；費用；negotiate = 協商；談判；launch = 推出；上市。"
+  },
+  {
+   "id": "vo-021",
+   "word": "debt",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[debt]]",
+   "example": "pay off debt",
+   "options": [
+    "投標；出價",
+    "債務",
+    "投資",
+    "發票；請款單"
+   ],
+   "answer": 1,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "debt = 債務。常見搭配：pay off debt。其他選項：invest = 投資；invoice = 發票；請款單；bid = 投標；出價。"
+  },
+  {
+   "id": "vo-022",
+   "word": "profit margin",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[profit margin]]",
+   "example": "a high profit margin",
+   "options": [
+    "合併",
+    "資產",
+    "利潤率",
+    "預算"
+   ],
+   "answer": 2,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "profit margin = 利潤率。常見搭配：a high profit margin。其他選項：budget = 預算；merge = 合併；asset = 資產。"
+  },
+  {
+   "id": "vo-023",
+   "word": "wholesale",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[wholesale]]",
+   "example": "wholesale prices",
+   "options": [
+    "推出；上市",
+    "零售",
+    "批發",
+    "需求"
+   ],
+   "answer": 2,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "wholesale = 批發。常見搭配：wholesale prices。其他選項：demand = 需求；retail = 零售；launch = 推出；上市。"
+  },
+  {
+   "id": "vo-024",
+   "word": "retail",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[retail]]",
+   "example": "a retail store",
+   "options": [
+    "需求",
+    "零售",
+    "協商；談判",
+    "刊登廣告"
+   ],
+   "answer": 1,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "retail = 零售。常見搭配：a retail store。其他選項：advertise = 刊登廣告；negotiate = 協商；談判；demand = 需求。"
+  },
+  {
+   "id": "vo-025",
+   "word": "transaction",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[transaction]]",
+   "example": "a credit card transaction",
+   "options": [
+    "競爭對手",
+    "營收",
+    "收據",
+    "交易"
+   ],
+   "answer": 3,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "transaction = 交易。常見搭配：a credit card transaction。其他選項：receipt = 收據；revenue = 營收；competitor = 競爭對手。"
+  },
+  {
+   "id": "vo-026",
+   "word": "sponsor",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[sponsor]]",
+   "example": "sponsor an event",
+   "options": [
+    "折扣",
+    "協商；談判",
+    "贊助",
+    "需求"
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "sponsor = 贊助。常見搭配：sponsor an event。其他選項：negotiate = 協商；談判；demand = 需求；discount = 折扣。"
+  },
+  {
+   "id": "vo-027",
+   "word": "advertise",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[advertise]]",
+   "example": "advertise a service",
+   "options": [
+    "刊登廣告",
+    "利潤",
+    "協商；談判",
+    "支出；費用"
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "advertise = 刊登廣告。常見搭配：advertise a service。其他選項：negotiate = 協商；談判；expense = 支出；費用；profit = 利潤。"
+  },
+  {
+   "id": "vo-028",
+   "word": "consumer",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[consumer]]",
+   "example": "consumer behavior",
+   "options": [
+    "合約",
+    "推出；上市",
+    "消費者",
+    "資產"
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "consumer = 消費者。常見搭配：consumer behavior。其他選項：launch = 推出；上市；asset = 資產；contract = 合約。"
+  },
+  {
+   "id": "vo-029",
+   "word": "quote",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[quote]]",
+   "example": "ask for a price quote",
+   "options": [
+    "購買",
+    "資產",
+    "批發",
+    "報價"
+   ],
+   "answer": 3,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "quote = 報價。常見搭配：ask for a price quote。其他選項：asset = 資產；purchase = 購買；wholesale = 批發。"
+  },
+  {
+   "id": "vo-030",
+   "word": "renew",
+   "category": "商業",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[renew]]",
+   "example": "renew a subscription",
+   "options": [
+    "營收",
+    "合併",
+    "交易",
+    "續約；更新"
+   ],
+   "answer": 3,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "renew = 續約；更新。常見搭配：renew a subscription。其他選項：revenue = 營收；merge = 合併；transaction = 交易。"
+  },
+  {
+   "id": "vo-031",
+   "word": "submit",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[submit]]",
+   "example": "submit an application",
+   "options": [
+    "附加（檔案）",
+    "指派",
+    "維持；維護",
+    "提交"
+   ],
+   "answer": 3,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "submit = 提交。常見搭配：submit an application。其他選項：maintain = 維持；維護；attach = 附加（檔案）；assign = 指派。"
+  },
+  {
+   "id": "vo-032",
+   "word": "approve",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[approve]]",
+   "example": "approve a request",
+   "options": [
+    "指派",
+    "分發",
+    "批准",
+    "招募"
+   ],
+   "answer": 2,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "approve = 批准。常見搭配：approve a request。其他選項：recruit = 招募；distribute = 分發；assign = 指派。"
+  },
+  {
+   "id": "vo-033",
+   "word": "postpone",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[postpone]]",
+   "example": "postpone the meeting",
+   "options": [
+    "延期",
+    "組織；整理",
+    "分發",
+    "截止期限"
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "postpone = 延期。常見搭配：postpone the meeting。其他選項：distribute = 分發；deadline = 截止期限；organize = 組織；整理。"
+  },
+  {
+   "id": "vo-034",
+   "word": "cancel",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[cancel]]",
+   "example": "cancel an appointment",
+   "options": [
+    "分發",
+    "取消",
+    "永久的；固定的",
+    "批准"
+   ],
+   "answer": 1,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "cancel = 取消。常見搭配：cancel an appointment。其他選項：permanent = 永久的；固定的；approve = 批准；distribute = 分發。"
+  },
+  {
+   "id": "vo-035",
+   "word": "confirm",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[confirm]]",
+   "example": "confirm the reservation",
+   "options": [
+    "分發",
+    "有空的；可用的",
+    "確認",
+    "可選擇的"
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "confirm = 確認。常見搭配：confirm the reservation。其他選項：available = 有空的；可用的；distribute = 分發；optional = 可選擇的。"
+  },
+  {
+   "id": "vo-036",
+   "word": "attend",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[attend]]",
+   "example": "attend a conference",
+   "options": [
+    "辭職",
+    "維持；維護",
+    "出席",
+    "組織；整理"
+   ],
+   "answer": 2,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "attend = 出席。常見搭配：attend a conference。其他選項：resign = 辭職；maintain = 維持；維護；organize = 組織；整理。"
+  },
+  {
+   "id": "vo-037",
+   "word": "schedule",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[schedule]]",
+   "example": "check the schedule",
+   "options": [
+    "退休",
+    "更新",
+    "延期",
+    "行程；安排"
+   ],
+   "answer": 3,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "schedule = 行程；安排。常見搭配：check the schedule。其他選項：postpone = 延期；retire = 退休；update = 更新。"
+  },
+  {
+   "id": "vo-038",
+   "word": "deadline",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[deadline]]",
+   "example": "meet a deadline",
+   "options": [
+    "延期",
+    "會議紀錄",
+    "取消",
+    "截止期限"
+   ],
+   "answer": 3,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "deadline = 截止期限。常見搭配：meet a deadline。其他選項：cancel = 取消；postpone = 延期；minutes = 會議紀錄。"
+  },
+  {
+   "id": "vo-039",
+   "word": "agenda",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[agenda]]",
+   "example": "meeting agenda",
+   "options": [
+    "議程",
+    "行程；安排",
+    "更新",
+    "出席"
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "agenda = 議程。常見搭配：meeting agenda。其他選項：update = 更新；attend = 出席；schedule = 行程；安排。"
+  },
+  {
+   "id": "vo-040",
+   "word": "minutes",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[minutes]]",
+   "example": "take minutes at the meeting",
+   "options": [
+    "主管",
+    "會議紀錄",
+    "出席",
+    "附加（檔案）"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "minutes = 會議紀錄。常見搭配：take minutes at the meeting。其他選項：supervisor = 主管；attend = 出席；attach = 附加（檔案）。"
+  },
+  {
+   "id": "vo-041",
+   "word": "supervisor",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[supervisor]]",
+   "example": "report to a supervisor",
+   "options": [
+    "退休",
+    "招募",
+    "主管",
+    "出席"
+   ],
+   "answer": 2,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "supervisor = 主管。常見搭配：report to a supervisor。其他選項：retire = 退休；attend = 出席；recruit = 招募。"
+  },
+  {
+   "id": "vo-042",
+   "word": "colleague",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[colleague]]",
+   "example": "help a colleague",
+   "options": [
+    "申請人",
+    "確認",
+    "同事",
+    "截止期限"
+   ],
+   "answer": 2,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "colleague = 同事。常見搭配：help a colleague。其他選項：deadline = 截止期限；confirm = 確認；applicant = 申請人。"
+  },
+  {
+   "id": "vo-043",
+   "word": "applicant",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[applicant]]",
+   "example": "interview an applicant",
+   "options": [
+    "主管",
+    "附加（檔案）",
+    "申請人",
+    "同事"
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "applicant = 申請人。常見搭配：interview an applicant。其他選項：attach = 附加（檔案）；colleague = 同事；supervisor = 主管。"
+  },
+  {
+   "id": "vo-044",
+   "word": "recruit",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[recruit]]",
+   "example": "recruit new staff",
+   "options": [
+    "招募",
+    "暫時的",
+    "截止期限",
+    "同事"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "recruit = 招募。常見搭配：recruit new staff。其他選項：temporary = 暫時的；deadline = 截止期限；colleague = 同事。"
+  },
+  {
+   "id": "vo-045",
+   "word": "resign",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[resign]]",
+   "example": "resign from a job",
+   "options": [
+    "更新",
+    "永久的；固定的",
+    "可選擇的",
+    "辭職"
+   ],
+   "answer": 3,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "resign = 辭職。常見搭配：resign from a job。其他選項：optional = 可選擇的；update = 更新；permanent = 永久的；固定的。"
+  },
+  {
+   "id": "vo-046",
+   "word": "retire",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[retire]]",
+   "example": "retire next year",
+   "options": [
+    "通知",
+    "退休",
+    "暫時的",
+    "辭職"
+   ],
+   "answer": 1,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "retire = 退休。常見搭配：retire next year。其他選項：resign = 辭職；notify = 通知；temporary = 暫時的。"
+  },
+  {
+   "id": "vo-047",
+   "word": "promote",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[promote]]",
+   "example": "promote an employee",
+   "options": [
+    "議程",
+    "申請人",
+    "晉升；促銷",
+    "延期"
+   ],
+   "answer": 2,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "promote = 晉升；促銷。常見搭配：promote an employee。其他選項：postpone = 延期；agenda = 議程；applicant = 申請人。"
+  },
+  {
+   "id": "vo-048",
+   "word": "evaluate",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[evaluate]]",
+   "example": "evaluate performance",
+   "options": [
+    "出席",
+    "評估",
+    "行程；安排",
+    "議程"
+   ],
+   "answer": 1,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "evaluate = 評估。常見搭配：evaluate performance。其他選項：agenda = 議程；attend = 出席；schedule = 行程；安排。"
+  },
+  {
+   "id": "vo-049",
+   "word": "assign",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[assign]]",
+   "example": "assign a task",
+   "options": [
+    "附加（檔案）",
+    "辭職",
+    "更新",
+    "指派"
+   ],
+   "answer": 3,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "assign = 指派。常見搭配：assign a task。其他選項：update = 更新；attach = 附加（檔案）；resign = 辭職。"
+  },
+  {
+   "id": "vo-050",
+   "word": "attach",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[attach]]",
+   "example": "attach a file",
+   "options": [
+    "通知",
+    "主管",
+    "附加（檔案）",
+    "可選擇的"
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "attach = 附加（檔案）。常見搭配：attach a file。其他選項：supervisor = 主管；optional = 可選擇的；notify = 通知。"
+  },
+  {
+   "id": "vo-051",
+   "word": "notify",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[notify]]",
+   "example": "notify all employees",
+   "options": [
+    "更新",
+    "通知",
+    "取消",
+    "批准"
+   ],
+   "answer": 1,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "notify = 通知。常見搭配：notify all employees。其他選項：approve = 批准；update = 更新；cancel = 取消。"
+  },
+  {
+   "id": "vo-052",
+   "word": "distribute",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[distribute]]",
+   "example": "distribute documents",
+   "options": [
+    "通知",
+    "暫時的",
+    "確認",
+    "分發"
+   ],
+   "answer": 3,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "distribute = 分發。常見搭配：distribute documents。其他選項：confirm = 確認；notify = 通知；temporary = 暫時的。"
+  },
+  {
+   "id": "vo-053",
+   "word": "update",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[update]]",
+   "example": "update the database",
+   "options": [
+    "同事",
+    "更新",
+    "分發",
+    "有空的；可用的"
+   ],
+   "answer": 1,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "update = 更新。常見搭配：update the database。其他選項：available = 有空的；可用的；colleague = 同事；distribute = 分發。"
+  },
+  {
+   "id": "vo-054",
+   "word": "maintain",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[maintain]]",
+   "example": "maintain good records",
+   "options": [
+    "永久的；固定的",
+    "維持；維護",
+    "晉升；促銷",
+    "取消"
+   ],
+   "answer": 1,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "maintain = 維持；維護。常見搭配：maintain good records。其他選項：cancel = 取消；promote = 晉升；促銷；permanent = 永久的；固定的。"
+  },
+  {
+   "id": "vo-055",
+   "word": "organize",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[organize]]",
+   "example": "organize an event",
+   "options": [
+    "組織；整理",
+    "取消",
+    "同事",
+    "延期"
+   ],
+   "answer": 0,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "organize = 組織；整理。常見搭配：organize an event。其他選項：postpone = 延期；cancel = 取消；colleague = 同事。"
+  },
+  {
+   "id": "vo-056",
+   "word": "available",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[available]]",
+   "example": "available this afternoon",
+   "options": [
+    "有空的；可用的",
+    "出席",
+    "強制的",
+    "取消"
+   ],
+   "answer": 0,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "available = 有空的；可用的。常見搭配：available this afternoon。其他選項：cancel = 取消；attend = 出席；mandatory = 強制的。"
+  },
+  {
+   "id": "vo-057",
+   "word": "temporary",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[temporary]]",
+   "example": "a temporary worker",
+   "options": [
+    "暫時的",
+    "評估",
+    "永久的；固定的",
+    "出席"
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "temporary = 暫時的。常見搭配：a temporary worker。其他選項：permanent = 永久的；固定的；evaluate = 評估；attend = 出席。"
+  },
+  {
+   "id": "vo-058",
+   "word": "permanent",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[permanent]]",
+   "example": "a permanent position",
+   "options": [
+    "永久的；固定的",
+    "會議紀錄",
+    "指派",
+    "確認"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "permanent = 永久的；固定的。常見搭配：a permanent position。其他選項：minutes = 會議紀錄；assign = 指派；confirm = 確認。"
+  },
+  {
+   "id": "vo-059",
+   "word": "mandatory",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[mandatory]]",
+   "example": "mandatory training",
+   "options": [
+    "附加（檔案）",
+    "強制的",
+    "批准",
+    "取消"
+   ],
+   "answer": 1,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "mandatory = 強制的。常見搭配：mandatory training。其他選項：approve = 批准；cancel = 取消；attach = 附加（檔案）。"
+  },
+  {
+   "id": "vo-060",
+   "word": "optional",
+   "category": "辦公",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[optional]]",
+   "example": "an optional workshop",
+   "options": [
+    "行程；安排",
+    "提交",
+    "可選擇的",
+    "截止期限"
+   ],
+   "answer": 2,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "optional = 可選擇的。常見搭配：an optional workshop。其他選項：deadline = 截止期限；schedule = 行程；安排；submit = 提交。"
+  },
+  {
+   "id": "vo-061",
+   "word": "manufacture",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[manufacture]]",
+   "example": "manufacture car parts",
+   "options": [
+    "包裝",
+    "原料",
+    "製造",
+    "品質"
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "manufacture = 製造。常見搭配：manufacture car parts。其他選項：raw material = 原料；package = 包裝；quality = 品質。"
+  },
+  {
+   "id": "vo-062",
+   "word": "assemble",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[assemble]]",
+   "example": "assemble the machines",
+   "options": [
+    "操作",
+    "組裝",
+    "瑕疵",
+    "倉庫"
+   ],
+   "answer": 1,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "assemble = 組裝。常見搭配：assemble the machines。其他選項：defect = 瑕疵；warehouse = 倉庫；operate = 操作。"
+  },
+  {
+   "id": "vo-063",
+   "word": "component",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[component]]",
+   "example": "electronic components",
+   "options": [
+    "零件；元件",
+    "品質",
+    "遵守",
+    "庫存"
+   ],
+   "answer": 0,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "component = 零件；元件。常見搭配：electronic components。其他選項：inventory = 庫存；quality = 品質；comply = 遵守。"
+  },
+  {
+   "id": "vo-064",
+   "word": "inspect",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[inspect]]",
+   "example": "inspect every product",
+   "options": [
+    "倉庫",
+    "過剩；剩餘",
+    "檢查",
+    "組裝"
+   ],
+   "answer": 2,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "inspect = 檢查。常見搭配：inspect every product。其他選項：warehouse = 倉庫；surplus = 過剩；剩餘；assemble = 組裝。"
+  },
+  {
+   "id": "vo-065",
+   "word": "defect",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[defect]]",
+   "example": "find a defect",
+   "options": [
+    "瑕疵",
+    "程序",
+    "危險",
+    "檢查"
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "defect = 瑕疵。常見搭配：find a defect。其他選項：hazard = 危險；procedure = 程序；inspect = 檢查。"
+  },
+  {
+   "id": "vo-066",
+   "word": "quality",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[quality]]",
+   "example": "quality control",
+   "options": [
+    "品質",
+    "產能；容量",
+    "危險",
+    "安裝"
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "quality = 品質。常見搭配：quality control。其他選項：hazard = 危險；install = 安裝；capacity = 產能；容量。"
+  },
+  {
+   "id": "vo-067",
+   "word": "supplier",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[supplier]]",
+   "example": "contact a supplier",
+   "options": [
+    "修理",
+    "供應商",
+    "運送",
+    "製造"
+   ],
+   "answer": 1,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "supplier = 供應商。常見搭配：contact a supplier。其他選項：manufacture = 製造；deliver = 運送；repair = 修理。"
+  },
+  {
+   "id": "vo-068",
+   "word": "inventory",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[inventory]]",
+   "example": "check the inventory",
+   "options": [
+    "供應商",
+    "效率",
+    "庫存",
+    "更換"
+   ],
+   "answer": 2,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "inventory = 庫存。常見搭配：check the inventory。其他選項：replace = 更換；efficiency = 效率；supplier = 供應商。"
+  },
+  {
+   "id": "vo-069",
+   "word": "warehouse",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[warehouse]]",
+   "example": "store goods in a warehouse",
+   "options": [
+    "瑕疵",
+    "遵守",
+    "倉庫",
+    "操作"
+   ],
+   "answer": 2,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "warehouse = 倉庫。常見搭配：store goods in a warehouse。其他選項：operate = 操作；comply = 遵守；defect = 瑕疵。"
+  },
+  {
+   "id": "vo-070",
+   "word": "shipment",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[shipment]]",
+   "example": "receive a shipment",
+   "options": [
+    "貨物；運送",
+    "操作",
+    "零件；元件",
+    "遵守"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "shipment = 貨物；運送。常見搭配：receive a shipment。其他選項：operate = 操作；comply = 遵守；component = 零件；元件。"
+  },
+  {
+   "id": "vo-071",
+   "word": "deliver",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[deliver]]",
+   "example": "deliver a package",
+   "options": [
+    "檢查",
+    "減少",
+    "效率",
+    "運送"
+   ],
+   "answer": 3,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "deliver = 運送。常見搭配：deliver a package。其他選項：inspect = 檢查；efficiency = 效率；reduce = 減少。"
+  },
+  {
+   "id": "vo-072",
+   "word": "package",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[package]]",
+   "example": "package the items",
+   "options": [
+    "回收",
+    "效率",
+    "包裝",
+    "輪班"
+   ],
+   "answer": 2,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "package = 包裝。常見搭配：package the items。其他選項：recycle = 回收；shift = 輪班；efficiency = 效率。"
+  },
+  {
+   "id": "vo-073",
+   "word": "operate",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[operate]]",
+   "example": "operate machinery",
+   "options": [
+    "運送",
+    "製造",
+    "操作",
+    "程序"
+   ],
+   "answer": 2,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "operate = 操作。常見搭配：operate machinery。其他選項：deliver = 運送；procedure = 程序；manufacture = 製造。"
+  },
+  {
+   "id": "vo-074",
+   "word": "repair",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[repair]]",
+   "example": "repair the equipment",
+   "options": [
+    "操作",
+    "修理",
+    "設施；工廠",
+    "減少"
+   ],
+   "answer": 1,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "repair = 修理。常見搭配：repair the equipment。其他選項：reduce = 減少；facility = 設施；工廠；operate = 操作。"
+  },
+  {
+   "id": "vo-075",
+   "word": "replace",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[replace]]",
+   "example": "replace a broken part",
+   "options": [
+    "供應商",
+    "組裝",
+    "修理",
+    "更換"
+   ],
+   "answer": 3,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "replace = 更換。常見搭配：replace a broken part。其他選項：repair = 修理；assemble = 組裝；supplier = 供應商。"
+  },
+  {
+   "id": "vo-076",
+   "word": "install",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[install]]",
+   "example": "install a new system",
+   "options": [
+    "瑕疵",
+    "包裝",
+    "安裝",
+    "組裝"
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "install = 安裝。常見搭配：install a new system。其他選項：package = 包裝；defect = 瑕疵；assemble = 組裝。"
+  },
+  {
+   "id": "vo-077",
+   "word": "efficiency",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[efficiency]]",
+   "example": "improve efficiency",
+   "options": [
+    "組裝",
+    "庫存",
+    "設備",
+    "效率"
+   ],
+   "answer": 3,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "efficiency = 效率。常見搭配：improve efficiency。其他選項：equipment = 設備；assemble = 組裝；inventory = 庫存。"
+  },
+  {
+   "id": "vo-078",
+   "word": "capacity",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[capacity]]",
+   "example": "production capacity",
+   "options": [
+    "更換",
+    "檢查",
+    "瑕疵",
+    "產能；容量"
+   ],
+   "answer": 3,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "capacity = 產能；容量。常見搭配：production capacity。其他選項：inspect = 檢查；defect = 瑕疵；replace = 更換。"
+  },
+  {
+   "id": "vo-079",
+   "word": "raw material",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[raw material]]",
+   "example": "raw materials",
+   "options": [
+    "安裝",
+    "遵守",
+    "產能；容量",
+    "原料"
+   ],
+   "answer": 3,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "raw material = 原料。常見搭配：raw materials。其他選項：capacity = 產能；容量；comply = 遵守；install = 安裝。"
+  },
+  {
+   "id": "vo-080",
+   "word": "shortage",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[shortage]]",
+   "example": "a shortage of labor",
+   "options": [
+    "短缺",
+    "產能；容量",
+    "減少",
+    "安裝"
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "shortage = 短缺。常見搭配：a shortage of labor。其他選項：reduce = 減少；install = 安裝；capacity = 產能；容量。"
+  },
+  {
+   "id": "vo-081",
+   "word": "surplus",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[surplus]]",
+   "example": "a surplus of stock",
+   "options": [
+    "安裝",
+    "貨物；運送",
+    "減少",
+    "過剩；剩餘"
+   ],
+   "answer": 3,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "surplus = 過剩；剩餘。常見搭配：a surplus of stock。其他選項：install = 安裝；reduce = 減少；shipment = 貨物；運送。"
+  },
+  {
+   "id": "vo-082",
+   "word": "facility",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[facility]]",
+   "example": "a manufacturing facility",
+   "options": [
+    "回收",
+    "供應商",
+    "設施；工廠",
+    "輪班"
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "facility = 設施；工廠。常見搭配：a manufacturing facility。其他選項：supplier = 供應商；shift = 輪班；recycle = 回收。"
+  },
+  {
+   "id": "vo-083",
+   "word": "equipment",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[equipment]]",
+   "example": "safety equipment",
+   "options": [
+    "貨物；運送",
+    "設備",
+    "安裝",
+    "供應商"
+   ],
+   "answer": 1,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "equipment = 設備。常見搭配：safety equipment。其他選項：supplier = 供應商；shipment = 貨物；運送；install = 安裝。"
+  },
+  {
+   "id": "vo-084",
+   "word": "procedure",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[procedure]]",
+   "example": "follow the procedure",
+   "options": [
+    "遵守",
+    "程序",
+    "過剩；剩餘",
+    "組裝"
+   ],
+   "answer": 1,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "procedure = 程序。常見搭配：follow the procedure。其他選項：surplus = 過剩；剩餘；assemble = 組裝；comply = 遵守。"
+  },
+  {
+   "id": "vo-085",
+   "word": "comply",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[comply]]",
+   "example": "comply with safety rules",
+   "options": [
+    "遵守",
+    "設施；工廠",
+    "過剩；剩餘",
+    "危險"
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "comply = 遵守。常見搭配：comply with safety rules。其他選項：surplus = 過剩；剩餘；facility = 設施；工廠；hazard = 危險。"
+  },
+  {
+   "id": "vo-086",
+   "word": "monitor",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[monitor]]",
+   "example": "monitor the temperature",
+   "options": [
+    "輪班",
+    "監控",
+    "設施；工廠",
+    "原料"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "monitor = 監控。常見搭配：monitor the temperature。其他選項：shift = 輪班；raw material = 原料；facility = 設施；工廠。"
+  },
+  {
+   "id": "vo-087",
+   "word": "reduce",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[reduce]]",
+   "example": "reduce waste",
+   "options": [
+    "供應商",
+    "監控",
+    "輪班",
+    "減少"
+   ],
+   "answer": 3,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "reduce = 減少。常見搭配：reduce waste。其他選項：supplier = 供應商；monitor = 監控；shift = 輪班。"
+  },
+  {
+   "id": "vo-088",
+   "word": "recycle",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[recycle]]",
+   "example": "recycle cardboard",
+   "options": [
+    "回收",
+    "設施；工廠",
+    "產能；容量",
+    "效率"
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "recycle = 回收。常見搭配：recycle cardboard。其他選項：capacity = 產能；容量；facility = 設施；工廠；efficiency = 效率。"
+  },
+  {
+   "id": "vo-089",
+   "word": "shift",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[shift]]",
+   "example": "work the night shift",
+   "options": [
+    "更換",
+    "效率",
+    "輪班",
+    "運送"
+   ],
+   "answer": 2,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "shift = 輪班。常見搭配：work the night shift。其他選項：deliver = 運送；replace = 更換；efficiency = 效率。"
+  },
+  {
+   "id": "vo-090",
+   "word": "hazard",
+   "category": "製造",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[hazard]]",
+   "example": "a safety hazard",
+   "options": [
+    "更換",
+    "操作",
+    "瑕疵",
+    "危險"
+   ],
+   "answer": 3,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "hazard = 危險。常見搭配：a safety hazard。其他選項：replace = 更換；defect = 瑕疵；operate = 操作。"
+  },
+  {
+   "id": "vo-091",
+   "word": "reservation",
+   "category": "旅遊",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[reservation]]",
+   "example": "make a hotel reservation",
+   "options": [
+    "延誤",
+    "短程旅遊",
+    "出發；起飛",
+    "預訂"
+   ],
+   "answer": 3,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "reservation = 預訂。常見搭配：make a hotel reservation。其他選項：excursion = 短程旅遊；departure = 出發；起飛；delay = 延誤。"
+  },
+  {
+   "id": "vo-092",
+   "word": "itinerary",
+   "category": "旅遊",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[itinerary]]",
+   "example": "send the travel itinerary",
+   "options": [
+    "車輛",
+    "延誤",
+    "通勤",
+    "旅行行程"
+   ],
+   "answer": 3,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "itinerary = 旅行行程。常見搭配：send the travel itinerary。其他選項：vehicle = 車輛；commute = 通勤；delay = 延誤。"
+  },
+  {
+   "id": "vo-093",
+   "word": "departure",
+   "category": "旅遊",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[departure]]",
+   "example": "departure time",
+   "options": [
+    "來回程",
+    "短程旅遊",
+    "出發；起飛",
+    "護照"
+   ],
+   "answer": 2,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "departure = 出發；起飛。常見搭配：departure time。其他選項：passport = 護照；round trip = 來回程；excursion = 短程旅遊。"
+  },
+  {
+   "id": "vo-094",
+   "word": "arrival",
+   "category": "旅遊",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[arrival]]",
+   "example": "arrival gate",
+   "options": [
+    "短程旅遊",
+    "報銷；償還",
+    "貨幣",
+    "抵達"
+   ],
+   "answer": 3,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "arrival = 抵達。常見搭配：arrival gate。其他選項：currency = 貨幣；reimburse = 報銷；償還；excursion = 短程旅遊。"
+  },
+  {
+   "id": "vo-095",
+   "word": "boarding pass",
+   "category": "旅遊",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[boarding pass]]",
+   "example": "print a boarding pass",
+   "options": [
+    "抵達",
+    "報銷；償還",
+    "登機證",
+    "住宿"
+   ],
+   "answer": 2,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "boarding pass = 登機證。常見搭配：print a boarding pass。其他選項：accommodation = 住宿；reimburse = 報銷；償還；arrival = 抵達。"
+  },
+  {
+   "id": "vo-096",
+   "word": "luggage",
+   "category": "旅遊",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[luggage]]",
+   "example": "carry your luggage",
+   "options": [
+    "抵達",
+    "行李",
+    "報銷；償還",
+    "空房；空缺"
+   ],
+   "answer": 1,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "luggage = 行李。常見搭配：carry your luggage。其他選項：vacancy = 空房；空缺；arrival = 抵達；reimburse = 報銷；償還。"
+  },
+  {
+   "id": "vo-097",
+   "word": "destination",
+   "category": "旅遊",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[destination]]",
+   "example": "a popular destination",
+   "options": [
+    "預訂",
+    "車輛",
+    "抵達",
+    "目的地"
+   ],
+   "answer": 3,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "destination = 目的地。常見搭配：a popular destination。其他選項：vehicle = 車輛；arrival = 抵達；reservation = 預訂。"
+  },
+  {
+   "id": "vo-098",
+   "word": "accommodation",
+   "category": "旅遊",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[accommodation]]",
+   "example": "find accommodation",
+   "options": [
+    "住宿",
+    "延誤",
+    "行李",
+    "車輛"
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "accommodation = 住宿。常見搭配：find accommodation。其他選項：luggage = 行李；delay = 延誤；vehicle = 車輛。"
+  },
+  {
+   "id": "vo-099",
+   "word": "fare",
+   "category": "旅遊",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[fare]]",
+   "example": "a train fare",
+   "options": [
+    "來回程",
+    "貨幣",
+    "車資；票價",
+    "住宿"
+   ],
+   "answer": 2,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "fare = 車資；票價。常見搭配：a train fare。其他選項：round trip = 來回程；accommodation = 住宿；currency = 貨幣。"
+  },
+  {
+   "id": "vo-100",
+   "word": "delay",
+   "category": "旅遊",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[delay]]",
+   "example": "a flight delay",
+   "options": [
+    "延誤",
+    "車輛",
+    "住宿",
+    "預訂"
+   ],
+   "answer": 0,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "delay = 延誤。常見搭配：a flight delay。其他選項：reservation = 預訂；accommodation = 住宿；vehicle = 車輛。"
+  },
+  {
+   "id": "vo-101",
+   "word": "customs",
+   "category": "旅遊",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[customs]]",
+   "example": "go through customs",
+   "options": [
+    "報銷；償還",
+    "短程旅遊",
+    "空房；空缺",
+    "海關"
+   ],
+   "answer": 3,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "customs = 海關。常見搭配：go through customs。其他選項：excursion = 短程旅遊；vacancy = 空房；空缺；reimburse = 報銷；償還。"
+  },
+  {
+   "id": "vo-102",
+   "word": "passport",
+   "category": "旅遊",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[passport]]",
+   "example": "renew a passport",
+   "options": [
+    "護照",
+    "車輛",
+    "短程旅遊",
+    "登機證"
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "passport = 護照。常見搭配：renew a passport。其他選項：excursion = 短程旅遊；boarding pass = 登機證；vehicle = 車輛。"
+  },
+  {
+   "id": "vo-103",
+   "word": "excursion",
+   "category": "旅遊",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[excursion]]",
+   "example": "join an excursion",
+   "options": [
+    "退房；結帳",
+    "通勤",
+    "短程旅遊",
+    "來回程"
+   ],
+   "answer": 2,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "excursion = 短程旅遊。常見搭配：join an excursion。其他選項：round trip = 來回程；commute = 通勤；checkout = 退房；結帳。"
+  },
+  {
+   "id": "vo-104",
+   "word": "round trip",
+   "category": "旅遊",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[round trip]]",
+   "example": "buy a round trip ticket",
+   "options": [
+    "延誤",
+    "來回程",
+    "海關",
+    "車資；票價"
+   ],
+   "answer": 1,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "round trip = 來回程。常見搭配：buy a round trip ticket。其他選項：fare = 車資；票價；delay = 延誤；customs = 海關。"
+  },
+  {
+   "id": "vo-105",
+   "word": "vacancy",
+   "category": "旅遊",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[vacancy]]",
+   "example": "no vacancy at the hotel",
+   "options": [
+    "空房；空缺",
+    "車資；票價",
+    "出發；起飛",
+    "預訂"
+   ],
+   "answer": 0,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "vacancy = 空房；空缺。常見搭配：no vacancy at the hotel。其他選項：reservation = 預訂；departure = 出發；起飛；fare = 車資；票價。"
+  },
+  {
+   "id": "vo-106",
+   "word": "checkout",
+   "category": "旅遊",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[checkout]]",
+   "example": "checkout is at noon",
+   "options": [
+    "空房；空缺",
+    "退房；結帳",
+    "來回程",
+    "海關"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "checkout = 退房；結帳。常見搭配：checkout is at noon。其他選項：vacancy = 空房；空缺；round trip = 來回程；customs = 海關。"
+  },
+  {
+   "id": "vo-107",
+   "word": "commute",
+   "category": "旅遊",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[commute]]",
+   "example": "commute by train",
+   "options": [
+    "海關",
+    "登機證",
+    "通勤",
+    "來回程"
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "commute = 通勤。常見搭配：commute by train。其他選項：boarding pass = 登機證；round trip = 來回程；customs = 海關。"
+  },
+  {
+   "id": "vo-108",
+   "word": "vehicle",
+   "category": "旅遊",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[vehicle]]",
+   "example": "rent a vehicle",
+   "options": [
+    "車輛",
+    "貨幣",
+    "住宿",
+    "延誤"
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "vehicle = 車輛。常見搭配：rent a vehicle。其他選項：accommodation = 住宿；currency = 貨幣；delay = 延誤。"
+  },
+  {
+   "id": "vo-109",
+   "word": "currency",
+   "category": "旅遊",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[currency]]",
+   "example": "exchange currency",
+   "options": [
+    "出發；起飛",
+    "貨幣",
+    "退房；結帳",
+    "短程旅遊"
+   ],
+   "answer": 1,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "currency = 貨幣。常見搭配：exchange currency。其他選項：excursion = 短程旅遊；departure = 出發；起飛；checkout = 退房；結帳。"
+  },
+  {
+   "id": "vo-110",
+   "word": "reimburse",
+   "category": "旅遊",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[reimburse]]",
+   "example": "reimburse travel costs",
+   "options": [
+    "目的地",
+    "報銷；償還",
+    "出發；起飛",
+    "退房；結帳"
+   ],
+   "answer": 1,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "reimburse = 報銷；償還。常見搭配：reimburse travel costs。其他選項：checkout = 退房；結帳；destination = 目的地；departure = 出發；起飛。"
+  },
+  {
+   "id": "vo-111",
+   "word": "accurate",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[accurate]]",
+   "example": "accurate information",
+   "options": [
+    "可靠的",
+    "準確的",
+    "改善",
+    "可行的"
+   ],
+   "answer": 1,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "accurate = 準確的。常見搭配：accurate information。其他選項：feasible = 可行的；reliable = 可靠的；improve = 改善。"
+  },
+  {
+   "id": "vo-112",
+   "word": "adequate",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[adequate]]",
+   "example": "adequate space",
+   "options": [
+    "立即的",
+    "需要；要求",
+    "足夠的",
+    "全部的"
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "adequate = 足夠的。常見搭配：adequate space。其他選項：require = 需要；要求；entire = 全部的；immediate = 立即的。"
+  },
+  {
+   "id": "vo-113",
+   "word": "considerable",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[considerable]]",
+   "example": "considerable progress",
+   "options": [
+    "相當大的",
+    "目前的",
+    "可行的",
+    "足夠的"
+   ],
+   "answer": 0,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "considerable = 相當大的。常見搭配：considerable progress。其他選項：adequate = 足夠的；current = 目前的；feasible = 可行的。"
+  },
+  {
+   "id": "vo-114",
+   "word": "convenient",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[convenient]]",
+   "example": "a convenient location",
+   "options": [
+    "方便的",
+    "建議",
+    "立即的",
+    "解決"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "convenient = 方便的。常見搭配：a convenient location。其他選項：suggest = 建議；immediate = 立即的；resolve = 解決。"
+  },
+  {
+   "id": "vo-115",
+   "word": "current",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[current]]",
+   "example": "the current situation",
+   "options": [
+    "目前的",
+    "參與",
+    "相當大的",
+    "取得"
+   ],
+   "answer": 0,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "current = 目前的。常見搭配：the current situation。其他選項：obtain = 取得；participate = 參與；considerable = 相當大的。"
+  },
+  {
+   "id": "vo-116",
+   "word": "entire",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[entire]]",
+   "example": "the entire building",
+   "options": [
+    "提供",
+    "選擇",
+    "示範；證明",
+    "全部的"
+   ],
+   "answer": 3,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "entire = 全部的。常見搭配：the entire building。其他選項：select = 選擇；demonstrate = 示範；證明；provide = 提供。"
+  },
+  {
+   "id": "vo-117",
+   "word": "previous",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[previous]]",
+   "example": "the previous owner",
+   "options": [
+    "方便的",
+    "避免",
+    "轉移；調動",
+    "先前的"
+   ],
+   "answer": 3,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "previous = 先前的。常見搭配：the previous owner。其他選項：avoid = 避免；transfer = 轉移；調動；convenient = 方便的。"
+  },
+  {
+   "id": "vo-118",
+   "word": "subsequent",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[subsequent]]",
+   "example": "subsequent changes",
+   "options": [
+    "登記",
+    "有彈性的",
+    "隨後的",
+    "選擇"
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "subsequent = 隨後的。常見搭配：subsequent changes。其他選項：flexible = 有彈性的；select = 選擇；register = 登記。"
+  },
+  {
+   "id": "vo-119",
+   "word": "urgent",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[urgent]]",
+   "example": "an urgent message",
+   "options": [
+    "方便的",
+    "準確的",
+    "登記",
+    "緊急的"
+   ],
+   "answer": 3,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "urgent = 緊急的。常見搭配：an urgent message。其他選項：convenient = 方便的；register = 登記；accurate = 準確的。"
+  },
+  {
+   "id": "vo-120",
+   "word": "various",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[various]]",
+   "example": "various options",
+   "options": [
+    "解決",
+    "隨後的",
+    "計算",
+    "各種的"
+   ],
+   "answer": 3,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "various = 各種的。常見搭配：various options。其他選項：calculate = 計算；subsequent = 隨後的；resolve = 解決。"
+  },
+  {
+   "id": "vo-121",
+   "word": "additional",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[additional]]",
+   "example": "additional information",
+   "options": [
+    "保存",
+    "額外的",
+    "頻繁的",
+    "計算"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "additional = 額外的。常見搭配：additional information。其他選項：preserve = 保存；frequent = 頻繁的；calculate = 計算。"
+  },
+  {
+   "id": "vo-122",
+   "word": "essential",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[essential]]",
+   "example": "essential skills",
+   "options": [
+    "避免",
+    "相當大的",
+    "計算",
+    "必要的"
+   ],
+   "answer": 3,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "essential = 必要的。常見搭配：essential skills。其他選項：avoid = 避免；calculate = 計算；considerable = 相當大的。"
+  },
+  {
+   "id": "vo-123",
+   "word": "efficient",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[efficient]]",
+   "example": "an efficient process",
+   "options": [
+    "取得",
+    "有效率的",
+    "登記",
+    "提供"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "efficient = 有效率的。常見搭配：an efficient process。其他選項：obtain = 取得；provide = 提供；register = 登記。"
+  },
+  {
+   "id": "vo-124",
+   "word": "reliable",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[reliable]]",
+   "example": "a reliable supplier",
+   "options": [
+    "改善",
+    "可靠的",
+    "相當大的",
+    "建議"
+   ],
+   "answer": 1,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "reliable = 可靠的。常見搭配：a reliable supplier。其他選項：considerable = 相當大的；improve = 改善；suggest = 建議。"
+  },
+  {
+   "id": "vo-125",
+   "word": "feasible",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[feasible]]",
+   "example": "a feasible plan",
+   "options": [
+    "改善",
+    "各種的",
+    "達成",
+    "可行的"
+   ],
+   "answer": 3,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "feasible = 可行的。常見搭配：a feasible plan。其他選項：various = 各種的；improve = 改善；achieve = 達成。"
+  },
+  {
+   "id": "vo-126",
+   "word": "flexible",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[flexible]]",
+   "example": "flexible working hours",
+   "options": [
+    "有彈性的",
+    "取得",
+    "目前的",
+    "頻繁的"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "flexible = 有彈性的。常見搭配：flexible working hours。其他選項：obtain = 取得；current = 目前的；frequent = 頻繁的。"
+  },
+  {
+   "id": "vo-127",
+   "word": "frequent",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[frequent]]",
+   "example": "frequent delays",
+   "options": [
+    "請求",
+    "頻繁的",
+    "立即的",
+    "各種的"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "frequent = 頻繁的。常見搭配：frequent delays。其他選項：request = 請求；various = 各種的；immediate = 立即的。"
+  },
+  {
+   "id": "vo-128",
+   "word": "immediate",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[immediate]]",
+   "example": "immediate action",
+   "options": [
+    "緊急的",
+    "目前的",
+    "立即的",
+    "建議"
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "immediate = 立即的。常見搭配：immediate action。其他選項：current = 目前的；suggest = 建議；urgent = 緊急的。"
+  },
+  {
+   "id": "vo-129",
+   "word": "obtain",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[obtain]]",
+   "example": "obtain permission",
+   "options": [
+    "有效率的",
+    "提供",
+    "請求",
+    "取得"
+   ],
+   "answer": 3,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "obtain = 取得。常見搭配：obtain permission。其他選項：request = 請求；provide = 提供；efficient = 有效率的。"
+  },
+  {
+   "id": "vo-130",
+   "word": "require",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[require]]",
+   "example": "require experience",
+   "options": [
+    "增加",
+    "選擇",
+    "轉移；調動",
+    "需要；要求"
+   ],
+   "answer": 3,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "require = 需要；要求。常見搭配：require experience。其他選項：transfer = 轉移；調動；increase = 增加；select = 選擇。"
+  },
+  {
+   "id": "vo-131",
+   "word": "provide",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[provide]]",
+   "example": "provide assistance",
+   "options": [
+    "相當大的",
+    "提供",
+    "轉移；調動",
+    "準確的"
+   ],
+   "answer": 1,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "provide = 提供。常見搭配：provide assistance。其他選項：accurate = 準確的；transfer = 轉移；調動；considerable = 相當大的。"
+  },
+  {
+   "id": "vo-132",
+   "word": "participate",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[participate]]",
+   "example": "participate in training",
+   "options": [
+    "轉移；調動",
+    "先前的",
+    "必要的",
+    "參與"
+   ],
+   "answer": 3,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "participate = 參與。常見搭配：participate in training。其他選項：transfer = 轉移；調動；essential = 必要的；previous = 先前的。"
+  },
+  {
+   "id": "vo-133",
+   "word": "implement",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[implement]]",
+   "example": "implement a new policy",
+   "options": [
+    "實施",
+    "決定；確定",
+    "解決",
+    "立即的"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "implement = 實施。常見搭配：implement a new policy。其他選項：determine = 決定；確定；resolve = 解決；immediate = 立即的。"
+  },
+  {
+   "id": "vo-134",
+   "word": "improve",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[improve]]",
+   "example": "improve customer service",
+   "options": [
+    "選擇",
+    "相當大的",
+    "有彈性的",
+    "改善"
+   ],
+   "answer": 3,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "improve = 改善。常見搭配：improve customer service。其他選項：considerable = 相當大的；select = 選擇；flexible = 有彈性的。"
+  },
+  {
+   "id": "vo-135",
+   "word": "increase",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[increase]]",
+   "example": "increase production",
+   "options": [
+    "轉移；調動",
+    "增加",
+    "避免",
+    "各種的"
+   ],
+   "answer": 1,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "increase = 增加。常見搭配：increase production。其他選項：transfer = 轉移；調動；avoid = 避免；various = 各種的。"
+  },
+  {
+   "id": "vo-136",
+   "word": "decrease",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[decrease]]",
+   "example": "decrease costs",
+   "options": [
+    "減少",
+    "取得",
+    "相當大的",
+    "實施"
+   ],
+   "answer": 0,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "decrease = 減少。常見搭配：decrease costs。其他選項：considerable = 相當大的；obtain = 取得；implement = 實施。"
+  },
+  {
+   "id": "vo-137",
+   "word": "extend",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[extend]]",
+   "example": "extend a deadline",
+   "options": [
+    "可靠的",
+    "減少",
+    "選擇",
+    "延長"
+   ],
+   "answer": 3,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "extend = 延長。常見搭配：extend a deadline。其他選項：decrease = 減少；select = 選擇；reliable = 可靠的。"
+  },
+  {
+   "id": "vo-138",
+   "word": "determine",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[determine]]",
+   "example": "determine the cause",
+   "options": [
+    "決定；確定",
+    "取得",
+    "登記",
+    "轉移；調動"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "determine = 決定；確定。常見搭配：determine the cause。其他選項：obtain = 取得；transfer = 轉移；調動；register = 登記。"
+  },
+  {
+   "id": "vo-139",
+   "word": "demonstrate",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[demonstrate]]",
+   "example": "demonstrate a product",
+   "options": [
+    "隨後的",
+    "達成",
+    "各種的",
+    "示範；證明"
+   ],
+   "answer": 3,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "demonstrate = 示範；證明。常見搭配：demonstrate a product。其他選項：subsequent = 隨後的；achieve = 達成；various = 各種的。"
+  },
+  {
+   "id": "vo-140",
+   "word": "resolve",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[resolve]]",
+   "example": "resolve a conflict",
+   "options": [
+    "改善",
+    "建議",
+    "各種的",
+    "解決"
+   ],
+   "answer": 3,
+   "trap": 0,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "resolve = 解決。常見搭配：resolve a conflict。其他選項：improve = 改善；various = 各種的；suggest = 建議。"
+  },
+  {
+   "id": "vo-141",
+   "word": "avoid",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[avoid]]",
+   "example": "avoid mistakes",
+   "options": [
+    "避免",
+    "各種的",
+    "隨後的",
+    "減少"
+   ],
+   "answer": 0,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "avoid = 避免。常見搭配：avoid mistakes。其他選項：decrease = 減少；various = 各種的；subsequent = 隨後的。"
+  },
+  {
+   "id": "vo-142",
+   "word": "achieve",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[achieve]]",
+   "example": "achieve a goal",
+   "options": [
+    "需要；要求",
+    "達成",
+    "目前的",
+    "可靠的"
+   ],
+   "answer": 1,
+   "trap": 2,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "achieve = 達成。常見搭配：achieve a goal。其他選項：current = 目前的；reliable = 可靠的；require = 需要；要求。"
+  },
+  {
+   "id": "vo-143",
+   "word": "request",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[request]]",
+   "example": "request a meeting",
+   "options": [
+    "增加",
+    "提供",
+    "請求",
+    "有效率的"
+   ],
+   "answer": 2,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "request = 請求。常見搭配：request a meeting。其他選項：efficient = 有效率的；provide = 提供；increase = 增加。"
+  },
+  {
+   "id": "vo-144",
+   "word": "respond",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[respond]]",
+   "example": "respond to an email",
+   "options": [
+    "達成",
+    "請求",
+    "回覆",
+    "避免"
+   ],
+   "answer": 2,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "respond = 回覆。常見搭配：respond to an email。其他選項：request = 請求；avoid = 避免；achieve = 達成。"
+  },
+  {
+   "id": "vo-145",
+   "word": "suggest",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[suggest]]",
+   "example": "suggest an alternative",
+   "options": [
+    "保存",
+    "建議",
+    "需要；要求",
+    "有效率的"
+   ],
+   "answer": 1,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "suggest = 建議。常見搭配：suggest an alternative。其他選項：efficient = 有效率的；preserve = 保存；require = 需要；要求。"
+  },
+  {
+   "id": "vo-146",
+   "word": "transfer",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[transfer]]",
+   "example": "transfer to another branch",
+   "options": [
+    "轉移；調動",
+    "示範；證明",
+    "全部的",
+    "達成"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "transfer = 轉移；調動。常見搭配：transfer to another branch。其他選項：demonstrate = 示範；證明；achieve = 達成；entire = 全部的。"
+  },
+  {
+   "id": "vo-147",
+   "word": "register",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[register]]",
+   "example": "register for a course",
+   "options": [
+    "解決",
+    "立即的",
+    "登記",
+    "各種的"
+   ],
+   "answer": 2,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "register = 登記。常見搭配：register for a course。其他選項：various = 各種的；resolve = 解決；immediate = 立即的。"
+  },
+  {
+   "id": "vo-148",
+   "word": "select",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[select]]",
+   "example": "select a candidate",
+   "options": [
+    "選擇",
+    "示範；證明",
+    "實施",
+    "建議"
+   ],
+   "answer": 0,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "select = 選擇。常見搭配：select a candidate。其他選項：demonstrate = 示範；證明；implement = 實施；suggest = 建議。"
+  },
+  {
+   "id": "vo-149",
+   "word": "preserve",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[preserve]]",
+   "example": "preserve historical records",
+   "options": [
+    "改善",
+    "保存",
+    "可行的",
+    "登記"
+   ],
+   "answer": 1,
+   "trap": 3,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "preserve = 保存。常見搭配：preserve historical records。其他選項：register = 登記；feasible = 可行的；improve = 改善。"
+  },
+  {
+   "id": "vo-150",
+   "word": "calculate",
+   "category": "一般高頻",
+   "script": [],
+   "question": "這個單字是什麼意思？",
+   "sentence": "[[calculate]]",
+   "example": "calculate the total",
+   "options": [
+    "延長",
+    "緊急的",
+    "建議",
+    "計算"
+   ],
+   "answer": 3,
+   "trap": 1,
+   "trapType": "同領域的其他單字",
+   "technique": "看字根或熟悉的搭配詞，3～5 秒內選擇",
+   "explain": "calculate = 計算。常見搭配：calculate the total。其他選項：urgent = 緊急的；extend = 延長；suggest = 建議。"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "modules": [
+  {
+   "id": "part2",
+   "icon": "🎯",
+   "title": "Part 2 陷阱辨識",
+   "file": "data/part2.json",
+   "count": 40,
+   "version": "507c5afda6"
+  },
+  {
+   "id": "part34",
+   "icon": "👂",
+   "title": "Part 3/4 先看題目",
+   "file": "data/part34.json",
+   "count": 8,
+   "version": "683eac63bc"
+  },
+  {
+   "id": "linked",
+   "icon": "🔗",
+   "title": "連音耳朵",
+   "file": "data/linked.json",
+   "count": 30,
+   "version": "338d556579"
+  },
+  {
+   "id": "reading",
+   "icon": "⏱️",
+   "title": "計時快讀",
+   "file": "data/reading.json",
+   "count": 10,
+   "version": "ff0069ed8c"
+  },
+  {
+   "id": "unknown",
+   "icon": "🤔",
+   "title": "生字 3 秒決策",
+   "file": "data/unknown.json",
+   "count": 30,
+   "version": "75b4167ec9"
+  },
+  {
+   "id": "vocab",
+   "icon": "📚",
+   "title": "高頻單字",
+   "file": "data/vocab.json",
+   "count": 150,
+   "version": "dd1e7864cc"
+  }
+ ]
+}
